@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "google-ads": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "/Users/brian/Source/bdc/tools/mcp-servers/google_ads_mcp",
+        "-m",
+        "ads_mcp.stdio"
+      ],
+      "env": {
+        "GOOGLE_ADS_CREDENTIALS": "/Users/brian/Desktop/GoogleAdsMCP/google-ads.yaml"
+      }
+    }
+  }
+}
+
