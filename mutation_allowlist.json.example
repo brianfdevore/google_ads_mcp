@@ -1,0 +1,8 @@
+{
+  "allowed_customer_ids": [
+    "7782061295"
+  ],
+  "updated_at": "2026-01-06T00:00:00",
+  "_comment": "Only customer IDs listed here can be mutated via the mutation tools. Copy this file to mutation_allowlist.json and add your customer IDs."
+}
+

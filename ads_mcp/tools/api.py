@@ -98,15 +98,41 @@ def preprocess_gaql(query: str) -> str:
 
 
 def format_value(value: Any) -> Any:
-  """Formats a value from a Google Ads API response."""
-  if isinstance(value, proto.Message):
-    return_value = proto.Message.to_dict(value)
-  elif isinstance(value, proto.Enum):
-    return_value = value.name
-  else:
-    return_value = value
+  """Formats a value from a Google Ads API response.
 
-  return return_value
+  Recursively converts proto objects to JSON-serializable Python types.
+  """
+  # Handle None/empty values
+  if value is None:
+    return None
+
+  # Handle protobuf repeated fields by checking for __iter__ and type name
+  # RepeatedComposite and RepeatedScalar are the types returned by Google Ads API
+  value_type_name = type(value).__name__
+  if 'Repeated' in value_type_name and hasattr(value, '__iter__'):
+    return [format_value(item) for item in value]
+
+  # Handle proto Message objects
+  elif isinstance(value, proto.Message):
+    # Convert to dict and recursively format nested values
+    dict_value = proto.Message.to_dict(value)
+    return format_value(dict_value)
+
+  # Handle proto Enum objects
+  elif isinstance(value, proto.Enum):
+    return value.name
+
+  # Handle regular lists and tuples
+  elif isinstance(value, (list, tuple)):
+    return [format_value(item) for item in value]
+
+  # Handle dictionaries
+  elif isinstance(value, dict):
+    return {k: format_value(v) for k, v in value.items()}
+
+  # Handle primitive types (str, int, float, bool)
+  else:
+    return value
 
 
 @mcp.tool()

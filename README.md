@@ -116,6 +116,69 @@ uv run -m ads_mcp.server
 
 The server will start and be ready to accept requests.
 
+## Features
+
+### Read-Only Operations
+- Execute GAQL queries to retrieve campaign, ad group, keyword, and performance data
+- List accessible Google Ads accounts
+- Access Google Ads API documentation
+
+### Mutation Operations (Plan-and-Apply Workflow)
+The server includes comprehensive mutation capabilities with a safe two-step plan-and-apply workflow:
+
+#### 15 Available Operations
+
+**High Priority (Daily Management):**
+- Pause/Enable Keywords, Campaigns, and Ad Groups
+- Update Keyword Bids and Campaign Budgets
+
+**Medium Priority (Optimization):**
+- Add Keywords and Update Match Types
+- Create Responsive Search Ads
+- Add Sitelink Extensions
+- Update Ad Group Bids
+- Add Audiences to Campaigns
+
+**Lower Priority (Setup & Advanced):**
+- Create Campaigns and Ad Groups
+- Update Bid Adjustments (device targeting)
+- Update Campaign Settings
+- Add/Remove Negative Keywords
+
+**Safety Features:**
+- **Account Allowlist** - Only pre-approved customer IDs can be mutated
+- **Plan Preview** - Review all changes before execution
+- **Explicit Confirmation** - All mutations require `confirm=True`
+- **Two-Step Workflow** - Plan first, then apply
+
+See [docs/MUTATIONS.md](docs/MUTATIONS.md) for detailed documentation on all 15 mutation operations.
+
+### Backup and Restore
+Create complete local backups of your Google Ads accounts:
+
+- **Full Account Snapshots** - Export all campaigns, ad groups, keywords, ads, and settings
+- **Disaster Recovery** - Restore reference if data is accidentally corrupted
+- **Change Tracking** - Compare backups to see what changed over time
+- **Audit Trail** - Historical record of account configuration
+
+See [docs/BACKUPS.md](docs/BACKUPS.md) for detailed documentation on backup operations.
+
+### Setup for Mutations
+
+1. Copy the example allowlist file:
+   ```bash
+   cp mutation_allowlist.json.example mutation_allowlist.json
+   ```
+
+2. Edit `mutation_allowlist.json` to include your customer IDs:
+   ```json
+   {
+     "allowed_customer_ids": ["1234567890", "9876543210"]
+   }
+   ```
+
+3. Use the mutation tools with the plan-and-apply workflow (see [docs/MUTATIONS.md](docs/MUTATIONS.md))
+
 ## Contributing
 
 We welcome contributions! Please see our [CONTRIBUTING.md](CONTRIBUTING.md) guide for details.
