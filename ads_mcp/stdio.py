@@ -20,6 +20,7 @@ from ads_mcp.scripts.generate_views import update_views_yaml
 from ads_mcp.tools import api
 from ads_mcp.tools import backup
 from ads_mcp.tools import docs
+from ads_mcp.tools import keyword_planning
 from ads_mcp.tools import mutations
 
 import dotenv
@@ -27,7 +28,7 @@ import dotenv
 dotenv.load_dotenv()
 
 
-tools = [api, backup, docs, mutations]
+tools = [api, backup, docs, keyword_planning, mutations]
 
 
 def main():
