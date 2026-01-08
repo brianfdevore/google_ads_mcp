@@ -189,31 +189,48 @@ def backup_account(
     to local JSON files. This backup can be used to restore the account if
     data is accidentally corrupted.
 
+    The backup folder name ALWAYS includes a timestamp in the format YYYYMMDD_HHMMSS.
+    If a custom backup_name is provided, it will be appended to the timestamp:
+    "20260108_125308_before_major_changes"
+
     Args:
         customer_id: The customer ID to backup (digits only).
-        backup_name: Optional name for the backup. Defaults to timestamp.
+        backup_name: Optional custom description to append to the timestamp.
+                     If not provided, only the timestamp is used.
         login_customer_id: Optional MCC login customer ID.
 
     Returns:
-        Information about the created backup.
+        Information about the created backup, including the full backup_name
+        with timestamp.
 
     Example:
+        # Without custom name - creates folder: "20260108_125308"
+        backup_account(customer_id="7782061295")
+
+        # With custom name - creates folder: "20260108_125308_before_major_changes"
         backup_account(
             customer_id="7782061295",
             backup_name="before_major_changes"
         )
     """
-    if not backup_name:
-        backup_name = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
+    # Always include timestamp in backup folder name
+    timestamp = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
+    if backup_name:
+        # If custom name provided, append it to timestamp: "20260108_125308_custom_name"
+        backup_folder_name = f"{timestamp}_{backup_name}"
+    else:
+        # If no custom name, just use timestamp
+        backup_folder_name = timestamp
 
     # Create backup directory
-    backup_dir = os.path.join(ROOT_DIR, "backups", customer_id, backup_name)
+    backup_dir = os.path.join(ROOT_DIR, "backups", customer_id, backup_folder_name)
     os.makedirs(backup_dir, exist_ok=True)
 
     backup_data = {
         "metadata": {
             "customer_id": customer_id,
-            "backup_name": backup_name,
+            "backup_name": backup_folder_name,
+            "custom_name": backup_name,  # Store the custom name separately if provided
             "created_at": datetime.now(timezone.utc).isoformat(),
             "version": "1.0",
         },
@@ -293,7 +310,8 @@ def backup_account(
     # Create a summary file
     summary = {
         "customer_id": customer_id,
-        "backup_name": backup_name,
+        "backup_name": backup_folder_name,
+        "custom_name": backup_name,  # Store the custom name separately if provided
         "created_at": backup_data["metadata"]["created_at"],
         "total_records": total_records,
         "entities": {
@@ -309,7 +327,8 @@ def backup_account(
 
     return {
         "status": "success",
-        "backup_name": backup_name,
+        "backup_name": backup_folder_name,
+        "custom_name": backup_name,  # Include custom name in response if provided
         "backup_location": backup_dir,
         "total_records": total_records,
         "entities_backed_up": list(backup_data["data"].keys()),
