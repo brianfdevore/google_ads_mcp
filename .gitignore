@@ -18,6 +18,12 @@ google-ads.yaml
 mutation_allowlist.json
 backups/
 
+# Intelligence data - exclude ONLY large raw data dumps (easily regenerated from Google Ads API)
+# Keep valuable analysis, recommendations, and product mappings in version control
+ads_mcp/context/businesses/*/intelligence/**/search-terms.yaml
+ads_mcp/context/businesses/*/intelligence/**/keywords.yaml
+ads_mcp/context/businesses/*/intelligence/**/geographic.yaml
+
 # temp file
 .api-version
 

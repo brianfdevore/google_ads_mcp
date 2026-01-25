@@ -1,0 +1,55 @@
+# BrianDevoreConsulting.com Company Profile
+# Last Updated: 2026-01-24
+# Status: Template - Needs to be filled out
+
+company:
+  name: "Brian Devore Consulting"
+  legal_name: "TBD"
+  founded: "TBD"
+  website: "https://briandevoreconsulting.com"
+  google_ads_customer_id: "TBD"
+  
+business_model:
+  type: "Professional Services"
+  primary_channel: "TBD"
+  service_delivery: "TBD"  # Remote? On-site? Hybrid?
+  
+services:
+  primary_offerings:
+    - "TBD"
+  
+  specializations:
+    - "TBD"
+  
+  pricing_model: "TBD"  # Hourly? Project-based? Retainer?
+
+target_customers:
+  primary_personas:
+    - name: "TBD"
+      description: "TBD"
+      industry: "TBD"
+      company_size: "TBD"
+      pain_points: []
+      goals: []
+
+marketing:
+  goals:
+    primary: "TBD"  # Lead generation? Brand awareness?
+    secondary: []
+  
+  kpis:
+    - metric: "TBD"
+      target: "TBD"
+  
+  budget:
+    monthly: "TBD"
+    allocation:
+      google_ads: "TBD"
+
+competitive_advantages:
+  - "TBD"
+
+notes:
+  - "This is a template. Fill out with actual business information."
+  - "Update google_ads_customer_id when account is created"
+

@@ -1,0 +1,532 @@
+metadata:
+  generated_at: '2026-01-25T11:55:07.762332'
+  analysis_period: All-time
+  total_orders_analyzed: 6033
+summary:
+  total_product_pairs: 90
+  total_product_line_pairs: 8
+  total_bundle_opportunities: 38
+  orders_with_multiple_products: 1330
+product_pairs:
+- product_1: 12 Volt Cab Heater | Skid Steer UTV Tractor
+  product_2: Electric Wiper Kit | For Skid Steer Excavator SXS
+  product_line_1: Accessories
+  product_line_2: Accessories
+  times_bought_together: 414
+  affinity_score: 25.0
+- product_1: Electric Wiper Kit | For Skid Steer Excavator SXS
+  product_2: CASE CAB ENCLOSURE | PRO-SERIES | 40XT-95XT MODELS
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSC)
+  times_bought_together: 135
+  affinity_score: 49.5
+- product_1: 12 Volt Cab Heater | Skid Steer UTV Tractor
+  product_2: CASE CAB ENCLOSURE | PRO-SERIES | 40XT-95XT MODELS
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSC)
+  times_bought_together: 121
+  affinity_score: 44.3
+- product_1: Electric Wiper Kit | For Skid Steer Excavator SXS
+  product_2: CATERPILLAR CAB ENCLOSURE | PRO-SERIES | A/B-SERIES MODELS
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSC)
+  times_bought_together: 101
+  affinity_score: 42.8
+- product_1: Electric Wiper Kit | For Skid Steer Excavator SXS
+  product_2: NEW HOLLAND CAB ENCLOSURE | PRO-SERIES | D-SERIES MODELS
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSC)
+  times_bought_together: 89
+  affinity_score: 53.0
+- product_1: 12 Volt Cab Heater | Skid Steer UTV Tractor
+  product_2: CATERPILLAR CAB ENCLOSURE | PRO-SERIES | A/B-SERIES MODELS
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSC)
+  times_bought_together: 82
+  affinity_score: 34.7
+- product_1: Electric Wiper Kit | For Skid Steer Excavator SXS
+  product_2: BOBCAT CAB ENCLOSURE | PRO-SERIES | M-SERIES MODELS
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSC)
+  times_bought_together: 78
+  affinity_score: 44.6
+- product_1: 12 Volt Cab Heater | Skid Steer UTV Tractor
+  product_2: NEW HOLLAND CAB ENCLOSURE | PRO-SERIES | D-SERIES MODELS
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSC)
+  times_bought_together: 73
+  affinity_score: 43.5
+- product_1: 12 Volt Cab Heater | Skid Steer UTV Tractor
+  product_2: BOBCAT CAB ENCLOSURE | PRO-SERIES | G-SERIES MODELS
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSDNA)
+  times_bought_together: 61
+  affinity_score: 48.4
+- product_1: 12 Volt Cab Heater | Skid Steer UTV Tractor
+  product_2: BOBCAT CAB ENCLOSURE | PRO-SERIES | M-SERIES MODELS
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSC)
+  times_bought_together: 57
+  affinity_score: 32.6
+- product_1: Electric Wiper Kit | For Skid Steer Excavator SXS
+  product_2: BOBCAT CAB ENCLOSURE | PRO-SERIES | G-SERIES MODELS
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSDNA)
+  times_bought_together: 47
+  affinity_score: 37.3
+- product_1: 12 Volt Cab Heater | Skid Steer UTV Tractor
+  product_2: BOBCAT CAB ENCLOSURE | PRO-SERIES | C/F-SERIES MODELS
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSDNA)
+  times_bought_together: 46
+  affinity_score: 53.5
+- product_1: Electric Wiper Kit | For Skid Steer Excavator SXS
+  product_2: BOBCAT CAB ENCLOSURE | PRO-SERIES | C/F-SERIES MODELS
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSDNA)
+  times_bought_together: 43
+  affinity_score: 50.0
+- product_1: 12 Volt Cab Heater | Skid Steer UTV Tractor
+  product_2: LED Light Bar | For Skid Steer Excavator Tractor SXS
+  product_line_1: Accessories
+  product_line_2: Accessories
+  times_bought_together: 37
+  affinity_score: 38.9
+- product_1: 12 Volt Cab Heater | Skid Steer UTV Tractor
+  product_2: All-Weather Nylon Skid Steer Cab Enclosure
+  product_line_1: Accessories
+  product_line_2: Nylon Cab Enclosure Kits
+  times_bought_together: 32
+  affinity_score: 36.4
+- product_1: Electric Wiper Kit | For Skid Steer Excavator SXS
+  product_2: LED Light Bar | For Skid Steer Excavator Tractor SXS
+  product_line_1: Accessories
+  product_line_2: Accessories
+  times_bought_together: 31
+  affinity_score: 32.6
+- product_1: 3M 590 Polyurethane Glass Adhesive Sealant
+  product_2: 'KUBOTA SVL -2 REPLACEMENT SKID STEER DOOR | POLYCARBONATE | #V0621-34520'
+  product_line_1: Accessories
+  product_line_2: Replacement Doors & Windows (SSC)
+  times_bought_together: 30
+  affinity_score: 61.2
+- product_1: CM-40 Skid Steer Backup Camera | Eterra
+  product_2: CM-40 CAMERA MOUNTING BRACKET FOR KUBOTA/TAKEUCHI | ETERRA
+  product_line_1: Accessories
+  product_line_2: Accessories
+  times_bought_together: 27
+  affinity_score: 77.1
+- product_1: Electric Wiper Kit | For Skid Steer Excavator SXS
+  product_2: ASV CAB ENCLOSURE | PRO-SERIES | RT 40/50 Models
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSDNA)
+  times_bought_together: 22
+  affinity_score: 44.0
+- product_1: Electric Wiper Kit | For Skid Steer Excavator SXS
+  product_2: CASE CAB ENCLOSURE | PRO-SERIES | 410-450 MODELS
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSDNA)
+  times_bought_together: 18
+  affinity_score: 51.4
+- product_1: Electric Wiper Kit | For Skid Steer Excavator SXS
+  product_2: CASE CAB ENCLOSURE | PRO-SERIES |  SR-SV-TR-TV MODELS
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSDNA)
+  times_bought_together: 18
+  affinity_score: 31.6
+- product_1: ETerra 12 Volt Cab Heater (water sourced heat)
+  product_2: ETerra Cab Heater Installation Kit
+  product_line_1: Accessories
+  product_line_2: Accessories
+  times_bought_together: 18
+  affinity_score: 90.0
+- product_1: Electric Wiper Kit | For Skid Steer Excavator SXS
+  product_2: ETerra 12 Volt Cab Heater (water sourced heat)
+  product_line_1: Accessories
+  product_line_2: Accessories
+  times_bought_together: 18
+  affinity_score: 60.0
+- product_1: 12 Volt Cab Heater | Skid Steer UTV Tractor
+  product_2: CASE CAB ENCLOSURE | PRO-SERIES |  SR-SV-TR-TV MODELS
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSDNA)
+  times_bought_together: 17
+  affinity_score: 29.8
+- product_1: 12 Volt Cab Heater | Skid Steer UTV Tractor
+  product_2: Seat Warmer Kit | Skid Steers | Tractors | Excavators | SXSs
+  product_line_1: Accessories
+  product_line_2: Accessories
+  times_bought_together: 17
+  affinity_score: 54.8
+- product_1: 12 Volt Cab Heater | Skid Steer UTV Tractor
+  product_2: KUBOTA SVL SKID STEER CAB ENCLOSURE | PRO-SERIES
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSC)
+  times_bought_together: 16
+  affinity_score: 22.2
+- product_1: Electric Wiper Kit | For Skid Steer Excavator SXS
+  product_2: KUBOTA SVL SKID STEER CAB ENCLOSURE | PRO-SERIES
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSC)
+  times_bought_together: 15
+  affinity_score: 20.8
+- product_1: 12 Volt Cab Heater | Skid Steer UTV Tractor
+  product_2: JOHN DEERE CAB ENCLOSURE | PRO-SERIES | D-SERIES MODELS
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSDNA)
+  times_bought_together: 15
+  affinity_score: 53.6
+- product_1: 12 Volt Cab Heater | Skid Steer UTV Tractor
+  product_2: ASV CAB ENCLOSURE | PRO-SERIES | RT 40/50 Models
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSDNA)
+  times_bought_together: 15
+  affinity_score: 30.0
+- product_1: Electric Wiper Kit | For Skid Steer Excavator SXS
+  product_2: Replacement Skid Steer Window | Custom Made
+  product_line_1: Accessories
+  product_line_2: Replacement Doors & Windows (SSC)
+  times_bought_together: 14
+  affinity_score: 51.9
+- product_1: 12 Volt Cab Heater | Skid Steer UTV Tractor
+  product_2: CATERPILLAR CAB ENCLOSURE | PRO-SERIES | D-SERIES MODELS
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSDNA)
+  times_bought_together: 14
+  affinity_score: 48.3
+- product_1: 12 Volt Cab Heater | Skid Steer UTV Tractor
+  product_2: TEREX CAB ENCLOSURE | PRO-SERIES | PT 70/80 MODELS
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSDNA)
+  times_bought_together: 14
+  affinity_score: 46.7
+- product_1: Electric Wiper Kit | For Skid Steer Excavator SXS
+  product_2: TEREX CAB ENCLOSURE | PRO-SERIES | PT 70/80 MODELS
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSDNA)
+  times_bought_together: 14
+  affinity_score: 46.7
+- product_1: Skid Steer Hurricane Concrete Mixer Attachment | Eterra
+  product_2: Attachment Controller
+  product_line_1: Attachments
+  product_line_2: Attachments
+  times_bought_together: 14
+  affinity_score: 73.7
+- product_1: Electric Wiper Kit | For Skid Steer Excavator SXS
+  product_2: CASE CAB ENCLOSURE | PRO-SERIES | 1840-1845C MODELS
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSDNA)
+  times_bought_together: 13
+  affinity_score: 52.0
+- product_1: 12 Volt Cab Heater | Skid Steer UTV Tractor
+  product_2: Replacement Skid Steer Window | Custom Made
+  product_line_1: Accessories
+  product_line_2: Replacement Doors & Windows (SSC)
+  times_bought_together: 13
+  affinity_score: 48.1
+- product_1: Electric Wiper Kit | For Skid Steer Excavator SXS
+  product_2: CM-40 Skid Steer Backup Camera | Eterra
+  product_line_1: Accessories
+  product_line_2: Accessories
+  times_bought_together: 13
+  affinity_score: 7.9
+- product_1: Electric Wiper Kit | For Skid Steer Excavator SXS
+  product_2: ETerra Cab Heater Installation Kit
+  product_line_1: Accessories
+  product_line_2: Accessories
+  times_bought_together: 13
+  affinity_score: 65.0
+- product_1: CASE CAB ENCLOSURE | PRO-SERIES | 40XT-95XT MODELS
+  product_2: LED Light Bar | For Skid Steer Excavator Tractor SXS
+  product_line_1: Pro-Series Enclosure Kits (SSC)
+  product_line_2: Accessories
+  times_bought_together: 13
+  affinity_score: 13.7
+- product_1: 12 Volt Cab Heater | Skid Steer UTV Tractor
+  product_2: JOHN DEERE CAB ENCLOSURE | PRO-SERIES | G-SERIES MODELS
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSDNA)
+  times_bought_together: 12
+  affinity_score: 32.4
+- product_1: Electric Wiper Kit | For Skid Steer Excavator SXS
+  product_2: CATERPILLAR CAB ENCLOSURE | PRO-SERIES | D-SERIES MODELS
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSDNA)
+  times_bought_together: 11
+  affinity_score: 37.9
+- product_1: 12 Volt Cab Heater | Skid Steer UTV Tractor
+  product_2: CM-40 Skid Steer Backup Camera | Eterra
+  product_line_1: Accessories
+  product_line_2: Accessories
+  times_bought_together: 11
+  affinity_score: 6.7
+- product_1: 12 Volt Cab Heater | Skid Steer UTV Tractor
+  product_2: CASE CAB ENCLOSURE | PRO-SERIES | 1840-1845C MODELS
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSDNA)
+  times_bought_together: 10
+  affinity_score: 40.0
+- product_1: Electric Wiper Kit | For Skid Steer Excavator SXS
+  product_2: JOHN DEERE CAB ENCLOSURE | PRO-SERIES | D-SERIES MODELS
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSDNA)
+  times_bought_together: 10
+  affinity_score: 35.7
+- product_1: 12 Volt Cab Heater | Skid Steer UTV Tractor
+  product_2: CASE CAB ENCLOSURE | PRO-SERIES | 410-450 MODELS
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSDNA)
+  times_bought_together: 10
+  affinity_score: 28.6
+- product_1: Electric Wiper Kit | For Skid Steer Excavator SXS
+  product_2: JOHN DEERE CAB ENCLOSURE | PRO-SERIES | G-SERIES MODELS
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSDNA)
+  times_bought_together: 10
+  affinity_score: 27.0
+- product_1: Skid Steer Hurricane Concrete Mixer Attachment | Eterra
+  product_2: Attachment Control Device
+  product_line_1: Attachments
+  product_line_2: Attachments
+  times_bought_together: 10
+  affinity_score: 50.0
+- product_1: ETerra 12 Volt Cab Heater (water sourced heat)
+  product_2: CASE CAB ENCLOSURE | PRO-SERIES | 40XT-95XT MODELS
+  product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSC)
+  times_bought_together: 10
+  affinity_score: 33.3
+- product_1: CASE CAB ENCLOSURE | PRO-SERIES | 40XT-95XT MODELS
+  product_2: Replacement Skid Steer Window | Custom Made
+  product_line_1: Pro-Series Enclosure Kits (SSC)
+  product_line_2: Replacement Doors & Windows (SSC)
+  times_bought_together: 9
+  affinity_score: 33.3
+- product_1: Electric Wiper Kit | For Skid Steer Excavator SXS
+  product_2: Seat Warmer Kit | Skid Steers | Tractors | Excavators | SXSs
+  product_line_1: Accessories
+  product_line_2: Accessories
+  times_bought_together: 9
+  affinity_score: 29.0
+product_line_pairs:
+- product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSC)
+  times_bought_together: 551
+  affinity_score: 53.3
+  cross_sell_opportunity: High
+- product_line_1: Accessories
+  product_line_2: Pro-Series Enclosure Kits (SSDNA)
+  times_bought_together: 301
+  affinity_score: 52.3
+  cross_sell_opportunity: High
+- product_line_1: Accessories
+  product_line_2: Nylon Cab Enclosure Kits
+  times_bought_together: 33
+  affinity_score: 37.5
+  cross_sell_opportunity: High
+- product_line_1: Accessories
+  product_line_2: Replacement Doors & Windows (SSC)
+  times_bought_together: 58
+  affinity_score: 24.6
+  cross_sell_opportunity: Medium
+- product_line_1: Pro-Series Enclosure Kits (SSC)
+  product_line_2: Replacement Doors & Windows (SSC)
+  times_bought_together: 11
+  affinity_score: 4.7
+  cross_sell_opportunity: Low
+- product_line_1: Pro-Series Enclosure Kits (SSDNA)
+  product_line_2: Replacement Doors & Windows (SSC)
+  times_bought_together: 11
+  affinity_score: 4.7
+  cross_sell_opportunity: Low
+- product_line_1: Accessories
+  product_line_2: Replacement Doors & Windows (Shields)
+  times_bought_together: 6
+  affinity_score: 1.7
+  cross_sell_opportunity: Low
+- product_line_1: Pro-Series Enclosure Kits (SSC)
+  product_line_2: Pro-Series Enclosure Kits (SSDNA)
+  times_bought_together: 5
+  affinity_score: 0.9
+  cross_sell_opportunity: Low
+bundle_opportunities:
+- products:
+  - 12 Volt Cab Heater | Skid Steer UTV Tractor
+  - Electric Wiper Kit | For Skid Steer Excavator SXS
+  - CASE CAB ENCLOSURE | PRO-SERIES | 40XT-95XT MODELS
+  product_lines:
+  - Accessories
+  - Accessories
+  - Pro-Series Enclosure Kits (SSC)
+  times_purchased_together: 73
+- products:
+  - 12 Volt Cab Heater | Skid Steer UTV Tractor
+  - Electric Wiper Kit | For Skid Steer Excavator SXS
+  - NEW HOLLAND CAB ENCLOSURE | PRO-SERIES | D-SERIES MODELS
+  product_lines:
+  - Accessories
+  - Accessories
+  - Pro-Series Enclosure Kits (SSC)
+  times_purchased_together: 54
+- products:
+  - 12 Volt Cab Heater | Skid Steer UTV Tractor
+  - Electric Wiper Kit | For Skid Steer Excavator SXS
+  - CATERPILLAR CAB ENCLOSURE | PRO-SERIES | A/B-SERIES MODELS
+  product_lines:
+  - Accessories
+  - Accessories
+  - Pro-Series Enclosure Kits (SSC)
+  times_purchased_together: 47
+- products:
+  - 12 Volt Cab Heater | Skid Steer UTV Tractor
+  - Electric Wiper Kit | For Skid Steer Excavator SXS
+  - BOBCAT CAB ENCLOSURE | PRO-SERIES | M-SERIES MODELS
+  product_lines:
+  - Accessories
+  - Accessories
+  - Pro-Series Enclosure Kits (SSC)
+  times_purchased_together: 37
+- products:
+  - 12 Volt Cab Heater | Skid Steer UTV Tractor
+  - Electric Wiper Kit | For Skid Steer Excavator SXS
+  - BOBCAT CAB ENCLOSURE | PRO-SERIES | G-SERIES MODELS
+  product_lines:
+  - Accessories
+  - Accessories
+  - Pro-Series Enclosure Kits (SSDNA)
+  times_purchased_together: 29
+- products:
+  - 12 Volt Cab Heater | Skid Steer UTV Tractor
+  - Electric Wiper Kit | For Skid Steer Excavator SXS
+  - BOBCAT CAB ENCLOSURE | PRO-SERIES | C/F-SERIES MODELS
+  product_lines:
+  - Accessories
+  - Accessories
+  - Pro-Series Enclosure Kits (SSDNA)
+  times_purchased_together: 28
+- products:
+  - 12 Volt Cab Heater | Skid Steer UTV Tractor
+  - Electric Wiper Kit | For Skid Steer Excavator SXS
+  - CASE CAB ENCLOSURE | PRO-SERIES |  SR-SV-TR-TV MODELS
+  product_lines:
+  - Accessories
+  - Accessories
+  - Pro-Series Enclosure Kits (SSDNA)
+  times_purchased_together: 13
+- products:
+  - 12 Volt Cab Heater | Skid Steer UTV Tractor
+  - Electric Wiper Kit | For Skid Steer Excavator SXS
+  - ASV CAB ENCLOSURE | PRO-SERIES | RT 40/50 Models
+  product_lines:
+  - Accessories
+  - Accessories
+  - Pro-Series Enclosure Kits (SSDNA)
+  times_purchased_together: 10
+- products:
+  - 12 Volt Cab Heater | Skid Steer UTV Tractor
+  - Electric Wiper Kit | For Skid Steer Excavator SXS
+  - TEREX CAB ENCLOSURE | PRO-SERIES | PT 70/80 MODELS
+  product_lines:
+  - Accessories
+  - Accessories
+  - Pro-Series Enclosure Kits (SSDNA)
+  times_purchased_together: 9
+- products:
+  - 12 Volt Cab Heater | Skid Steer UTV Tractor
+  - Electric Wiper Kit | For Skid Steer Excavator SXS
+  - CASE CAB ENCLOSURE | PRO-SERIES | 410-450 MODELS
+  product_lines:
+  - Accessories
+  - Accessories
+  - Pro-Series Enclosure Kits (SSDNA)
+  times_purchased_together: 7
+- products:
+  - 12 Volt Cab Heater | Skid Steer UTV Tractor
+  - Electric Wiper Kit | For Skid Steer Excavator SXS
+  - CATERPILLAR CAB ENCLOSURE | PRO-SERIES | D-SERIES MODELS
+  product_lines:
+  - Accessories
+  - Accessories
+  - Pro-Series Enclosure Kits (SSDNA)
+  times_purchased_together: 7
+- products:
+  - 12 Volt Cab Heater | Skid Steer UTV Tractor
+  - Electric Wiper Kit | For Skid Steer Excavator SXS
+  - KUBOTA SVL SKID STEER CAB ENCLOSURE | PRO-SERIES
+  product_lines:
+  - Accessories
+  - Accessories
+  - Pro-Series Enclosure Kits (SSC)
+  times_purchased_together: 7
+- products:
+  - 12 Volt Cab Heater | Skid Steer UTV Tractor
+  - Electric Wiper Kit | For Skid Steer Excavator SXS
+  - JOHN DEERE CAB ENCLOSURE | PRO-SERIES | D-SERIES MODELS
+  product_lines:
+  - Accessories
+  - Accessories
+  - Pro-Series Enclosure Kits (SSDNA)
+  times_purchased_together: 7
+- products:
+  - 12 Volt Cab Heater | Skid Steer UTV Tractor
+  - Electric Wiper Kit | For Skid Steer Excavator SXS
+  - CASE CAB ENCLOSURE | PRO-SERIES | 1840-1845C MODELS
+  product_lines:
+  - Accessories
+  - Accessories
+  - Pro-Series Enclosure Kits (SSDNA)
+  times_purchased_together: 6
+- products:
+  - 12 Volt Cab Heater | Skid Steer UTV Tractor
+  - Electric Wiper Kit | For Skid Steer Excavator SXS
+  - JOHN DEERE CAB ENCLOSURE | PRO-SERIES | G-SERIES MODELS
+  product_lines:
+  - Accessories
+  - Accessories
+  - Pro-Series Enclosure Kits (SSDNA)
+  times_purchased_together: 6
+- products:
+  - 12 Volt Cab Heater | Skid Steer UTV Tractor
+  - CASE CAB ENCLOSURE | PRO-SERIES | 40XT-95XT MODELS
+  - LED Light Bar | For Skid Steer Excavator Tractor SXS
+  product_lines:
+  - Accessories
+  - Pro-Series Enclosure Kits (SSC)
+  - Accessories
+  times_purchased_together: 5
+- products:
+  - Electric Wiper Kit | For Skid Steer Excavator SXS
+  - CM-40 Skid Steer Backup Camera | Eterra
+  - BOBCAT CAB ENCLOSURE | PRO-SERIES | M-SERIES MODELS
+  product_lines:
+  - Accessories
+  - Accessories
+  - Pro-Series Enclosure Kits (SSC)
+  times_purchased_together: 4
+- products:
+  - ETERRA PDX-1000 POST DRIVER | SKID STEER ATTACHMENT
+  - Attachment Control Device
+  - Model Type
+  product_lines:
+  - Attachments
+  - Attachments
+  - Attachments
+  times_purchased_together: 4
+- products:
+  - 12 Volt Cab Heater | Skid Steer UTV Tractor
+  - Electric Wiper Kit | For Skid Steer Excavator SXS
+  - LED Light Bar | For Skid Steer Excavator Tractor SXS
+  product_lines:
+  - Accessories
+  - Accessories
+  - Accessories
+  times_purchased_together: 4
+- products:
+  - 12 Volt Cab Heater | Skid Steer UTV Tractor
+  - Electric Wiper Kit | For Skid Steer Excavator SXS
+  - JOHN DEERE CAB ENCLOSURE | PRO-SERIES | E-SERIES MODELS
+  product_lines:
+  - Accessories
+  - Accessories
+  - Pro-Series Enclosure Kits (SSDNA)
+  times_purchased_together: 3

@@ -1,0 +1,129 @@
+# Campaign Optimization Log
+# Track all major changes and their impact
+
+optimizations:
+  - date: "2026-01-24"
+    campaign_id: "22897590378"
+    campaign_name: "Door/Window Search"
+    customer_id: "1297582970"
+    
+    changes_made:
+      - type: "bid_increase"
+        plan_id: "ccc11d6bbb94675a"
+        description: "Increased bids on 5 high-performing keywords"
+        keywords:
+          - keyword: "case 1845c cab enclosure"
+            match_type: "EXACT"
+            old_bid: "$0.01"
+            new_bid: "$3.00"
+            reason: "Best performer: $2,273 value, $18.36 cost/conv, 27.9% CTR"
+          
+          - keyword: "skid steer cab"
+            match_type: "EXACT"
+            old_bid: "$0.01"
+            new_bid: "$3.50"
+            reason: "Converting at $52.55, excellent 23.7% CTR"
+          
+          - keyword: "plexiglass skid steer door"
+            match_type: "PHRASE"
+            old_bid: "$0.01"
+            new_bid: "$2.50"
+            reason: "Low cost/conv $20.81, good CTR 11.9%"
+          
+          - keyword: "skid steer front door"
+            match_type: "PHRASE"
+            old_bid: "$0.01"
+            new_bid: "$2.00"
+            reason: "Converting"
+          
+          - keyword: "skid steer door"
+            match_type: "PHRASE"
+            old_bid: "$0.01"
+            new_bid: "$1.50"
+            reason: "0.5 conversions"
+      
+      - type: "pause_keywords"
+        plan_id: "7e13e0e6841dc817"
+        description: "Paused 6 underperforming keywords"
+        keywords_paused: 6
+        monthly_savings: "$589"
+        keywords:
+          - "new holland cab door replacement"
+          - "replacement cab door"
+          - "skid loader enclosure"
+          - "skid steer door kit"
+          - "kubota cab door"
+          - "case cab door replacement"
+      
+      - type: "negative_keywords"
+        plan_id: "a3ef004e29a16a27"
+        description: "Added 12 data-driven negative keywords"
+        campaign_level: true
+        monthly_savings: "$182"
+        negatives_added:
+          - "all skid steers"
+          - "all skid steer"
+          - "allskidsteers"
+          - "allskidsteer"
+          - "skid steer solutions"
+          - "skidsteersolutions"
+          - "skid heaven"
+          - "bank owned"
+          - "for sale"
+          - "craigslist"
+          - "ebay"
+          - "online free"
+      
+      - type: "bid_increase_high_value"
+        plan_id: "6c9c1782fdb14d12"
+        description: "Aggressive bid increase on high-value Kubota term"
+        keywords:
+          - keyword: "kubota cab enclosure kit"
+            match_type: "PHRASE"
+            ad_group: "Kubota Ad Group"
+            old_bid: "$0.01"
+            new_bid: "$10.00"
+            reason: "High-value product ($2,000-$2,800), 8% conversion rate, 2 conversions all-time"
+    
+    analysis_period:
+      initial: "Last 30 days"
+      comprehensive: "All-time campaign history"
+      conversions_30_days: 6
+      conversions_all_time: 26
+      insight: "Full history revealed 'kubota cab enclosure kit' opportunity missed in 30-day analysis"
+    
+    expected_impact:
+      monthly_waste_eliminated: "$771"
+      estimated_new_conversions: "15-25/month"
+      estimated_revenue: "$15,000-$30,000/month"
+      projected_roas: "5-10x"
+    
+    monitoring_plan:
+      check_frequency: "Weekly for first month, then bi-weekly"
+      key_metrics:
+        - "Conversions on bid-increased keywords"
+        - "Impression share on 'kubota cab enclosure kit'"
+        - "Overall campaign ROAS"
+        - "Budget pacing (may need increase from $145/day)"
+      
+      adjustment_triggers:
+        - "If ROAS drops below 3x, review and adjust"
+        - "If budget limiting, consider increase to $175-200/day"
+        - "If 'kubota cab enclosure kit' CPC exceeds $15, evaluate competition"
+    
+    notes:
+      - "User confirmed 'all skid steers' is competitor (allskidsteers.com), keep as negative"
+      - "Kubota cab enclosure kits are high-margin products ($2,000-$2,800)"
+      - "User sells replacement doors and enclosure kits (not negatives)"
+      - "User sells windows for 580k backhoes and vinyl enclosures"
+      - "Full campaign history analysis crucial for finding hidden opportunities"
+
+# Template for future optimizations:
+# - date: "YYYY-MM-DD"
+#   campaign_id: ""
+#   campaign_name: ""
+#   customer_id: ""
+#   changes_made: []
+#   expected_impact: {}
+#   actual_impact: {}  # Fill in after monitoring period
+

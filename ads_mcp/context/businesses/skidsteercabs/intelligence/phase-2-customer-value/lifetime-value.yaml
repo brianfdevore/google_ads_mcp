@@ -1,0 +1,133 @@
+metadata:
+  generated_at: '2026-01-25T11:54:29.752662'
+  analysis_period: All-time
+  total_orders_analyzed: 6033
+summary:
+  total_customers: 4080
+  one_time_customers: 3771
+  repeat_customers: 309
+  repeat_rate_percent: 7.6
+  total_revenue: 5426123.56
+  avg_clv: 1329.93
+  avg_orders_per_customer: 1.46
+  high_value_customers: 1933
+  medium_value_customers: 574
+  low_value_customers: 1573
+  note: Margins calculated using target margins from product-lines.yaml
+by_product_line:
+- product_line: Pro-Series Enclosure Kits (SSC)
+  customer_count: 951
+  total_orders: 989
+  total_revenue: 1631981.06
+  target_margin_percent: 45
+  estimated_total_margin: 734391.48
+  avg_clv: 1716.07
+  avg_margin_per_customer: 772.23
+  avg_orders_per_customer: 1.04
+  max_cpa_recommendation: 231.67
+- product_line: Accessories
+  customer_count: 2172
+  total_orders: 3786
+  total_revenue: 1012116.48
+  target_margin_percent: 40
+  estimated_total_margin: 404846.59
+  avg_clv: 465.98
+  avg_margin_per_customer: 186.39
+  avg_orders_per_customer: 1.74
+  max_cpa_recommendation: 55.92
+- product_line: Pro-Series Enclosure Kits (SSDNA)
+  customer_count: 551
+  total_orders: 564
+  total_revenue: 916909.17
+  target_margin_percent: 25
+  estimated_total_margin: 229227.29
+  avg_clv: 1664.08
+  avg_margin_per_customer: 416.02
+  avg_orders_per_customer: 1.02
+  max_cpa_recommendation: 124.81
+- product_line: Attachments
+  customer_count: 232
+  total_orders: 253
+  total_revenue: 804258.73
+  target_margin_percent: 20
+  estimated_total_margin: 160851.75
+  avg_clv: 3466.63
+  avg_margin_per_customer: 693.33
+  avg_orders_per_customer: 1.09
+  max_cpa_recommendation: 208.0
+- product_line: Replacement Doors & Windows (Shields)
+  customer_count: 309
+  total_orders: 335
+  total_revenue: 362363.0
+  target_margin_percent: 40
+  estimated_total_margin: 144945.2
+  avg_clv: 1172.7
+  avg_margin_per_customer: 469.08
+  avg_orders_per_customer: 1.08
+  max_cpa_recommendation: 140.72
+- product_line: Heavy Equipment Parts
+  customer_count: 58
+  total_orders: 63
+  total_revenue: 229669.05
+  target_margin_percent: 25
+  estimated_total_margin: 57417.26
+  avg_clv: 3959.81
+  avg_margin_per_customer: 989.95
+  avg_orders_per_customer: 1.09
+  max_cpa_recommendation: 296.99
+- product_line: Replacement Doors & Windows (Depco)
+  customer_count: 440
+  total_orders: 475
+  total_revenue: 141691.52
+  target_margin_percent: 35
+  estimated_total_margin: 49592.03
+  avg_clv: 322.03
+  avg_margin_per_customer: 112.71
+  avg_orders_per_customer: 1.08
+  max_cpa_recommendation: 33.81
+- product_line: Replacement Doors & Windows (SSC)
+  customer_count: 226
+  total_orders: 231
+  total_revenue: 118751.69
+  target_margin_percent: 60
+  estimated_total_margin: 71251.01
+  avg_clv: 525.45
+  avg_margin_per_customer: 315.27
+  avg_orders_per_customer: 1.02
+  max_cpa_recommendation: 94.58
+- product_line: Nylon Cab Enclosure Kits
+  customer_count: 86
+  total_orders: 87
+  total_revenue: 41402.19
+  target_margin_percent: 30
+  estimated_total_margin: 12420.66
+  avg_clv: 481.42
+  avg_margin_per_customer: 144.43
+  avg_orders_per_customer: 1.01
+  max_cpa_recommendation: 43.33
+- product_line: Uncategorized
+  customer_count: 16
+  total_orders: 16
+  total_revenue: 2281.01
+  target_margin_percent: 30
+  estimated_total_margin: 684.3
+  avg_clv: 142.56
+  avg_margin_per_customer: 42.77
+  avg_orders_per_customer: 1.0
+  max_cpa_recommendation: 12.83
+customer_segments:
+  high_value:
+    definition: CLV >= $1,000
+    count: 1933
+    avg_clv: 2439.07
+    avg_orders: 1.93
+  medium_value:
+    definition: $500 <= CLV < $1,000
+    count: 574
+    avg_clv: 691.35
+    avg_orders: 1.09
+  low_value:
+    definition: CLV < $500
+    count: 1573
+    avg_clv: 199.98
+    avg_orders: 1.02

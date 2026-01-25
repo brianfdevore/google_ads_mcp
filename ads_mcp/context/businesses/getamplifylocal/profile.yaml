@@ -1,0 +1,62 @@
+# GetAmplifyLocal.com Company Profile
+# Last Updated: 2026-01-24
+# Status: Template - Needs to be filled out
+
+company:
+  name: "Amplify Local"
+  legal_name: "TBD"
+  founded: "TBD"
+  website: "https://getamplifylocal.com"
+  google_ads_customer_id: "TBD"
+  
+business_model:
+  type: "SaaS/Services"
+  primary_channel: "TBD"
+  pricing_model: "TBD"  # Subscription? Tiered? Usage-based?
+  
+product:
+  description: "TBD"
+  
+  key_features:
+    - "TBD"
+  
+  pricing_tiers:
+    - name: "TBD"
+      price: "TBD"
+      features: []
+
+target_customers:
+  primary_personas:
+    - name: "TBD"
+      description: "TBD"
+      industry: "TBD"
+      company_size: "TBD"
+      pain_points: []
+      goals: []
+
+marketing:
+  goals:
+    primary: "TBD"  # User acquisition? Trial signups?
+    secondary: []
+  
+  kpis:
+    - metric: "TBD"
+      target: "TBD"
+  
+  budget:
+    monthly: "TBD"
+    allocation:
+      google_ads: "TBD"
+  
+  customer_acquisition:
+    target_cac: "TBD"
+    target_ltv: "TBD"
+    ltv_cac_ratio: "TBD"
+
+competitive_advantages:
+  - "TBD"
+
+notes:
+  - "This is a template. Fill out with actual business information."
+  - "Update google_ads_customer_id when account is created"
+

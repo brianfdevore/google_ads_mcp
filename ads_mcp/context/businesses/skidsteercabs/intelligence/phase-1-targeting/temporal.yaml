@@ -1,0 +1,356 @@
+metadata:
+  generated_at: '2026-01-25T11:28:26.907367'
+  customer_id: '1297582970'
+  data_period: All-time
+summary:
+  total_impressions: 8761723
+  total_clicks: 145832
+  total_conversions: 469.0
+  total_cost: 83113.43
+  total_conversion_value: 194428.4
+  overall_ctr: 1.66
+  overall_conversion_rate: 0.32
+  overall_roas: 2.34
+by_day_of_week:
+- day_of_week: TUESDAY
+  impressions: 1222086
+  clicks: 20798
+  conversions: 93.0
+  conversion_value: 46388.64
+  cost: 13967.04
+  ctr: 1.7
+  conversion_rate: 0.45
+  cost_per_conversion: 150.18
+  roas: 3.32
+  recommendation: +20% bid adjustment - Strong performance
+- day_of_week: MONDAY
+  impressions: 1282361
+  clicks: 21392
+  conversions: 82.4
+  conversion_value: 29783.46
+  cost: 14945.48
+  ctr: 1.67
+  conversion_rate: 0.39
+  cost_per_conversion: 181.38
+  roas: 1.99
+  recommendation: No adjustment - Average performance
+- day_of_week: THURSDAY
+  impressions: 1237471
+  clicks: 20920
+  conversions: 81.66
+  conversion_value: 29707.18
+  cost: 12617.18
+  ctr: 1.69
+  conversion_rate: 0.39
+  cost_per_conversion: 154.5
+  roas: 2.35
+  recommendation: No adjustment - Average performance
+- day_of_week: WEDNESDAY
+  impressions: 1202244
+  clicks: 20262
+  conversions: 79.67
+  conversion_value: 25068.41
+  cost: 13180.14
+  ctr: 1.69
+  conversion_rate: 0.39
+  cost_per_conversion: 165.44
+  roas: 1.9
+  recommendation: No adjustment - Average performance
+- day_of_week: FRIDAY
+  impressions: 1232139
+  clicks: 20813
+  conversions: 63.17
+  conversion_value: 21513.8
+  cost: 11729.2
+  ctr: 1.69
+  conversion_rate: 0.3
+  cost_per_conversion: 185.69
+  roas: 1.83
+  recommendation: No adjustment - Average performance
+- day_of_week: SATURDAY
+  impressions: 1263228
+  clicks: 20632
+  conversions: 41.0
+  conversion_value: 18721.81
+  cost: 8866.81
+  ctr: 1.63
+  conversion_rate: 0.2
+  cost_per_conversion: 216.26
+  roas: 2.11
+  recommendation: No adjustment - Average performance
+- day_of_week: SUNDAY
+  impressions: 1322194
+  clicks: 21015
+  conversions: 28.1
+  conversion_value: 23245.1
+  cost: 7807.58
+  ctr: 1.59
+  conversion_rate: 0.13
+  cost_per_conversion: 277.85
+  roas: 2.98
+  recommendation: +10% bid adjustment - Above average
+by_hour:
+- hour: 0
+  impressions: 406223
+  clicks: 6033
+  conversions: 2.0
+  conversion_value: 1126.0
+  cost: 2134.26
+  ctr: 1.49
+  conversion_rate: 0.03
+  cost_per_conversion: 1067.13
+  roas: 0.53
+  recommendation: -30% bid adjustment or exclude - Very poor performance
+- hour: 1
+  impressions: 222525
+  clicks: 3581
+  conversions: 1.0
+  conversion_value: 1075.0
+  cost: 1145.61
+  ctr: 1.61
+  conversion_rate: 0.03
+  cost_per_conversion: 1145.61
+  roas: 0.94
+  recommendation: -20% bid adjustment - Poor performance
+- hour: 2
+  impressions: 155272
+  clicks: 2427
+  conversions: 1.0
+  conversion_value: 119.0
+  cost: 747.44
+  ctr: 1.56
+  conversion_rate: 0.04
+  cost_per_conversion: 747.44
+  roas: 0.16
+  recommendation: -30% bid adjustment or exclude - Very poor performance
+- hour: 3
+  impressions: 109148
+  clicks: 1553
+  conversions: 2.0
+  conversion_value: 994.37
+  cost: 484.79
+  ctr: 1.42
+  conversion_rate: 0.13
+  cost_per_conversion: 242.4
+  roas: 2.05
+  recommendation: No adjustment - Average performance
+- hour: 4
+  impressions: 87075
+  clicks: 1401
+  conversions: 0.0
+  conversion_value: 0.0
+  cost: 523.46
+  ctr: 1.61
+  conversion_rate: 0.0
+  cost_per_conversion: 0
+  roas: 0.0
+  recommendation: -30% bid adjustment or exclude - Very poor performance
+- hour: 5
+  impressions: 92971
+  clicks: 1489
+  conversions: 1.0
+  conversion_value: 2168.0
+  cost: 595.01
+  ctr: 1.6
+  conversion_rate: 0.07
+  cost_per_conversion: 595.01
+  roas: 3.64
+  recommendation: +20% bid adjustment - Strong performance
+- hour: 6
+  impressions: 138694
+  clicks: 2311
+  conversions: 5.0
+  conversion_value: 123.0
+  cost: 982.28
+  ctr: 1.67
+  conversion_rate: 0.22
+  cost_per_conversion: 196.46
+  roas: 0.13
+  recommendation: -30% bid adjustment or exclude - Very poor performance
+- hour: 7
+  impressions: 234036
+  clicks: 3831
+  conversions: 5.0
+  conversion_value: 2617.94
+  cost: 1937.05
+  ctr: 1.64
+  conversion_rate: 0.13
+  cost_per_conversion: 387.41
+  roas: 1.35
+  recommendation: -10% bid adjustment - Below average
+- hour: 8
+  impressions: 345574
+  clicks: 5758
+  conversions: 26.0
+  conversion_value: 13702.26
+  cost: 4832.23
+  ctr: 1.67
+  conversion_rate: 0.45
+  cost_per_conversion: 185.86
+  roas: 2.84
+  recommendation: +10% bid adjustment - Above average
+- hour: 9
+  impressions: 434058
+  clicks: 7399
+  conversions: 46.0
+  conversion_value: 16954.3
+  cost: 6842.66
+  ctr: 1.7
+  conversion_rate: 0.62
+  cost_per_conversion: 148.75
+  roas: 2.48
+  recommendation: No adjustment - Average performance
+- hour: 10
+  impressions: 480451
+  clicks: 8395
+  conversions: 60.5
+  conversion_value: 14800.92
+  cost: 7905.7
+  ctr: 1.75
+  conversion_rate: 0.72
+  cost_per_conversion: 130.68
+  roas: 1.87
+  recommendation: No adjustment - Average performance
+- hour: 11
+  impressions: 486658
+  clicks: 8469
+  conversions: 56.9
+  conversion_value: 23101.89
+  cost: 7687.16
+  ctr: 1.74
+  conversion_rate: 0.67
+  cost_per_conversion: 135.1
+  roas: 3.01
+  recommendation: +10% bid adjustment - Above average
+- hour: 12
+  impressions: 489755
+  clicks: 8354
+  conversions: 45.67
+  conversion_value: 8048.32
+  cost: 7081.31
+  ctr: 1.71
+  conversion_rate: 0.55
+  cost_per_conversion: 155.07
+  roas: 1.14
+  recommendation: -20% bid adjustment - Poor performance
+- hour: 13
+  impressions: 483788
+  clicks: 8281
+  conversions: 42.6
+  conversion_value: 19593.17
+  cost: 6009.69
+  ctr: 1.71
+  conversion_rate: 0.51
+  cost_per_conversion: 141.07
+  roas: 3.26
+  recommendation: +20% bid adjustment - Strong performance
+- hour: 14
+  impressions: 481121
+  clicks: 8128
+  conversions: 34.73
+  conversion_value: 15494.91
+  cost: 5839.91
+  ctr: 1.69
+  conversion_rate: 0.43
+  cost_per_conversion: 168.14
+  roas: 2.65
+  recommendation: +10% bid adjustment - Above average
+- hour: 15
+  impressions: 478317
+  clicks: 8049
+  conversions: 31.5
+  conversion_value: 11873.12
+  cost: 5660.9
+  ctr: 1.68
+  conversion_rate: 0.39
+  cost_per_conversion: 179.71
+  roas: 2.1
+  recommendation: No adjustment - Average performance
+- hour: 16
+  impressions: 479931
+  clicks: 8057
+  conversions: 34.0
+  conversion_value: 11451.19
+  cost: 5000.15
+  ctr: 1.68
+  conversion_rate: 0.42
+  cost_per_conversion: 147.06
+  roas: 2.29
+  recommendation: No adjustment - Average performance
+- hour: 17
+  impressions: 452318
+  clicks: 7728
+  conversions: 18.67
+  conversion_value: 11713.32
+  cost: 3602.93
+  ctr: 1.71
+  conversion_rate: 0.24
+  cost_per_conversion: 193.01
+  roas: 3.25
+  recommendation: +20% bid adjustment - Strong performance
+- hour: 18
+  impressions: 450853
+  clicks: 7505
+  conversions: 14.37
+  conversion_value: 8899.33
+  cost: 2753.32
+  ctr: 1.66
+  conversion_rate: 0.19
+  cost_per_conversion: 191.65
+  roas: 3.23
+  recommendation: +20% bid adjustment - Strong performance
+- hour: 19
+  impressions: 482590
+  clicks: 7912
+  conversions: 12.07
+  conversion_value: 7347.1
+  cost: 2689.92
+  ctr: 1.64
+  conversion_rate: 0.15
+  cost_per_conversion: 222.92
+  roas: 2.73
+  recommendation: +10% bid adjustment - Above average
+- hour: 20
+  impressions: 504466
+  clicks: 8472
+  conversions: 12.0
+  conversion_value: 8907.88
+  cost: 2631.47
+  ctr: 1.68
+  conversion_rate: 0.14
+  cost_per_conversion: 219.29
+  roas: 3.39
+  recommendation: +20% bid adjustment - Strong performance
+- hour: 21
+  impressions: 499513
+  clicks: 8494
+  conversions: 4.0
+  conversion_value: 2803.0
+  cost: 2582.85
+  ctr: 1.7
+  conversion_rate: 0.05
+  cost_per_conversion: 645.71
+  roas: 1.09
+  recommendation: -20% bid adjustment - Poor performance
+- hour: 22
+  impressions: 433514
+  clicks: 7086
+  conversions: 8.0
+  conversion_value: 9902.1
+  cost: 1959.14
+  ctr: 1.63
+  conversion_rate: 0.11
+  cost_per_conversion: 244.89
+  roas: 5.05
+  recommendation: +20% bid adjustment - Strong performance
+- hour: 23
+  impressions: 332872
+  clicks: 5119
+  conversions: 5.0
+  conversion_value: 1612.29
+  cost: 1484.19
+  ctr: 1.54
+  conversion_rate: 0.1
+  cost_per_conversion: 296.84
+  roas: 1.09
+  recommendation: -20% bid adjustment - Poor performance

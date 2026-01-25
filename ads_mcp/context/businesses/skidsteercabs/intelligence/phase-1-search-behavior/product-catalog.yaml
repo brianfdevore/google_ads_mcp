@@ -1,0 +1,465 @@
+generated_at: '2026-01-25T13:15:26.171606'
+product_lines:
+  pro_series_ssdna:
+    product_line: Pro-Series Enclosure Kits (SSDNA)
+    product_line_key: pro_series_ssdna
+    shopify_tag: pro-series-kit-ssdna
+    target_margin_pct: 25
+    total_products: 23
+    ad_groups:
+    - id: 9024125763823
+      title: ASV CAB ENCLOSURE | PRO-SERIES | RC/PT Models
+      handle: asv-cab-enclosure-pro-series-rc-pt-models
+      url: https://skidsteercabs.com/products/asv-cab-enclosure-pro-series-rc-pt-models
+      tags:
+      - asv-cab
+      - backup-camera-system-for-skid-steer-loaders
+      - electric-cab-heater
+      - electric-wiper-kit
+      - LED Light Bar
+      - pro-series-kit
+      - pro-series-kit-ssdna
+      variants_count: 2
+      ad_group_name: ASV CAB ENCLOSURE - RC/PT Models
+    - id: 9525522631
+      title: ASV CAB ENCLOSURE | PRO-SERIES | RT 40/50 Models
+      handle: extreme-duty-asv-cab-enclosure
+      url: https://skidsteercabs.com/products/extreme-duty-asv-cab-enclosure
+      tags:
+      - asv-cab
+      - backup-camera-system-for-skid-steer-loaders
+      - electric-cab-heater
+      - electric-wiper-kit
+      - LED Light Bar
+      - pro-series-kit
+      - pro-series-kit-ssdna
+      variants_count: 2
+      ad_group_name: ASV CAB ENCLOSURE - RT 40/50 Models
+    - id: 9024126484719
+      title: ASV CAB ENCLOSURE | PRO-SERIES | SR 70/80 Models
+      handle: asv-cab-enclosure-pro-series-sr-70-80-models
+      url: https://skidsteercabs.com/products/asv-cab-enclosure-pro-series-sr-70-80-models
+      tags:
+      - asv-cab
+      - backup-camera-system-for-skid-steer-loaders
+      - electric-cab-heater
+      - electric-wiper-kit
+      - LED Light Bar
+      - pro-series-kit
+      - pro-series-kit-ssdna
+      variants_count: 2
+      ad_group_name: ASV CAB ENCLOSURE - SR 70/80 Models
+    - id: 1327055208525
+      title: BOBCAT CAB ENCLOSURE | PRO-SERIES | C/F-SERIES MODELS
+      handle: bobcat-f-series-cab-enclosure-pro-series
+      url: https://skidsteercabs.com/products/bobcat-f-series-cab-enclosure-pro-series
+      tags:
+      - backup-camera-system-for-skid-steer-loaders
+      - bobcat-cab
+      - buckets
+      - electric-cab-heater
+      - electric-wiper-kit
+      - LED Light Bar
+      - pro-series-kit
+      - pro-series-kit-ssdna
+      variants_count: 4
+      ad_group_name: BOBCAT CAB ENCLOSURE - C/F-SERIES MODELS
+    - id: 1327096037453
+      title: BOBCAT CAB ENCLOSURE | PRO-SERIES | G-SERIES MODELS
+      handle: bobcat-g-series-cab-enclosure-pro-series
+      url: https://skidsteercabs.com/products/bobcat-g-series-cab-enclosure-pro-series
+      tags:
+      - backup-camera-system-for-skid-steer-loaders
+      - bobcat-cab
+      - buckets
+      - electric-cab-heater
+      - electric-wiper-kit
+      - LED Light Bar
+      - pro-series-kit
+      - pro-series-kit-ssdna
+      variants_count: 4
+      ad_group_name: BOBCAT CAB ENCLOSURE - G-SERIES MODELS
+    - id: 7974742229231
+      title: CASE CAB ENCLOSURE | PRO-SERIES |  SR-SV-TR-TV MODELS
+      handle: case-cab-enclosure-pro-series-alpha-sr-sv-tr-tv-models
+      url: https://skidsteercabs.com/products/case-cab-enclosure-pro-series-alpha-sr-sv-tr-tv-models
+      tags:
+      - backup-camera-system-for-skid-steer-loaders
+      - case-cab
+      - electric-cab-heater
+      - electric-wiper-kit
+      - featured-products
+      - LED Light Bar
+      - pro-series-kit
+      - pro-series-kit-ssdna
+      - ssc-manufactured
+      variants_count: 4
+      ad_group_name: CASE CAB ENCLOSURE -  SR-SV-TR-TV MODELS
+    - id: 7974700941551
+      title: CASE CAB ENCLOSURE | PRO-SERIES | 1840-1845C MODELS
+      handle: case-cab-enclosure-pro-series-1840-1845c-models
+      url: https://skidsteercabs.com/products/case-cab-enclosure-pro-series-1840-1845c-models
+      tags:
+      - backup-camera-system-for-skid-steer-loaders
+      - case-cab
+      - electric-cab-heater
+      - electric-wiper-kit
+      - LED Light Bar
+      - pro-series-kit
+      - pro-series-kit-ssdna
+      variants_count: 2
+      ad_group_name: CASE CAB ENCLOSURE - 1840-1845C MODELS
+    - id: 7974719979759
+      title: CASE CAB ENCLOSURE | PRO-SERIES | 410-450 MODELS
+      handle: case-cab-enclosure-pro-series-410-450-models
+      url: https://skidsteercabs.com/products/case-cab-enclosure-pro-series-410-450-models
+      tags:
+      - backup-camera-system-for-skid-steer-loaders
+      - case-cab
+      - electric-cab-heater
+      - electric-wiper-kit
+      - LED Light Bar
+      - pro-series-kit
+      - pro-series-kit-ssdna
+      variants_count: 6
+      ad_group_name: CASE CAB ENCLOSURE - 410-450 MODELS
+    - id: 6701282426957
+      title: CATERPILLAR CAB ENCLOSURE | PRO-SERIES | D-SERIES MODELS
+      handle: caterpillar-d-series-cab-enclosure-pro-series
+      url: https://skidsteercabs.com/products/caterpillar-d-series-cab-enclosure-pro-series
+      tags:
+      - backup-camera-system-for-skid-steer-loaders
+      - caterpillar-cab
+      - electric-cab-heater
+      - electric-wiper-kit
+      - LED Light Bar
+      - pro-series-kit
+      - pro-series-kit-ssdna
+      variants_count: 2
+      ad_group_name: CATERPILLAR CAB ENCLOSURE - D-SERIES MODELS
+    - id: 8181824454895
+      title: GEHL R/RT| MANITOU | MUSTANG ENCLOSURE | PRO-SERIES
+      handle: gehl-manitou-mustan-enclsoure-pro-series
+      url: https://skidsteercabs.com/products/gehl-manitou-mustan-enclsoure-pro-series
+      tags:
+      - backup-camera-system-for-skid-steer-loaders
+      - electric-cab-heater
+      - electric-wiper-kit
+      - gehl
+      - gehl-cab
+      - LED Light Bar
+      - manitou
+      - manitou-cab
+      - mustang
+      - mustang-cab
+      - pro-series-kit
+      - pro-series-kit-ssdna
+      variants_count: 2
+      ad_group_name: GEHL R/RT| MANITOU - MUSTANG ENCLOSURE - PRO-SERIES
+    - id: 9001961259247
+      title: "JOHN DEERE CAB ENCLOSURE | PRO-SERIES | 200\u2013300 SERIES"
+      handle: deere-200-300-series-skid-steer-cab-enclosure-pro-series
+      url: https://skidsteercabs.com/products/deere-200-300-series-skid-steer-cab-enclosure-pro-series
+      tags:
+      - backup-camera-system-for-skid-steer-loaders
+      - electric-cab-heater
+      - electric-wiper-kit
+      - jd-cab
+      - LED Light Bar
+      - pro-series-kit
+      - pro-series-kit-ssdna
+      - ssc-manufactured
+      variants_count: 2
+      ad_group_name: "JOHN DEERE CAB ENCLOSURE - 200\u2013300 SERIES"
+    - id: 6697399353421
+      title: JOHN DEERE CAB ENCLOSURE | PRO-SERIES | D-SERIES MODELS
+      handle: john-deere-cab-enclosure-pro-series
+      url: https://skidsteercabs.com/products/john-deere-cab-enclosure-pro-series
+      tags:
+      - backup-camera-system-for-skid-steer-loaders
+      - electric-cab-heater
+      - electric-wiper-kit
+      - jd-cab
+      - LED Light Bar
+      - pro-series-kit
+      - pro-series-kit-ssdna
+      variants_count: 2
+      ad_group_name: JOHN DEERE CAB ENCLOSURE - D-SERIES MODELS
+    - id: 8185396920559
+      title: JOHN DEERE CAB ENCLOSURE | PRO-SERIES | E-SERIES MODELS
+      handle: john-deere-cab-enclosure-314g-315-316gr-317g-318g-319g-skid-steer-door
+      url: https://skidsteercabs.com/products/john-deere-cab-enclosure-314g-315-316gr-317g-318g-319g-skid-steer-door
+      tags:
+      - backup-camera-system-for-skid-steer-loaders
+      - electric-cab-heater
+      - electric-wiper-kit
+      - jd-cab
+      - LED Light Bar
+      - pro-series-kit
+      - pro-series-kit-ssdna
+      variants_count: 2
+      ad_group_name: JOHN DEERE CAB ENCLOSURE - E-SERIES MODELS
+    - id: 6697465118797
+      title: JOHN DEERE CAB ENCLOSURE | PRO-SERIES | G-SERIES MODELS
+      handle: copy-of-john-deere-g-series-cab-enclosure-pro-series
+      url: https://skidsteercabs.com/products/copy-of-john-deere-g-series-cab-enclosure-pro-series
+      tags:
+      - backup-camera-system-for-skid-steer-loaders
+      - electric-cab-heater
+      - electric-wiper-kit
+      - jd-cab
+      - LED Light Bar
+      - pro-series-kit
+      - pro-series-kit-ssdna
+      variants_count: 2
+      ad_group_name: JOHN DEERE CAB ENCLOSURE - G-SERIES MODELS
+    - id: 9028015259887
+      title: NEW HOLLAND CAB ENCLOSURE | PRO-SERIES | ALPHA MAX SERIES MODELS
+      handle: new-holland-cab-enclosure-pro-series-alpha-max-series-models
+      url: https://skidsteercabs.com/products/new-holland-cab-enclosure-pro-series-alpha-max-series-models
+      tags:
+      - backup-camera-system-for-skid-steer-loaders
+      - electric-cab-heater
+      - electric-wiper-kit
+      - LED Light Bar
+      - new-holland-cab
+      - pro-series-kit
+      - pro-series-kit-ssdna
+      variants_count: 2
+      ad_group_name: NEW HOLLAND CAB ENCLOSURE - ALPHA MAX SERIES MODELS
+    - id: 9028014178543
+      title: NEW HOLLAND CAB ENCLOSURE | PRO-SERIES | ALPHA SERIES MODELS
+      handle: new-holland-cab-enclosure-pro-series-alpha-series-models
+      url: https://skidsteercabs.com/products/new-holland-cab-enclosure-pro-series-alpha-series-models
+      tags:
+      - backup-camera-system-for-skid-steer-loaders
+      - electric-cab-heater
+      - electric-wiper-kit
+      - LED Light Bar
+      - new-holland-cab
+      - pro-series-kit
+      - pro-series-kit-ssdna
+      variants_count: 2
+      ad_group_name: NEW HOLLAND CAB ENCLOSURE - ALPHA SERIES MODELS
+    - id: 9028007887087
+      title: NEW HOLLAND CAB ENCLOSURE | PRO-SERIES | L-SERIES MODELS WITH VERTICAL
+        LIGHTS
+      handle: new-holland-cab-enclosure-pro-series-l-series-models-with-vertical-lights
+      url: https://skidsteercabs.com/products/new-holland-cab-enclosure-pro-series-l-series-models-with-vertical-lights
+      tags:
+      - backup-camera-system-for-skid-steer-loaders
+      - electric-cab-heater
+      - electric-wiper-kit
+      - LED Light Bar
+      - new-holland-cab
+      - pro-series-kit
+      - pro-series-kit-ssdna
+      variants_count: 2
+      ad_group_name: NEW HOLLAND CAB ENCLOSURE - L-SERIES MODELS WITH VERTICAL LIGHTS
+    - id: 8860430991599
+      title: TAKEUCHI CAB ENCLOSURE | PRO-SERIES | TL R2/V2 MODELS
+      handle: takeuchi-cab-enclosure-pro-series-copy
+      url: https://skidsteercabs.com/products/takeuchi-cab-enclosure-pro-series-copy
+      tags:
+      - backup-camera-system-for-skid-steer-loaders
+      - electric-cab-heater
+      - electric-wiper-kit
+      - LED Light Bar
+      - pro-series-kit
+      - pro-series-kit-ssdna
+      - skid-steer
+      - takeuchi
+      variants_count: 2
+      ad_group_name: TAKEUCHI CAB ENCLOSURE - TL R2/V2 MODELS
+    - id: 9130479780079
+      title: TAKEUCHI CAB ENCLOSURE | PRO-SERIES | TL6R MODEL
+      handle: takeuchi-cab-enclosure-pro-series-tl6r-model
+      url: https://skidsteercabs.com/products/takeuchi-cab-enclosure-pro-series-tl6r-model
+      tags:
+      - asv-cab
+      - backup-camera-system-for-skid-steer-loaders
+      - electric-cab-heater
+      - electric-wiper-kit
+      - LED Light Bar
+      - pro-series-kit
+      - pro-series-kit-ssdna
+      - takeuchi
+      variants_count: 2
+      ad_group_name: TAKEUCHI CAB ENCLOSURE - TL6R MODEL
+    - id: 9525861703
+      title: TEREX CAB ENCLOSURE | PRO-SERIES | PT 70/80 MODELS
+      handle: extreme-duty-terex-cab-enclosure
+      url: https://skidsteercabs.com/products/extreme-duty-terex-cab-enclosure
+      tags:
+      - backup-camera-system-for-skid-steer-loaders
+      - electric-cab-heater
+      - electric-wiper-kit
+      - LED Light Bar
+      - pro-series-kit
+      - pro-series-kit-ssdna
+      - terex-cab
+      variants_count: 2
+      ad_group_name: TEREX CAB ENCLOSURE - PT 70/80 MODELS
+    - id: 8191276089583
+      title: TEREX CAB ENCLOSURE | PRO-SERIES | TSR 50/60/80 MODELS
+      handle: terex-tsr-skid-steer-door
+      url: https://skidsteercabs.com/products/terex-tsr-skid-steer-door
+      tags:
+      - backup-camera-system-for-skid-steer-loaders
+      - electric-cab-heater
+      - electric-wiper-kit
+      - LED Light Bar
+      - pro-series-kit
+      - pro-series-kit-ssdna
+      - terex-cab
+      variants_count: 2
+      ad_group_name: TEREX CAB ENCLOSURE - TSR 50/60/80 MODELS
+    excluded_products:
+    - id: 12382806539
+      title: Side Window Panels
+      handle: side-window-panels
+      reason: Generic product (replacement part or accessory)
+    - id: 12621894347
+      title: Side Window Panels - Door Kit Upgrade
+      handle: side-window-panels-door-kit-upgrade
+      reason: Generic product (replacement part or accessory)
+    ad_group_count: 21
+  pro_series_ssc:
+    product_line: Pro-Series Enclosure Kits (SSC)
+    product_line_key: pro_series_ssc
+    shopify_tag: pro-series-kit-ssc
+    target_margin_pct: 45
+    total_products: 15
+    ad_groups:
+    - id: 12042652307
+      title: BOBCAT CAB ENCLOSURE | PRO-SERIES | M-SERIES MODELS
+      handle: extreme-duty-cab-enclosure
+      url: https://skidsteercabs.com/products/extreme-duty-cab-enclosure
+      tags:
+      - backup-camera-system-for-skid-steer-loaders
+      - bobcat-cab
+      - electric-cab-heater
+      - electric-wiper-kit
+      - LED Light Bar
+      - pro-series-kit
+      - pro-series-kit-ssc
+      - ssc-manufactured
+      variants_count: 2
+      ad_group_name: BOBCAT CAB ENCLOSURE - M-SERIES MODELS
+    - id: 9520084615
+      title: CASE CAB ENCLOSURE | PRO-SERIES | 40XT-95XT MODELS
+      handle: extreme-duty-case-cab-enclosure
+      url: https://skidsteercabs.com/products/extreme-duty-case-cab-enclosure
+      tags:
+      - backup-camera-system-for-skid-steer-loaders
+      - case-cab
+      - electric-cab-heater
+      - electric-wiper-kit
+      - LED Light Bar
+      - pro-series-kit
+      - pro-series-kit-ssc
+      - ssc-manufactured
+      variants_count: 16
+      ad_group_name: CASE CAB ENCLOSURE - 40XT-95XT MODELS
+    - id: 4050753799
+      title: CATERPILLAR CAB ENCLOSURE | PRO-SERIES | A/B-SERIES MODELS
+      handle: extreme-duty-caterpillar-cab-enclosure
+      url: https://skidsteercabs.com/products/extreme-duty-caterpillar-cab-enclosure
+      tags:
+      - backup-camera-system-for-skid-steer-loaders
+      - caterpillar-cab
+      - electric-cab-heater
+      - electric-wiper-kit
+      - LED Light Bar
+      - pro-series-kit
+      - pro-series-kit-ssc
+      - ssc-manufactured
+      variants_count: 2
+      ad_group_name: CATERPILLAR CAB ENCLOSURE - A/B-SERIES MODELS
+    - id: 4395389812813
+      title: KUBOTA DOOR FRAME | PRO-SERIES | SVL MODELS
+      handle: kubota-door-frame
+      url: https://skidsteercabs.com/products/kubota-door-frame
+      tags:
+      - pro-series-kit
+      - pro-series-kit-ssc
+      variants_count: 1
+      ad_group_name: KUBOTA DOOR FRAME - SVL MODELS
+    - id: 7914627236079
+      title: KUBOTA SSV SKID STEER CAB ENCLOSURE | PRO-SERIES
+      handle: kubota-ssv-skid-steer-cab-enclosure-pro-series
+      url: https://skidsteercabs.com/products/kubota-ssv-skid-steer-cab-enclosure-pro-series
+      tags:
+      - backup-camera-system-for-skid-steer-loaders
+      - electric-cab-heater
+      - electric-wiper-kit
+      - kubota-cab
+      - LED Light Bar
+      - pro-series-kit
+      - pro-series-kit-ssc
+      - ssc-manufactured
+      variants_count: 2
+      ad_group_name: KUBOTA SSV SKID STEER CAB ENCLOSURE - PRO-SERIES
+    - id: 3742467719245
+      title: KUBOTA SVL SKID STEER CAB ENCLOSURE | PRO-SERIES
+      handle: kubota-svl-skid-steer-cab-enclosure-pro-series
+      url: https://skidsteercabs.com/products/kubota-svl-skid-steer-cab-enclosure-pro-series
+      tags:
+      - backup-camera-system-for-skid-steer-loaders
+      - electric-cab-heater
+      - electric-wiper-kit
+      - kubota-cab
+      - LED Light Bar
+      - pro-series-kit
+      - pro-series-kit-ssc
+      - ssc-manufactured
+      variants_count: 4
+      ad_group_name: KUBOTA SVL SKID STEER CAB ENCLOSURE - PRO-SERIES
+    - id: 8501560135
+      title: NEW HOLLAND CAB ENCLOSURE | PRO-SERIES | D-SERIES MODELS
+      handle: extreme-duty-new-holland-cab-enclosure-d-series
+      url: https://skidsteercabs.com/products/extreme-duty-new-holland-cab-enclosure-d-series
+      tags:
+      - backup-camera-system-for-skid-steer-loaders
+      - electric-cab-heater
+      - electric-wiper-kit
+      - LED Light Bar
+      - new-holland-cab
+      - pro-series-kit
+      - pro-series-kit-ssc
+      variants_count: 2
+      ad_group_name: NEW HOLLAND CAB ENCLOSURE - D-SERIES MODELS
+    excluded_products:
+    - id: 6563660333133
+      title: REPLACEMENT 1/2" DOOR SEAL | PRO-SERIES DOORS
+      handle: replacement-door-seal-pro-series-enclosure-kits
+      reason: Generic product (replacement part or accessory)
+    - id: 7505922949359
+      title: REPLACEMENT DOOR HANDLE SET | PRO-SERIES DOORS
+      handle: door-kit-key
+      reason: Generic product (replacement part or accessory)
+    - id: 7513615958255
+      title: REPLACEMENT DOOR LATCH | PRO-SERIES DOORS
+      handle: replacement-door-latch-pro-series-doors
+      reason: Generic product (replacement part or accessory)
+    - id: 4395403903053
+      title: REPLACEMENT DOOR THRESHOLD | PRO-SERIES DOORS
+      handle: replacement-door-threshold-pro-series-doors
+      reason: Generic product (replacement part or accessory)
+    - id: 1318721912909
+      title: REPLACEMENT FEMALE DOOR HINGE BASE SET | PRO-SERIES DOORS
+      handle: door-hinge-base
+      reason: Generic product (replacement part or accessory)
+    - id: 8015914107119
+      title: REPLACEMENT HINGE KIT | PRO SERIES DOORS
+      handle: copy-of-replacement-male-door-hinge-pro-series-doors
+      reason: Generic product (replacement part or accessory)
+    - id: 2337558593613
+      title: REPLACEMENT MALE DOOR HINGE SET | PRO-SERIES DOORS
+      handle: door-hinge
+      reason: Generic product (replacement part or accessory)
+    - id: 4103878148173
+      title: Side Window Panels (Bobcat "M" Series)
+      handle: side-window-panels-bobcat-m-series
+      reason: Generic product (replacement part or accessory)
+    ad_group_count: 7

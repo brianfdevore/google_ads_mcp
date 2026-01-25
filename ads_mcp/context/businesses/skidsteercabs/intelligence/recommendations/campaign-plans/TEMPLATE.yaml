@@ -1,0 +1,164 @@
+# Campaign Plan Template
+# Copy this file and rename for each product line
+# Status: TEMPLATE
+
+product_line:
+  name: "Product Line Name"
+  shopify_tag: "product-line-tag"
+  target_margin_pct: 25
+  actual_margin_pct: 25.8
+  revenue_90d: 116002.34
+  cogs_90d: 86126.80
+  gross_margin_90d: 29875.54
+  orders_90d: 58
+  units_sold_90d: 63
+  cost_coverage_pct: 100.0
+  status: "READY" # READY | NEEDS_COST_DATA | NEEDS_ANALYSIS
+
+campaign_structure:
+  campaign_name: "Product Line | Search"
+  campaign_type: "SEARCH"
+  network_settings:
+    search_network: true
+    display_network: false
+    search_partners: false
+  
+  budget:
+    daily_budget_micros: 75000000  # $75.00
+    delivery_method: "STANDARD"
+    
+  bidding:
+    strategy: "TARGET_ROAS"  # MAXIMIZE_CONVERSIONS | TARGET_ROAS | TARGET_CPA | MANUAL_CPC
+    target_roas: 5.0  # 5x margin-based ROAS
+    # target_cpa_micros: 50000000  # $50.00 (if using TARGET_CPA)
+    
+  conversion_tracking:
+    conversion_action: "Purchase"
+    conversion_value_type: "GROSS_MARGIN"  # Use gross margin, not revenue
+    
+  ad_groups:
+    - name: "Brand | Exact Match | High Intent"
+      default_cpc_bid_micros: 5000000  # $5.00 (for manual CPC)
+      
+      keywords:
+        - text: "specific product name"
+          match_type: "EXACT"
+          max_cpc_micros: 5000000  # $5.00
+          source: "search_term_analysis"
+          historical_data:
+            impressions: 1234
+            clicks: 56
+            conversions: 12
+            cost: 234.56
+            conversion_value: 2400.00
+            
+        - text: "product category"
+          match_type: "PHRASE"
+          max_cpc_micros: 3000000  # $3.00
+          source: "keyword_research"
+          
+    - name: "Generic | Phrase Match | Discovery"
+      default_cpc_bid_micros: 2000000  # $2.00
+      
+      keywords:
+        - text: "generic product term"
+          match_type: "PHRASE"
+          max_cpc_micros: 2000000
+          
+  negative_keywords:
+    campaign_level:
+      - text: "used"
+        match_type: "PHRASE"
+      - text: "for sale"
+        match_type: "PHRASE"
+      - text: "craigslist"
+        match_type: "EXACT"
+        
+    shared_list: "Standard Negatives"  # Reference to shared negative keyword list
+    
+  ad_copy:
+    responsive_search_ads:
+      - headlines:
+          - text: "Product Line Name"
+            pinned_position: 1
+          - text: "Free Shipping"
+          - text: "Made in USA"
+          - text: "Lifetime Warranty"
+          - text: "Direct from Manufacturer"
+        descriptions:
+          - text: "Premium quality products. Easy installation."
+          - text: "Shop our full selection. Fast shipping."
+        final_urls:
+          - "https://example.com/product-line"
+        path1: "Products"
+        path2: "Shop"
+        
+  targeting:
+    locations:
+      include:
+        - country: "US"
+          bid_adjustment: 1.0
+      exclude: []
+      
+    location_bid_adjustments:
+      - location: "Texas"
+        location_id: "21133"  # Google Ads location ID
+        adjustment: 1.20  # +20%
+        reason: "High conversion rate, low CPA"
+        
+    devices:
+      mobile: 1.0
+      desktop: 1.10  # +10%
+      tablet: 0.90  # -10%
+      
+    schedule:
+      - days: ["MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY"]
+        start_hour: 9
+        end_hour: 17
+        adjustment: 1.15  # +15%
+        reason: "Business hours, higher conversion rate"
+        
+  extensions:
+    sitelinks:
+      - text: "View All Products"
+        description1: "Browse our full catalog"
+        description2: "Free shipping on orders"
+        final_url: "https://example.com/collections/all"
+        
+    callouts:
+      - "Free Shipping"
+      - "Lifetime Warranty"
+      - "Made in USA"
+      - "Easy Installation"
+      
+    structured_snippets:
+      - header: "Brands"
+        values: ["Brand1", "Brand2", "Brand3"]
+        
+performance_targets:
+  target_roas: 5.0  # 5x margin-based
+  min_roas: 3.0
+  target_cpa: 50.00
+  max_cpa: 100.00
+  target_conversions_monthly: 25
+  target_revenue_monthly: 15000.00
+  
+launch_checklist:
+  - item: "Product line has 100% cost coverage"
+    status: "COMPLETE"
+  - item: "Search term analysis complete"
+    status: "PENDING"
+  - item: "Negative keywords identified"
+    status: "PENDING"
+  - item: "Ad copy written and approved"
+    status: "PENDING"
+  - item: "Landing pages optimized"
+    status: "PENDING"
+  - item: "Conversion tracking verified"
+    status: "PENDING"
+    
+notes:
+  - "This is a template. Copy and customize for each product line."
+  - "Use intelligence data from phase-1, phase-2, phase-3 directories"
+  - "Review and approve before building campaign"
+

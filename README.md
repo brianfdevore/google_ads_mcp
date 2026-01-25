@@ -2,6 +2,13 @@
 
 The Google Ads MCP Server is an implementation of the Model Context Protocol (MCP) that enables Large Language Models (LLMs), such as Gemini, to interact directly with the Google Ads API.
 
+This enhanced version includes:
+- 🎯 **Multi-Business Support** - Manage multiple businesses with separate context and tracking
+- 📊 **Marketing Intelligence** - Business context, product catalogs, and optimization tracking
+- 🛍️ **Shopify Integration** - Connect e-commerce data for true ROAS calculations (coming soon)
+- 🔄 **Safe Mutations** - Plan-and-apply workflow for making changes
+- 💾 **Account Backups** - Create and restore complete account backups
+
 **This is not an officially supported Google product.**
 
 ## Disclaimer
@@ -177,7 +184,46 @@ See [docs/BACKUPS.md](docs/BACKUPS.md) for detailed documentation on backup oper
    }
    ```
 
-3. Use the mutation tools with the plan-and-apply workflow (see [docs/MUTATIONS.md](docs/MUTATIONS.md))
+3. Use the mutation tools with the plan-and-apply workflow (see [docs/features/mutations.md](docs/features/mutations.md))
+
+## Multi-Business Architecture
+
+This server supports managing multiple businesses, each with its own:
+- Google Ads account and campaigns
+- Business context and product catalog
+- Marketing strategy and goals
+- Optimization tracking and history
+
+### Current Businesses
+
+- **skidsteercabs.com** - E-commerce (Customer ID: 1297582970)
+- **heavyequipmentdirectory.com** - Directory/Leads (TBD)
+- **briandevoreconsulting.com** - Professional Services (TBD)
+- **getamplifylocal.com** - SaaS/Services (TBD)
+
+Business context is stored in `ads_mcp/context/businesses/{business_name}/`
+
+See [ads_mcp/context/businesses/README.md](ads_mcp/context/businesses/README.md) for details.
+
+## Documentation
+
+All documentation is organized in the `docs/` directory:
+
+- **[docs/setup/](docs/setup/)** - Getting started guides
+  - [quick-start.md](docs/setup/quick-start.md) - 30-minute quick start
+  - [augment-setup.md](docs/setup/augment-setup.md) - Augment AI setup
+  - [refresh-api-token.md](docs/setup/refresh-api-token.md) - Token refresh
+
+- **[docs/features/](docs/features/)** - Feature documentation
+  - [backups.md](docs/features/backups.md) - Backup and restore
+  - [mutations.md](docs/features/mutations.md) - Making changes safely
+
+- **[docs/guides/](docs/guides/)** - How-to guides
+  - [shopify-integration.md](docs/guides/shopify-integration.md) - Shopify setup
+
+- **[docs/architecture/](docs/architecture/)** - Technical architecture
+  - [marketing-intelligence-roadmap.md](docs/architecture/marketing-intelligence-roadmap.md) - Roadmap
+  - [repository-enhancements-summary.md](docs/architecture/repository-enhancements-summary.md) - Recent changes
 
 ## Contributing
 

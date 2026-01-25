@@ -1,0 +1,255 @@
+# Ad Group Series Mappings for Product Line Campaigns
+# Last Updated: 2026-01-25
+#
+# PURPOSE: Define machine series mappings for creating highly targeted ad groups
+# USAGE: Manually review and update series patterns as needed
+#
+# STRUCTURE:
+#   - Each product line has series definitions
+#   - Each series has title patterns to match against Shopify product titles
+#   - Series are used to create individual ad groups with specific keywords and ads
+#
+# MAINTENANCE:
+#   - Review this file when adding new products to Shopify
+#   - Update patterns if product naming conventions change
+#   - Add new series as product catalog expands
+
+# ========================================================================
+# PRO-SERIES SSDNA (Supplied by SSDNA Partner)
+# ========================================================================
+
+pro_series_ssdna:
+  product_line: "Pro-Series Enclosure Kits (SSDNA)"
+  shopify_tag: "pro-series-kit-ssdna"
+  target_margin_pct: 25
+  
+  series:
+    # Bobcat Series (SSDNA-supplied)
+    - series_name: "Bobcat C/F Series"
+      series_code: "bobcat-cf"
+      title_patterns:
+        - "C/F-SERIES"
+        - "C/F SERIES"
+      model_examples: ["463", "440", "443", "553", "543"]
+      notes: "Compact and mid-size Bobcat models supplied by SSDNA"
+
+    - series_name: "Bobcat G Series"
+      series_code: "bobcat-g"
+      title_patterns:
+        - "G-SERIES"
+        - "G SERIES"
+      model_examples: ["753", "763", "773", "653", "663"]
+      notes: "Larger Bobcat models supplied by SSDNA"
+
+    # Case Series (SSDNA-supplied)
+    - series_name: "Case 410-450"
+      series_code: "case-410-450"
+      title_patterns:
+        - "410-450"
+      model_examples: ["410", "420", "430", "440", "450"]
+      notes: "Case 410-450 models supplied by SSDNA"
+
+    - series_name: "Case 1840-1845C"
+      series_code: "case-1840-1845c"
+      title_patterns:
+        - "1840-1845C"
+        - "1840"
+        - "1845C"
+      model_examples: ["1840", "1845", "1845C"]
+      notes: "Case 1840-1845C models supplied by SSDNA"
+
+    - series_name: "Case SR/SV/TR/TV"
+      series_code: "case-sr-sv-tr-tv"
+      title_patterns:
+        - "SR-SV-TR-TV"
+        - "SR/SV/TR/TV"
+      model_examples: ["SR130", "SV185", "TR270", "TV380"]
+      notes: "Case Alpha series models supplied by SSDNA"
+
+    # Cat Series (SSDNA-supplied)
+    - series_name: "Cat D Series"
+      series_code: "cat-d"
+      title_patterns:
+        - "CATERPILLAR CAB ENCLOSURE | PRO-SERIES | D-SERIES"
+        - "CAT CAB ENCLOSURE | PRO-SERIES | D-SERIES"
+      model_examples: ["216", "226", "236", "246", "252", "262"]
+      notes: "Cat D-series models supplied by SSDNA"
+
+    - series_name: "Cat 200 Series"
+      series_code: "cat-200"
+      title_patterns:
+        - "CAT 2"
+        - "CATERPILLAR 2"
+      model_examples: ["216", "226", "236", "246", "252", "262"]
+      notes: "Cat 200 series models supplied by SSDNA"
+
+    # ASV Series (SSDNA-supplied)
+    - series_name: "ASV RC/PT"
+      series_code: "asv-rc-pt"
+      title_patterns:
+        - "RC/PT"
+      model_examples: ["RC30", "RC50", "PT30", "PT50"]
+      notes: "ASV RC/PT models supplied by SSDNA"
+
+    - series_name: "ASV RT"
+      series_code: "asv-rt"
+      title_patterns:
+        - "RT 40/50"
+        - "RT 40"
+        - "RT 50"
+      model_examples: ["RT40", "RT50"]
+      notes: "ASV RT models supplied by SSDNA"
+
+    - series_name: "ASV SR"
+      series_code: "asv-sr"
+      title_patterns:
+        - "SR 70/80"
+        - "SR 70"
+        - "SR 80"
+      model_examples: ["SR70", "SR80"]
+      notes: "ASV SR models supplied by SSDNA"
+
+    # Gehl/Manitou/Mustang Series (SSDNA-supplied)
+    - series_name: "Gehl/Manitou/Mustang"
+      series_code: "gehl-manitou-mustang"
+      title_patterns:
+        - "GEHL R/RT| MANITOU | MUSTANG"
+        - "GEHL"
+        - "MANITOU"
+        - "MUSTANG"
+      model_examples: ["Gehl R135", "Manitou 1150", "Mustang 2050"]
+      notes: "Gehl, Manitou, and Mustang models supplied by SSDNA"
+
+    # John Deere Series (SSDNA-supplied)
+    - series_name: "John Deere 200-300"
+      series_code: "jd-200-300"
+      title_patterns:
+        - "200–300"
+        - "200-300"
+      model_examples: ["240", "250", "260", "270", "280", "317", "318", "320"]
+      notes: "John Deere 200-300 series models supplied by SSDNA"
+
+    - series_name: "John Deere D Series"
+      series_code: "jd-d"
+      title_patterns:
+        - "JOHN DEERE CAB ENCLOSURE | PRO-SERIES | D-SERIES"
+        - "DEERE CAB ENCLOSURE | PRO-SERIES | D-SERIES"
+      model_examples: ["313D", "315D", "317D", "319D", "320D", "323D"]
+      notes: "John Deere D-series models supplied by SSDNA"
+
+    # Takeuchi Series (SSDNA-supplied)
+    - series_name: "Takeuchi TL Series"
+      series_code: "takeuchi-tl"
+      title_patterns:
+        - "TL6"
+        - "TL8"
+        - "TL10"
+        - "TL12"
+      model_examples: ["TL6", "TL6R", "TL8", "TL10", "TL12"]
+      notes: "Takeuchi TL track loader models supplied by SSDNA"
+
+    # Terex Series (SSDNA-supplied)
+    - series_name: "Terex PT"
+      series_code: "terex-pt"
+      title_patterns:
+        - "PT 70/80"
+        - "PT 70"
+        - "PT 80"
+      model_examples: ["PT70", "PT80"]
+      notes: "Terex PT models supplied by SSDNA"
+
+    - series_name: "Terex TSR"
+      series_code: "terex-tsr"
+      title_patterns:
+        - "TSR"
+      model_examples: ["TSR50", "TSR60", "TSR80"]
+      notes: "Terex TSR models supplied by SSDNA"
+
+    # Generic catch-all (must be last - no patterns, catches everything else)
+    - series_name: "Generic SSDNA"
+      series_code: "generic-ssdna"
+      title_patterns: []
+      model_examples: []
+      notes: "Catch-all for SSDNA products that don't match specific series"
+
+# ========================================================================
+# PRO-SERIES SSC (Manufactured by SkidSteerCabs)
+# ========================================================================
+
+pro_series_ssc:
+  product_line: "Pro-Series Enclosure Kits (SSC)"
+  shopify_tag: "pro-series-kit-ssc"
+  target_margin_pct: 45
+
+  series:
+    # Bobcat Series (SSC-manufactured)
+    - series_name: "Bobcat M Series"
+      series_code: "bobcat-m"
+      title_patterns:
+        - "M-SERIES"
+        - "M SERIES"
+      model_examples: ["863", "873", "883", "S130", "S150", "S160"]
+      notes: "Larger Bobcat models manufactured by SSC"
+
+    # Case Series (SSC-manufactured)
+    - series_name: "Case 40XT-95XT"
+      series_code: "case-40xt-95xt"
+      title_patterns:
+        - "40XT-95XT"
+        - "40XT"
+        - "95XT"
+      model_examples: ["40XT", "70XT", "75XT", "90XT", "95XT"]
+      notes: "Case XT series models manufactured by SSC"
+
+    # Cat Series (SSC-manufactured)
+    - series_name: "Cat A/B Series"
+      series_code: "cat-ab"
+      title_patterns:
+        - "A/B-SERIES"
+        - "A/B SERIES"
+      model_examples: ["226B", "236B", "246B", "252B", "262B"]
+      notes: "Cat A/B series models manufactured by SSC"
+
+    # Kubota Series (SSC-manufactured)
+    - series_name: "Kubota SVL"
+      series_code: "kubota-svl"
+      title_patterns:
+        - "SVL"
+      model_examples: ["SVL65", "SVL75", "SVL90", "SVL95"]
+      notes: "Kubota SVL track loader models manufactured by SSC"
+
+    - series_name: "Kubota SSV"
+      series_code: "kubota-ssv"
+      title_patterns:
+        - "SSV"
+      model_examples: ["SSV65", "SSV75"]
+      notes: "Kubota SSV skid steer models manufactured by SSC"
+
+    # New Holland Series (SSC-manufactured)
+    - series_name: "New Holland D Series"
+      series_code: "nh-d"
+      title_patterns:
+        - "D-SERIES"
+        - "D SERIES"
+      model_examples: ["L213", "L215", "L218", "L220", "L230"]
+      notes: "New Holland D-series models manufactured by SSC"
+    
+    # Generic catch-all (must be last - no patterns, catches everything else)
+    - series_name: "Generic SSC"
+      series_code: "generic-ssc"
+      title_patterns: []
+      model_examples: []
+      notes: "Catch-all for SSC products that don't match specific series"
+
+# ========================================================================
+# CONFIGURATION NOTES
+# ========================================================================
+
+notes:
+  - "Series patterns are matched in order - more specific patterns should come first"
+  - "Title patterns are case-insensitive partial matches"
+  - "A product can only belong to ONE series (first match wins)"
+  - "Generic catch-all series should always be last"
+  - "Update this file when adding new product series to Shopify"
+  - "Run 'python3 scripts/intelligence/analyze-product-series.py' after updating to validate"
+

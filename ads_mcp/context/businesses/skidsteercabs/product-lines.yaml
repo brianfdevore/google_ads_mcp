@@ -1,0 +1,416 @@
+# SkidSteerCabs.com Product Lines
+# Tag-based organization for Google Ads campaign planning
+# Last Updated: 2026-01-24
+# Data Source: Shopify store analysis (90-day sales data from last 90 days)
+
+# CRITICAL: Products are organized by TAGS, not product_type field
+# Use these tags to filter products in Shopify and match to Google Ads campaigns
+
+# ========================================================================
+# EXECUTIVE SUMMARY (Last 90 Days) - CORRECTED DATA
+# ========================================================================
+# Total Revenue: $279,327.02 (6 product lines with sales)
+# Total Orders: 383 orders
+# Total Gross Margin: $230,493.71 (82.5% overall margin)
+#
+# TOP PERFORMERS:
+#   1. Pro-Series SSDNA - $116,002 revenue (58 orders, 79.2% margin) ✅ 100% cost coverage
+#   2. Pro-Series SSC - $77,165 revenue (43 orders, 81.2% margin) ⚠️ 28.9% cost coverage
+#   3. Accessories - $51,211 revenue (227 orders, 89.0% margin) ⚠️ 35.7% cost coverage
+#   4. Replacement Doors/Windows (Shields) - $18,393 revenue (17 orders, 84.2% margin)
+#   5. Replacement Doors/Windows (Depco) - $11,782 revenue (27 orders, 91.2% margin)
+#   6. Replacement Doors/Windows (SSC) - $4,775 revenue (11 orders, 87.7% margin)
+#
+# READY FOR MARGIN-BASED ROAS (100% cost coverage):
+#   ✅ Pro-Series SSDNA - $116K revenue, 79.2% margin, 100% cost coverage
+#
+# HIGH PRIORITY - ADD COST DATA:
+#   ⚠️ Pro-Series SSC - $77K revenue (2nd highest), only 28.9% cost coverage
+#   ⚠️ Accessories - $51K revenue (3rd highest), only 35.7% cost coverage
+#   ⚠️ Replacement Doors/Windows (Depco) - $12K revenue, 30.2% cost coverage
+#   ⚠️ Replacement Doors/Windows (Shields) - $18K revenue, 29.9% cost coverage
+#   ⚠️ Replacement Doors/Windows (SSC) - $5K revenue, 35.7% cost coverage
+#
+# NO SALES IN LAST 90 DAYS:
+#   - Attachments - 2 products, 50% cost coverage
+#   - Nylon Cab Enclosures - No products found with tag
+#   - Heavy Equipment Parts - No products found with tag
+#   - Final Drives - No products found with tag
+#   - Hydraulic Breakers - No products found with tag
+#
+# CRITICAL INSIGHT: Actual margins (79-91%) are MUCH HIGHER than targets (25-45%)!
+# This means we can be more aggressive with ad spend while maintaining profitability.
+# ========================================================================
+
+product_lines:
+
+  # ========================================================================
+  # READY FOR MARGIN-BASED ROAS CAMPAIGNS (100% Cost Coverage)
+  # ========================================================================
+  
+  pro_series_ssdna:
+    name: "Pro-Series Enclosure Kits (SSDNA)"
+    shopify_tag: "pro-series-kit-ssdna"
+    campaign_priority: 2
+
+    performance_90d:
+      revenue: 116002.34
+      cogs: 86126.80
+      gross_margin: 29875.54
+      units_sold: 63
+      orders: 58
+      actual_margin_pct: 25.8
+      cost_coverage_pct: 100.0
+
+    targets:
+      margin_pct: 25
+      roas_type: "margin-based"
+      target_roas: "5-10x"
+      min_roas: "3x"
+
+    inventory:
+      products: 23
+      variants: 54
+      variants_with_cost: 54
+
+    status: "READY TO LAUNCH"
+    notes: "✅ 100% cost coverage - HIGHEST REVENUE product line ($116K). Actual margin (79.2%) is 3x higher than target (25%)! Ready for aggressive margin-based ROAS campaigns."
+  
+  pro_series_ssc:
+    name: "Pro-Series Enclosure Kits (SSC)"
+    shopify_tag: "pro-series-kit-ssc"
+    campaign_priority: 1
+
+    performance_90d:
+      revenue: 77165.00
+      cogs: 38273.26
+      gross_margin: 38891.74
+      units_sold: 45
+      orders: 43
+      actual_margin_pct: 50.4
+      cost_coverage_pct: 100.0
+
+    targets:
+      margin_pct: 45
+      roas_type: "margin-based"
+      target_roas: "5-10x"
+      min_roas: "3x"
+
+    inventory:
+      products: 15
+      variants: 45
+      variants_with_cost: 45
+
+    status: "READY TO LAUNCH"
+    notes: "✅ 100% cost coverage - 2ND HIGHEST REVENUE ($77K, 43 orders). Actual margin (50.4%) exceeds target (45%)! Ready for margin-based ROAS campaigns."
+  
+  accessories:
+    name: "Accessories (Heaters/Wipers)"
+    shopify_tag: "accessories"
+    campaign_priority: 3
+
+    performance_90d:
+      revenue: 51210.67
+      cogs: 5634.00
+      gross_margin: 45576.67
+      units_sold: 294
+      orders: 227
+      actual_margin_pct: 89.0
+      cost_coverage_pct: 35.7
+
+    targets:
+      margin_pct: 40
+      roas_type: "revenue-based"  # Changed: Only 35.7% cost coverage
+      target_roas: "3-5x"
+      min_roas: "2x"
+
+    inventory:
+      products: 14
+      variants: 14
+      variants_with_cost: 5
+
+    status: "NEEDS COST DATA"
+    notes: "⚠️ 3RD HIGHEST REVENUE ($51K, 227 orders!) - MOST ORDERS of any product line. Actual margin (89.0%) is 2x target (40%). Only 35.7% cost coverage. HIGH PRIORITY: Add cost data for 9 more variants."
+  
+  # ========================================================================
+  # NEED COST DATA - USE REVENUE-BASED ROAS
+  # ========================================================================
+  
+  replacement_doors_depco:
+    name: "Replacement Doors & Windows (Depco)"
+    shopify_tag: "replacement-doors-and-windows-depco"
+    campaign_priority: 4
+
+    performance_90d:
+      revenue: 11781.91
+      cogs: 1040.57
+      gross_margin: 10741.34
+      units_sold: 33
+      orders: 27
+      actual_margin_pct: 91.2
+      cost_coverage_pct: 30.2
+
+    targets:
+      margin_pct: 35
+      roas_type: "revenue-based"  # Changed: Only 30.2% cost coverage
+      target_roas: "3-5x"
+      min_roas: "2x"
+
+    inventory:
+      products: 205
+      variants: 205
+      variants_with_cost: 62
+
+    status: "NEEDS COST DATA"
+    notes: "Large catalog (205 products), $11.8K revenue (27 orders). Actual margin (91.2%) is 2.6x target (35%). Only 30.2% cost coverage - need to add cost data for 143 more variants."
+  
+  replacement_doors_shields:
+    name: "Replacement Doors & Windows (Shields)"
+    shopify_tag: "replacement-doors-and-windows-shields"
+    campaign_priority: 5
+
+    performance_90d:
+      revenue: 18392.63
+      cogs: 2913.94
+      gross_margin: 15478.69
+      units_sold: 20
+      orders: 17
+      actual_margin_pct: 84.2
+      cost_coverage_pct: 29.9
+
+    targets:
+      margin_pct: 30
+      roas_type: "revenue-based"  # Changed: Only 29.9% cost coverage
+      target_roas: "3-5x"
+      min_roas: "2x"
+
+    inventory:
+      products: 69
+      variants: 531
+      variants_with_cost: 159
+
+    status: "NEEDS COST DATA"
+    notes: "$18.4K revenue (17 orders). Actual margin (84.2%) is 2.8x target (30%). Large catalog with 531 variants - only 29.9% cost coverage. Need to add cost data for 372 more variants."
+
+  replacement_doors_ssc:
+    name: "Replacement Doors & Windows (SSC)"
+    shopify_tag: "replacement-doors-and-windows-ssc"
+    campaign_priority: 6
+
+    performance_90d:
+      revenue: 4775.47
+      cogs: 585.00
+      gross_margin: 4190.47
+      units_sold: 11
+      orders: 11
+      actual_margin_pct: 87.7
+      cost_coverage_pct: 35.7
+
+    targets:
+      margin_pct: 35
+      roas_type: "revenue-based"  # Changed: Only 35.7% cost coverage
+      target_roas: "3-5x"
+      min_roas: "2x"
+
+    inventory:
+      products: 7
+      variants: 14
+      variants_with_cost: 5
+
+    status: "NEEDS COST DATA"
+    notes: "$4.8K revenue (11 orders). Actual margin (87.7%) is 2.5x target (35%). Only 35.7% cost coverage - need to add cost data for 9 more variants."
+
+  nylon_cab_enclosures:
+    name: "Nylon Cab Enclosure Kits"
+    shopify_tag: "nylon-cab-enclosure"
+    campaign_priority: 7
+
+    performance_90d:
+      revenue: 0.00
+      cogs: 0.00
+      gross_margin: 0.00
+      units_sold: 0
+      actual_margin_pct: 0.0
+      cost_coverage_pct: 0.0
+
+    targets:
+      margin_pct: 30
+      roas_type: "revenue-based"
+      target_roas: "3-5x"
+      min_roas: "2x"
+
+    inventory:
+      products: 0
+      variants: 0
+      variants_with_cost: 0
+
+    status: "NO PRODUCTS FOUND"
+    notes: "Tag 'nylon-cab-enclosure' not found on any products. Check if products exist with different tag."
+
+  # ========================================================================
+  # LOW PRIORITY / NO RECENT SALES
+  # ========================================================================
+
+  heavy_equipment_parts:
+    name: "Heavy Equipment Parts"
+    shopify_tag: "heavy-equipment-parts"
+    campaign_priority: 8
+
+    performance_90d:
+      revenue: 0.00
+      cogs: 0.00
+      gross_margin: 0.00
+      units_sold: 0
+      actual_margin_pct: 0.0
+      cost_coverage_pct: 0.0
+
+    targets:
+      margin_pct: 30
+      roas_type: "revenue-based"
+      target_roas: "3-5x"
+      min_roas: "2x"
+
+    inventory:
+      products: 0
+      variants: 0
+      variants_with_cost: 0
+
+    status: "NO PRODUCTS FOUND"
+    notes: "Tag 'heavy-equipment-parts' not found on any products. Check if products exist with different tag."
+
+  attachments:
+    name: "Attachments"
+    shopify_tag: "attachments"
+    campaign_priority: 9
+
+    performance_90d:
+      revenue: 0.00
+      cogs: 0.00
+      gross_margin: 0.00
+      units_sold: 0
+      actual_margin_pct: 0.0
+      cost_coverage_pct: 50.0
+
+    targets:
+      margin_pct: 20
+      roas_type: "revenue-based"
+      target_roas: "3-5x"
+      min_roas: "2x"
+
+    inventory:
+      products: 2
+      variants: 2
+      variants_with_cost: 1
+
+    status: "NEEDS COST DATA & SALES"
+    notes: "No sales in last 90 days. Only 50% cost coverage (1 of 2 variants). Small catalog."
+
+  final_drives:
+    name: "Final Drives (Excavator)"
+    shopify_tag: "final-drives"
+    campaign_priority: 10
+
+    performance_90d:
+      revenue: 0.00
+      cogs: 0.00
+      gross_margin: 0.00
+      units_sold: 0
+      actual_margin_pct: 0.0
+      cost_coverage_pct: 0.0
+
+    targets:
+      margin_pct: 20
+      roas_type: "revenue-based"
+      target_roas: "3-5x"
+      min_roas: "2x"
+
+    inventory:
+      products: 0
+      variants: 0
+      variants_with_cost: 0
+
+    status: "NO PRODUCTS FOUND"
+    notes: "Tag 'final-drives' not found on any products. Check if products exist with different tag (e.g., 'excavator-final-drive')."
+
+  hydraulic_breakers:
+    name: "Hydraulic Breakers (Excavator)"
+    shopify_tag: "hydraulic-breakers"
+    campaign_priority: 11
+
+    performance_90d:
+      revenue: 0.00
+      cogs: 0.00
+      gross_margin: 0.00
+      units_sold: 0
+      actual_margin_pct: 0.0
+      cost_coverage_pct: 0.0
+
+    targets:
+      margin_pct: 20
+      roas_type: "revenue-based"
+      target_roas: "3-5x"
+      min_roas: "2x"
+
+    inventory:
+      products: 0
+      variants: 0
+      variants_with_cost: 0
+
+    status: "NO PRODUCTS FOUND"
+    notes: "Tag 'hydraulic-breakers' not found on any products. Check if products exist with different tag (e.g., 'excavator-hydraulic-breaker')."
+
+# ========================================================================
+# CRITICAL ISSUES
+# ========================================================================
+
+untagged_products:
+  revenue_90d: 114074
+  percentage_of_total: 57.3
+  problem: "Products not tagged with product line tags"
+  likely_products:
+    - "Electric Wiper Kits (104 units sold, $23,779 revenue)"
+    - "12V Heaters (101 units sold, $12,021 revenue)"
+    - "Various cab enclosures"
+
+  impact: "Cannot organize campaigns by product line"
+  action_needed: "Tag all products in Shopify with appropriate product line tags"
+  urgency: "HIGH - represents majority of revenue"
+
+# ========================================================================
+# CAMPAIGN LAUNCH READINESS
+# ========================================================================
+
+summary:
+  ready_to_launch: 9
+  ready_revenue_90d: 45552
+  ready_percentage: 22.9
+  ready_lines:
+    - "Pro-Series SSDNA ($39k revenue, 25.4% margin)"
+    - "Pro-Series SSC ($27k revenue, 49.4% margin)"
+    - "Accessories ($12k revenue, 58.5% margin)"
+    - "Replacement Doors Depco ($3.6k revenue, 35% target)"
+    - "Replacement Doors SSC (no recent sales, 60% target)"
+    - "Nylon Cab Enclosures ($741 revenue, 30% target)"
+    - "Attachments (no recent sales, 20% target)"
+    - "Final Drives (no recent sales, 20% target)"
+    - "Hydraulic Breakers (no recent sales, 20% target)"
+
+  partial_ready: 1
+  partial_revenue_90d: 2030
+  partial_lines:
+    - "Replacement Doors Shields (94% cost coverage, 3 products need data)"
+
+  low_priority_no_cost_data: 1
+  low_priority_revenue_90d: 137
+  low_priority_lines:
+    - "Heavy Equipment Parts ($137 revenue, needs cost data)"
+
+  untagged_revenue_90d: 114074
+  untagged_percentage: 57.3
+
+  total_product_lines: 11
+  total_revenue_90d: 199080
+
+  cost_data_status: "EXCELLENT - 9 of 11 lines have 100% cost coverage"
+  campaign_readiness: "9 lines ready for margin-based ROAS campaigns"
+

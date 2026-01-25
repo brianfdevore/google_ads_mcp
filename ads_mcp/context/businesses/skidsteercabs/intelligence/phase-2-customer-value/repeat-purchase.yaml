@@ -1,0 +1,133 @@
+metadata:
+  generated_at: '2026-01-25T11:54:48.833383'
+  analysis_period: All-time
+  total_orders_analyzed: 6033
+summary:
+  total_customers: 4080
+  repeat_customers: 309
+  repeat_rate_percent: 7.6
+  avg_days_between_purchases: 32.1
+  median_days_between_purchases: 0
+  total_repeat_purchases: 1886
+by_product_line:
+- product_line: Accessories
+  repeat_customers: 154
+  total_repeat_orders: 1683
+  avg_days_between_purchases: 11.8
+  median_days_between_purchases: 0
+  recommended_retargeting_window: 9.0
+- product_line: Pro-Series Enclosure Kits (SSC)
+  repeat_customers: 104
+  total_repeat_orders: 48
+  avg_days_between_purchases: 240.0
+  median_days_between_purchases: 41
+  recommended_retargeting_window: 192.0
+- product_line: Pro-Series Enclosure Kits (SSDNA)
+  repeat_customers: 60
+  total_repeat_orders: 13
+  avg_days_between_purchases: 85.0
+  median_days_between_purchases: 18
+  recommended_retargeting_window: 68.0
+- product_line: Replacement Doors & Windows (Depco)
+  repeat_customers: 56
+  total_repeat_orders: 47
+  avg_days_between_purchases: 171.2
+  median_days_between_purchases: 73
+  recommended_retargeting_window: 137.0
+- product_line: Replacement Doors & Windows (Shields)
+  repeat_customers: 34
+  total_repeat_orders: 30
+  avg_days_between_purchases: 412.1
+  median_days_between_purchases: 119
+  recommended_retargeting_window: 330.0
+- product_line: Attachments
+  repeat_customers: 24
+  total_repeat_orders: 49
+  avg_days_between_purchases: 186.9
+  median_days_between_purchases: 69
+  recommended_retargeting_window: 150.0
+- product_line: Replacement Doors & Windows (SSC)
+  repeat_customers: 20
+  total_repeat_orders: 5
+  avg_days_between_purchases: 167.2
+  median_days_between_purchases: 35
+  recommended_retargeting_window: 134.0
+- product_line: Nylon Cab Enclosure Kits
+  repeat_customers: 13
+  total_repeat_orders: 1
+  avg_days_between_purchases: 67.6
+  median_days_between_purchases: 14
+  recommended_retargeting_window: 54.0
+- product_line: Heavy Equipment Parts
+  repeat_customers: 12
+  total_repeat_orders: 6
+  avg_days_between_purchases: 65.9
+  median_days_between_purchases: 56
+  recommended_retargeting_window: 53.0
+- product_line: Uncategorized
+  repeat_customers: 9
+  total_repeat_orders: 0
+  avg_days_between_purchases: 99.4
+  median_days_between_purchases: 3
+  recommended_retargeting_window: 80.0
+cross_product_line_patterns:
+- from_product_line: Pro-Series Enclosure Kits (SSC)
+  to_product_line: Accessories
+  customer_count: 44
+- from_product_line: Accessories
+  to_product_line: Pro-Series Enclosure Kits (SSC)
+  customer_count: 34
+- from_product_line: Pro-Series Enclosure Kits (SSDNA)
+  to_product_line: Accessories
+  customer_count: 22
+- from_product_line: Accessories
+  to_product_line: Pro-Series Enclosure Kits (SSDNA)
+  customer_count: 17
+- from_product_line: Pro-Series Enclosure Kits (SSC)
+  to_product_line: Pro-Series Enclosure Kits (SSDNA)
+  customer_count: 11
+- from_product_line: Accessories
+  to_product_line: Replacement Doors & Windows (SSC)
+  customer_count: 6
+- from_product_line: Pro-Series Enclosure Kits (SSDNA)
+  to_product_line: Pro-Series Enclosure Kits (SSC)
+  customer_count: 6
+- from_product_line: Accessories
+  to_product_line: Nylon Cab Enclosure Kits
+  customer_count: 5
+- from_product_line: Accessories
+  to_product_line: Uncategorized
+  customer_count: 3
+- from_product_line: Pro-Series Enclosure Kits (SSC)
+  to_product_line: Uncategorized
+  customer_count: 3
+- from_product_line: Pro-Series Enclosure Kits (SSDNA)
+  to_product_line: Replacement Doors & Windows (SSC)
+  customer_count: 3
+- from_product_line: Nylon Cab Enclosure Kits
+  to_product_line: Accessories
+  customer_count: 3
+- from_product_line: Replacement Doors & Windows (SSC)
+  to_product_line: Accessories
+  customer_count: 3
+- from_product_line: Pro-Series Enclosure Kits (SSC)
+  to_product_line: Replacement Doors & Windows (SSC)
+  customer_count: 2
+- from_product_line: Pro-Series Enclosure Kits (SSC)
+  to_product_line: Replacement Doors & Windows (Shields)
+  customer_count: 2
+- from_product_line: Pro-Series Enclosure Kits (SSC)
+  to_product_line: Replacement Doors & Windows (Depco)
+  customer_count: 2
+- from_product_line: Nylon Cab Enclosure Kits
+  to_product_line: Pro-Series Enclosure Kits (SSC)
+  customer_count: 2
+- from_product_line: Replacement Doors & Windows (Shields)
+  to_product_line: Replacement Doors & Windows (SSC)
+  customer_count: 2
+- from_product_line: Replacement Doors & Windows (Shields)
+  to_product_line: Accessories
+  customer_count: 2
+- from_product_line: Replacement Doors & Windows (Shields)
+  to_product_line: Pro-Series Enclosure Kits (SSDNA)
+  customer_count: 2

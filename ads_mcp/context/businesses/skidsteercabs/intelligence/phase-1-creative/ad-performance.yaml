@@ -1,0 +1,1712 @@
+metadata:
+  generated_at: '2026-01-25T11:31:44.135184'
+  customer_id: '1297582970'
+  data_period: All-time
+summary:
+  total_ads: 23
+  converting_ads: 11
+  total_impressions: 1998379
+  total_clicks: 36784
+  total_conversions: 268.0
+  total_cost: 53026.7
+  total_conversion_value: 18996.38
+  overall_ctr: 1.84
+  overall_conversion_rate: 0.73
+  overall_roas: 0.36
+by_product_line:
+  Attachments:
+    ads:
+    - &id001
+      ad_id: 604027570772
+      campaign_name: Attachments Search | SSC
+      ad_group_name: Ad group 1
+      product_line: Attachments
+      status: ENABLED
+      headlines:
+      - SkidSteer Attachments for sale
+      - Skid Steer Mower
+      - Excavator Attachments
+      - Eterra
+      - Stump Grinder In-Stock
+      - Flail Mowers In-Stock
+      - PDX-1000
+      - Vortex Stump Grinder
+      - Cement Mixer
+      - Stump Removal Equipment
+      - Skid steer
+      descriptions:
+      - High Quality Eterra attachments in stock for skid steers, excavators, and
+        more!
+      - Shop Now For The Best Prices, Availability, And Service On The Internet
+      - Stump Grinders, Post Drivers, Cement Mixers, Plows, and more!
+      impressions: 275962
+      clicks: 3128
+      conversions: 89.0
+      conversion_value: 89.0
+      cost: 7278.28
+      ctr: 1.13
+      conversion_rate: 2.85
+      cost_per_conversion: 81.78
+      roas: 0.01
+    - &id011
+      ad_id: 706818792620
+      campaign_name: Eterra Search Campaign
+      ad_group_name: Ad group 1
+      product_line: Attachments
+      status: ENABLED
+      headlines:
+      - SkidSteer Attachments for Sale
+      - USA Made
+      - Skid Steer Mower For Sale
+      - Excavator Attachments
+      - Ettera, Digga, Haugen & More
+      - Skid Steer Mowers
+      - Heavy Equipment Attachments
+      - Cement Mixer
+      - Eterra Stump Splitter
+      - Skid Steer Stump Grinder
+      - Skid Steer Auger
+      - Skid Steer Grader
+      - Skid Steer Flail Mower
+      - String Trimmer
+      descriptions:
+      - High Quality Eterra attachments in stock for skid steers, excavators, and
+        more!
+      - Stump Grinders, Post Drivers, Cement Mixers, Plows, and more!
+      - USA made attachments for skid steers and excavators, solving all your job
+        site problems!
+      impressions: 85955
+      clicks: 1785
+      conversions: 10.0
+      conversion_value: 10.0
+      cost: 3158.19
+      ctr: 2.08
+      conversion_rate: 0.56
+      cost_per_conversion: 315.82
+      roas: 0.0
+    - &id012
+      ad_id: 696022144708
+      campaign_name: BMX
+      ad_group_name: Ad group 1
+      product_line: Attachments
+      status: ENABLED
+      headlines:
+      - Skid Steer Concrete Mixer
+      - BMX-450 Cement Mixer
+      - Eterra Concrete Machine
+      - USA Made Cement Mixer/Pourer
+      - Eterra Cement Mixer
+      - High Capacity Skid Steer Mixer
+      - Skid Steer Cement Mixer
+      - Mini Skid Steer Cement Mixer
+      - 9-21 Cubic Feet Cement Mixer
+      descriptions:
+      - Learn more about the quick & easy cement mixing & pouring you can do with
+        your skid steer
+      - Use Your Skid Steer to Easily Conquer Concrete Laying Jobs!
+      - Mix and Pour Quickly and Easily with the Mix N Go Attachment!
+      - Make pouring and mixing cement a one person job with the BMX cement mixer!
+      impressions: 27154
+      clicks: 390
+      conversions: 6.0
+      conversion_value: 6.0
+      cost: 727.91
+      ctr: 1.44
+      conversion_rate: 1.54
+      cost_per_conversion: 121.32
+      roas: 0.01
+    - &id013
+      ad_id: 711606239252
+      campaign_name: Stump-Search-24-Fall
+      ad_group_name: Ad group 1
+      product_line: Attachments
+      status: ENABLED
+      headlines:
+      - Skid Steer Stump Removal Tools
+      - Stump Grinder Attachments
+      - Skid Steer Stump Splitters
+      - Auger Powerered Stump Removal
+      - Vortex Grinder
+      - Eterra Stump Grinder
+      - Skid Steer Stump Planer
+      - Stump Splitter
+      descriptions:
+      - Remove stubborn stumps with ease using our selection of grinders, planers
+        and splitters!
+      - Use your Skid Steer to Easily Grind, Rip, and Split Stumps!
+      - Stump removal tools for jobs big and small!
+      - Effortlessly split large stumps with the Eterra Stump Splitter for skid steers.
+      impressions: 11527
+      clicks: 153
+      conversions: 2.0
+      conversion_value: 2.0
+      cost: 391.81
+      ctr: 1.33
+      conversion_rate: 1.31
+      cost_per_conversion: 195.91
+      roas: 0.01
+    - &id015
+      ad_id: 732553307420
+      campaign_name: Stump Planer/Splitter Search
+      ad_group_name: Ad group 1
+      product_line: Attachments
+      status: ENABLED
+      headlines:
+      - Auger Drive Wood Proccesing
+      - Eterra Splitter and Planer
+      - Made in USA
+      - Fast Shipping
+      - excavator stump planer
+      - stump splitter attachment
+      descriptions:
+      - Get an Eterra Stump Planer or Splitter. Built tough for fast, efficient stump
+        removal.
+      - Eterra stump splitters & planers make stump removal quick and easy. Order
+        yours today!
+      - Remove stumps faster with Eterra’s heavy-duty stump splitters & planers. Order
+        now!
+      - Need a stump splitter/planer? We’ve got you covered. In stock and made in
+        USA!
+      impressions: 94715
+      clicks: 980
+      conversions: 0.0
+      conversion_value: 0.0
+      cost: 298.39
+      ctr: 1.03
+      conversion_rate: 0.0
+      cost_per_conversion: 0
+      roas: 0.0
+    - &id018
+      ad_id: 733704045298
+      campaign_name: BMX Mixer Search Campaign
+      ad_group_name: Ad group 1
+      product_line: Attachments
+      status: ENABLED
+      headlines:
+      - Best Skid Steer Concrete Mixer
+      - Mix & Pour Concrete Easily
+      - No More Manual Mixing
+      - Eterra BMX Concrete Mixer
+      - Mix Cement On-Site Today
+      - Hydraulic Cement Mixer
+      - Better than Concrete Buckets
+      descriptions:
+      - Skid Steer concrete mixer for fast, consistent concrete. No more manual mixing—buy
+        now!
+      - Order your BMX Concrete Mixer now! Fast shipping and top-rated performance!
+      - Save time and labor with a skid steer cement mixer. Mix concrete with ease
+        on-site!
+      - Shop the best skid steer cement mixer today. Limited stock—don’t wait!
+      impressions: 35517
+      clicks: 551
+      conversions: 0.0
+      conversion_value: 0.0
+      cost: 128.28
+      ctr: 1.55
+      conversion_rate: 0.0
+      cost_per_conversion: 0
+      roas: 0.0
+    total_impressions: 530830
+    total_clicks: 6987
+    total_conversions: 107.0
+    total_cost: 11982.859999999999
+    total_conversion_value: 107.0
+    ad_count: 6
+    converting_ads: 4
+    ctr: 1.32
+    conversion_rate: 1.53
+    roas: 0.01
+  Final Drives:
+    ads:
+    - &id002
+      ad_id: 605079063754
+      campaign_name: Sales | Search | Excavator Final Drives | SSC
+      ad_group_name: Ad group 1
+      product_line: Final Drives
+      status: ENABLED
+      headlines:
+      - OEM Quality Guaranteed
+      - Excavator Final Drives
+      - In Stock & Ready to Ship Today
+      - All Major Brands Available
+      - Up to 80% Off OEM Prices
+      - 2 Year Warranty
+      - Bobcat Drive Motor
+      - Skid Steer Drive Motor
+      - Kubota Drive Motor
+      - Kobelco Drive Motor
+      - Linkbelt Final Drive Assembly
+      - Volvo Excavator Final Drives
+      - Kubota Track Motor
+      - John Deere Excavator Final
+      - IHI Final Drive
+      descriptions:
+      - Final drives for excavators, skid steers, and other heavy equipment.
+      - Wide selection of high quality OEM quality final drives, ready to ship today.
+      - Ships fast!
+      - Premium quality final drives include up to 2 years of warranty coverage.
+      impressions: 574778
+      clicks: 4784
+      conversions: 61.0
+      conversion_value: 61.0
+      cost: 11512.75
+      ctr: 0.83
+      conversion_rate: 1.28
+      cost_per_conversion: 188.73
+      roas: 0.01
+    total_impressions: 574778
+    total_clicks: 4784
+    total_conversions: 61.0
+    total_cost: 11512.75
+    total_conversion_value: 61.0
+    ad_count: 1
+    converting_ads: 1
+    ctr: 0.83
+    conversion_rate: 1.28
+    roas: 0.01
+  Replacement Doors & Windows:
+    ads:
+    - &id003
+      ad_id: 769765366556
+      campaign_name: Door/Window Search
+      ad_group_name: General Ad Group
+      product_line: Replacement Doors & Windows
+      status: ENABLED
+      headlines:
+      - Skid Steer Enclosed Cab
+      - Case 1845C Cab Enclosure
+      - Cat Polycarbonate Doors
+      - Mustang
+      - Case
+      - ASV
+      - New Holland
+      - Door, Windows & All Hardware
+      - Gehl Cab Enclosure
+      - New Holland Door Kit
+      - Skid Steer Front Door
+      - Add A Door To Your Skid Steer
+      - Skid Steer Door Kits
+      - Bobcat T770 Lexan Door
+      - Skid Steer & Loader Doors
+      descriptions:
+      - Add a cab kit to your skid steer for year-round comfort and safety. All hardware
+        included!
+      - Heavy-duty polycarbonate doors and windows, built to outlast glass through
+        heavy jobs.
+      - Protect operators from weather, debris, and job site hazards with a rugged
+        cab kit!
+      - Cab kits built for safety, strength, and easy install.
+      impressions: 43449
+      clicks: 3002
+      conversions: 39.5
+      conversion_value: 17174.88
+      cost: 7301.29
+      ctr: 6.91
+      conversion_rate: 1.32
+      cost_per_conversion: 184.84
+      roas: 2.35
+    - &id009
+      ad_id: 707415683487
+      campaign_name: Enclosure Search 1
+      ad_group_name: Ad group 1
+      product_line: Replacement Doors & Windows
+      status: ENABLED
+      headlines:
+      - Skid Steer Cab Enclosures
+      - Cat Cab Enclosure
+      - High Quality Doors & Windows
+      - Polycarbonate Skid Steer Doors
+      - Skid Steer Door Assembly
+      - Skid Steer Safety Door
+      - John Deere Door
+      - Bobcat Door
+      - aftermarket skid steer doors
+      - Skid Steer Cab Kits
+      descriptions:
+      - Upgrade your skid steer with durable cab enclosures. Superior protection and
+        visibility!
+      - Shop high-quality skid steer cab enclosures. Operate in safety!
+      - Featuring 1/2" poly safety doors our complete kit will keep you warm and safe!
+      - Complete door kits with installation hardware for most common models!
+      impressions: 36504
+      clicks: 2158
+      conversions: 28.0
+      conversion_value: 28.0
+      cost: 6410.22
+      ctr: 5.91
+      conversion_rate: 1.3
+      cost_per_conversion: 228.94
+      roas: 0.0
+    - &id004
+      ad_id: 770423716681
+      campaign_name: Door/Window Search
+      ad_group_name: Kubota Ad Group
+      product_line: Replacement Doors & Windows
+      status: ENABLED
+      headlines:
+      - Kubota Cab Doors for Sale
+      - Poly & Glass Kubota Doors
+      - Kubota Door Replacement Kits
+      - Upgrade Kubota Cab Door
+      - SVL & SSV Door Replacements
+      - Stronger Than OEM Glass
+      - Kubota Cab Door Kit
+      - Kubota Skid Steer Cab
+      - Kubota Polycarbonate Doors
+      - Shop Kubota Cab Enclosures
+      - Skid Steer & Loader Doors
+      descriptions:
+      - Durable Kubota cab doors in glass or poly. OEM replacements and aftermarket
+        options.
+      - Upgrade to impact-resistant Kubota poly doors. Stop replacing broken glass.
+      - Complete Kubota cab door kits with seals, frames & hardware.
+      - Door kits with hardware for Kubota loaders. Easy installation.
+      impressions: 14920
+      clicks: 496
+      conversions: 9.0
+      conversion_value: 605.0
+      cost: 1488.52
+      ctr: 3.32
+      conversion_rate: 1.81
+      cost_per_conversion: 165.39
+      roas: 0.41
+    - &id005
+      ad_id: 770383797480
+      campaign_name: Door/Window Search
+      ad_group_name: Bobcat Ad Group
+      product_line: Replacement Doors & Windows
+      status: ENABLED
+      headlines:
+      - Skid Steer Cab Kits
+      - Bobcat Door Replacement Kits
+      - Made in the USA
+      - Bobcat Cab Enclosure
+      - Bobcat Forestry Door Kits
+      - Bobcat Polycarbonate Doors
+      - Bobcat Cab Kit with Hardware
+      - Bobcat Enclosed Cab
+      - Bobcat T770 Lexan Door
+      - Bobcat 773 Cab Enclosure
+      - Bobcat 873 Cab Enclosure
+      - Bobcat S250 Door Kit
+      - Bobcat 863 Cab Enclosure
+      - Bobcat 753 Cab Enclosure
+      - Bobcat 743 Cab Enclosure
+      descriptions:
+      - Complete Bobcat cab door kits with seals & hardware, everything you need to
+        install on!
+      - Aftermarket Bobcat door kits. Poly and glass options available.
+      - Enclose your open state ROPs, stay warm, dry and protected!
+      - Shop Bobcat cab enclosures. Glass and poly kits in stock now!
+      impressions: 7191
+      clicks: 217
+      conversions: 2.0
+      conversion_value: 2.0
+      cost: 1006.26
+      ctr: 3.02
+      conversion_rate: 0.92
+      cost_per_conversion: 503.13
+      roas: 0.0
+    - &id006
+      ad_id: 791420108835
+      campaign_name: Door/Window Search
+      ad_group_name: General Ad Group
+      product_line: Replacement Doors & Windows
+      status: ENABLED
+      headlines:
+      - Skid Steer Cab Kits
+      - Made in the USA
+      - Cab Kits Starting at $1,395
+      - In Stock - Ships Fast
+      - Lifetime Warranty Included
+      - Skid Steer Door Kits
+      - Shop All Brands & Models
+      - Stronger Than OEM Glass
+      - Easy DIY Installation
+      - Bobcat & Case Cab Doors
+      - Polycarbonate Cab Enclosures
+      - Heavy-Duty Door Kits
+      - Skid Steer Enclosed Cab
+      - Cat & Kubota Cab Doors
+      - Upgrade Your Skid Steer
+      descriptions:
+      - Heavy-duty polycarbonate doors and windows, built to outlast glass through
+        heavy jobs.
+      - Protect operators from weather, debris, and job site hazards with a rugged
+        cab kit!
+      - Lifetime warranty. Made in USA. Easy installation with included hardware!
+      - Upgrade to unbreakable polycarbonate. Stop replacing broken glass. Shop now!
+      impressions: 1664
+      clicks: 188
+      conversions: 0.5
+      conversion_value: 997.5
+      cost: 335.38
+      ctr: 11.3
+      conversion_rate: 0.27
+      cost_per_conversion: 670.76
+      roas: 2.97
+    - &id016
+      ad_id: 738649484623
+      campaign_name: Takeuchi Door Search
+      ad_group_name: Ad group 1
+      product_line: Replacement Doors & Windows
+      status: ENABLED
+      headlines:
+      - Shatterproof Takeuchi Door
+      - Heavy-Duty Polycarbonate Door
+      - Takeuchi TL Skid Steer Door
+      - In Stock – Order Yours Today
+      - Made in the USA
+      - Takeuchi TL8 cab door
+      - Takeuchi TL12 door replacement
+      descriptions:
+      - Upgrade your Takeuchi TL with a heavy-duty polycarbonate door. Tough & impact-resistant!
+      - Durable polycarbonate skid steer door for Takeuchi TL models. Made in USA
+        & In stock!
+      - Protect your cab with a high-strength polycarbonate door. Fits TL8, TL10,
+        TL12 & more!
+      impressions: 76997
+      clicks: 772
+      conversions: 0.0
+      conversion_value: 0.0
+      cost: 187.7
+      ctr: 1.0
+      conversion_rate: 0.0
+      cost_per_conversion: 0
+      roas: 0.0
+    - &id007
+      ad_id: 791460336478
+      campaign_name: Door/Window Search
+      ad_group_name: Kubota Ad Group
+      product_line: Replacement Doors & Windows
+      status: ENABLED
+      headlines:
+      - Kubota Cab Doors for Sale
+      - Made in the USA
+      - Starting at $395
+      - In Stock - Ships Fast
+      - Lifetime Warranty Included
+      - Kubota Door Replacement Kits
+      - SVL & SSV Door Replacements
+      - Stronger Than OEM Glass
+      - Kubota Polycarbonate Doors
+      - Easy DIY Installation
+      - Kubota Cab Enclosure Kits
+      - Poly & Glass Options
+      - Upgrade Kubota Cab Door
+      - Heavy-Duty Kubota Doors
+      - Shop Kubota Cab Kits
+      descriptions:
+      - Durable Kubota cab doors in glass or poly. OEM replacements and aftermarket
+        options.
+      - Upgrade to impact-resistant Kubota poly doors. Stop replacing broken glass!
+      - Complete Kubota cab door kits with seals, frames & hardware. Made in USA!
+      - Lifetime warranty. Easy installation. In stock and ready to ship!
+      impressions: 207
+      clicks: 16
+      conversions: 0.0
+      conversion_value: 0.0
+      cost: 29.87
+      ctr: 7.73
+      conversion_rate: 0.0
+      cost_per_conversion: 0
+      roas: 0.0
+    - &id023
+      ad_id: 768537739846
+      campaign_name: 85D/G Door Search
+      ad_group_name: Ad group 1
+      product_line: Replacement Doors & Windows
+      status: ENABLED
+      headlines:
+      - John Deere 85D/G Poly Door
+      - Poly Door Upgrade
+      - Fits 85D & 85G Excavators
+      - Ships in 2–3 Business Days
+      - Stronger Than Glass Door
+      - Deere 85D door replacement
+      - 85d g polycarbonate door
+      - john deere 85g cab door glass
+      - deere excavator door
+      - john deere excavator door
+      descriptions:
+      - Replace your broken 85D or 85G door with a durable, shatter-resistant polycarbonate
+        door.
+      - Fits Deere 85D/G excavators. Stronger than glass and ships in 2–3 business
+        days.
+      - Precision fit poly door for John Deere 85D and 85G machines. Ships fast, installs
+        easily
+      impressions: 327
+      clicks: 12
+      conversions: 0.0
+      conversion_value: 0.0
+      cost: 63.29
+      ctr: 3.67
+      conversion_rate: 0.0
+      cost_per_conversion: 0
+      roas: 0.0
+    - &id008
+      ad_id: 791460400480
+      campaign_name: Door/Window Search
+      ad_group_name: Bobcat Ad Group
+      product_line: Replacement Doors & Windows
+      status: ENABLED
+      headlines:
+      - Bobcat Cab Doors for Sale
+      - Made in the USA
+      - Starting at $1,395
+      - In Stock - Ships Fast
+      - Lifetime Warranty Included
+      - Bobcat Door Replacement Kits
+      - Bobcat Cab Enclosure Kits
+      - Stronger Than OEM Glass
+      - Bobcat Polycarbonate Doors
+      - Easy DIY Installation
+      - T770 & S250 Door Kits
+      - Poly & Glass Options
+      - Bobcat 773 Cab Enclosure
+      - Heavy-Duty Bobcat Doors
+      - Shop Bobcat Cab Kits
+      descriptions:
+      - Complete Bobcat cab door kits with seals & hardware. Everything you need!
+      - Aftermarket Bobcat door kits. Poly and glass options available. Made in USA!
+      - Enclose your open ROPS. Stay warm, dry and protected year-round!
+      - Lifetime warranty. Easy installation. In stock and ready to ship!
+      impressions: 98
+      clicks: 11
+      conversions: 0.0
+      conversion_value: 0.0
+      cost: 21.35
+      ctr: 11.22
+      conversion_rate: 0.0
+      cost_per_conversion: 0
+      roas: 0.0
+    total_impressions: 181357
+    total_clicks: 6872
+    total_conversions: 79.0
+    total_cost: 16843.88
+    total_conversion_value: 18807.38
+    ad_count: 9
+    converting_ads: 5
+    ctr: 3.79
+    conversion_rate: 1.15
+    roas: 1.12
+  Uncategorized:
+    ads:
+    - &id010
+      ad_id: 629989864946
+      campaign_name: Winter Products Search
+      ad_group_name: Ad group 1
+      product_line: Uncategorized
+      status: ENABLED
+      headlines:
+      - Polycarbonate Door
+      - Skid Steer
+      - Replacement Door
+      - Forestry Door
+      - Bobcat Door Assembly
+      - Case Door
+      - Skid Steer Enclosure
+      - Excavator Door
+      - Skid Steer Front Door
+      - Skid Steer Cab Kit
+      - Skid Steer WIndows
+      - Skid Steer Forestry Package
+      - Aftermarket Skid Steer Door
+      descriptions:
+      - Stay warm, dry, and safe with our pro-series door and side window enclosure
+        systems!
+      - Polycarbonate replacement doors for skid steers and excavators!
+      impressions: 629045
+      clicks: 15890
+      conversions: 21.0
+      conversion_value: 21.0
+      cost: 11574.85
+      ctr: 2.53
+      conversion_rate: 0.13
+      cost_per_conversion: 551.18
+      roas: 0.0
+    - &id014
+      ad_id: 703917206534
+      campaign_name: TeleTrashHopperSearch
+      ad_group_name: Ad group 1
+      product_line: Uncategorized
+      status: ENABLED
+      headlines:
+      - High-Capacity Trash Hopper
+      - Telehandler Trash Hopper
+      - Haugen Telehandler Hopper
+      - Trash Hoppers For Sale
+      descriptions:
+      - Maximize efficiency with our durable, high-capacity telehandler trash hoppers.
+        Shop now!
+      - Secure and easy-to-install telehandler trash hoppers for all your site cleanup
+        needs.
+      impressions: 15950
+      clicks: 1048
+      conversions: 0.0
+      conversion_value: 0.0
+      cost: 93.27
+      ctr: 6.57
+      conversion_rate: 0.0
+      cost_per_conversion: 0
+      roas: 0.0
+    - &id017
+      ad_id: 738389020740
+      campaign_name: PDX Search
+      ad_group_name: Ad group 1
+      product_line: Uncategorized
+      status: ENABLED
+      headlines:
+      - PDX-1000 Post Driver for Sale
+      - Skid Steer Post Driver
+      - Heavy Duty Post Driver
+      - Commercial-Grade Post Driver
+      - Excavator Mounted Post Driver
+      descriptions:
+      - Drive fence posts faster with the PDX-1000. A powerful, heavy-duty skid steer
+        post driver!
+      - In stock & ready to ship! Upgrade your skid steer with the PDX-1000 post driver
+        today.
+      - Designed for farmers, ranchers, and contractors—the PDX-1000 makes post driving
+        easy.
+      impressions: 47513
+      clicks: 596
+      conversions: 0.0
+      conversion_value: 0.0
+      cost: 144.78
+      ctr: 1.25
+      conversion_rate: 0.0
+      cost_per_conversion: 0
+      roas: 0.0
+    - &id019
+      ad_id: 757585644180
+      campaign_name: Backup Camera Search Campaign
+      ad_group_name: Ad group 1
+      product_line: Uncategorized
+      status: ENABLED
+      headlines:
+      - See Behind Your Skid Steer
+      - Easy-Install Backup Camera
+      - Waterproof Camera System
+      - Tough, Vibration-Resistant Cam
+      - Heavy Equipment Camera
+      - Excavator Backup Camera
+      descriptions:
+      - Crystal-clear 1080p rear view—install in minutes and eliminate dangerous blind
+        spots.
+      - Boost site efficiency and compliance—real-time video feed right in your cab.
+      - Reduce accidents and insurance claims—give crews the backup vision they need.
+      impressions: 9565
+      clicks: 418
+      conversions: 0.0
+      conversion_value: 0.0
+      cost: 201.11
+      ctr: 4.37
+      conversion_rate: 0.0
+      cost_per_conversion: 0
+      roas: 0.0
+    - &id020
+      ad_id: 787960383757
+      campaign_name: High Ticket Accesories Campaign
+      ad_group_name: Ad group 1
+      product_line: Uncategorized
+      status: ENABLED
+      headlines:
+      - OEM Mining Engine Assembly
+      - Heavy Equipment Engines
+      - Cat 3135819 assembly
+      - Cat 1715806 engine
+      - Caterpillar Powertrain Parts
+      - Cat 2132160 valve group
+      - Mining Excavator Engine
+      - Caterpillar Parts
+      - Caterpillar Truck Parts
+      - Caterpillar Engine Valve
+      descriptions:
+      - Minimize downtime with in-stock Caterpillar engine assemblies.
+      - Critical mining equipment down? We stock hard-to-find Cat engines & valve
+        groups.
+      - Specializing in large-scale mining equipment parts. Request quote for competitive
+        pricing.
+      - Genuine replacements for your fleet. Reliable engines for the toughest environments.
+      impressions: 7791
+      clicks: 134
+      conversions: 0.0
+      conversion_value: 0.0
+      cost: 470.95
+      ctr: 1.72
+      conversion_rate: 0.0
+      cost_per_conversion: 0
+      roas: 0.0
+    - &id021
+      ad_id: 700176741283
+      campaign_name: Search-Kubota 52024
+      ad_group_name: Ad group 1
+      product_line: Uncategorized
+      status: ENABLED
+      headlines:
+      - Kubota Forestry Door
+      - SVL Polycarbonate Door
+      - Kubota SVL Replacement Door
+      - SVL65 Door
+      - SVL75 Polycarbonate Door
+      - SVL95 Polycarbonate Door
+      - SVL Series Polycarbonate Doors
+      - Skid Steer Door
+      - SVL75-2 Door
+      - Upgrade Your Kubota Door Glass
+      descriptions:
+      - Built in the USA for superior quality and safety.
+      - This door is a direct, OEM replacement so you can reuse your existing OEM
+        hardware
+      - Replacment SVL Doors in stock ready to ship!
+      - Durable polycarbonate door for Kubota SVL skid steers, providing clear, strong
+        protection.
+      impressions: 1001
+      clicks: 34
+      conversions: 0.0
+      conversion_value: 0.0
+      cost: 4.4
+      ctr: 3.4
+      conversion_rate: 0.0
+      cost_per_conversion: 0
+      roas: 0.0
+    - &id022
+      ad_id: 576536395414
+      campaign_name: Website traffic-Search-1
+      ad_group_name: Skid Steer Attachments
+      product_line: Uncategorized
+      status: ENABLED
+      headlines:
+      - Skid Steer Attachments
+      - Attachments for Skid Steer
+      - Skid Steer Quick Attachments
+      - Mini Skid Steer Attachments
+      - Skid Steer Backhoe Attachments
+      - Skid Steer Concrete Mixers
+      - Skid Steer Mower Attachments
+      - Kubota Skid Steer Attachments
+      - Cat Skid Steer Attachments
+      - Best Skid Steer Attachments
+      - Brush Clearing Attachments
+      - Skid Steer Forestry Attachment
+      - Skid Steer Mulcher Attachments
+      - Eterra Skid Steer Attachments
+      - Haugen Skid Steer Attachments
+      descriptions:
+      - View our huge selection of skid steer attachments from the top brands in the
+        industry.
+      - We've got a range of attachment options for all budgets, and many specialty
+        attachments.
+      - Shop our huge attachment selection for top brands and unbeatable pricing and
+        service!
+      impressions: 549
+      clicks: 21
+      conversions: 0.0
+      conversion_value: 0.0
+      cost: 197.85
+      ctr: 3.83
+      conversion_rate: 0.0
+      cost_per_conversion: 0
+      roas: 0.0
+    total_impressions: 711414
+    total_clicks: 18141
+    total_conversions: 21.0
+    total_cost: 12687.210000000003
+    total_conversion_value: 21.0
+    ad_count: 7
+    converting_ads: 1
+    ctr: 2.55
+    conversion_rate: 0.12
+    roas: 0.0
+by_campaign:
+  Attachments Search | SSC:
+  - *id001
+  Sales | Search | Excavator Final Drives | SSC:
+  - *id002
+  Door/Window Search:
+  - *id003
+  - *id004
+  - *id005
+  - *id006
+  - *id007
+  - *id008
+  Enclosure Search 1:
+  - *id009
+  Winter Products Search:
+  - *id010
+  Eterra Search Campaign:
+  - *id011
+  BMX:
+  - *id012
+  Stump-Search-24-Fall:
+  - *id013
+  TeleTrashHopperSearch:
+  - *id014
+  Stump Planer/Splitter Search:
+  - *id015
+  Takeuchi Door Search:
+  - *id016
+  PDX Search:
+  - *id017
+  BMX Mixer Search Campaign:
+  - *id018
+  Backup Camera Search Campaign:
+  - *id019
+  High Ticket Accesories Campaign:
+  - *id020
+  Search-Kubota 52024:
+  - *id021
+  Website traffic-Search-1:
+  - *id022
+  85D/G Door Search:
+  - *id023
+all_ads:
+- *id001
+- *id002
+- *id003
+- *id009
+- *id010
+- *id011
+- *id004
+- *id012
+- *id005
+- *id013
+- *id006
+- *id014
+- *id015
+- *id016
+- *id017
+- *id018
+- *id019
+- *id020
+- *id021
+- *id022
+- *id007
+- *id023
+- *id008
+top_headlines:
+- text: Excavator Attachments
+  impressions: 361917
+  clicks: 4913
+  conversions: 99.0
+  cost: 10436.47
+  ctr: 1.36
+  conversion_rate: 2.02
+  roas: 0.01
+- text: Cement Mixer
+  impressions: 361917
+  clicks: 4913
+  conversions: 99.0
+  cost: 10436.47
+  ctr: 1.36
+  conversion_rate: 2.02
+  roas: 0.01
+- text: SkidSteer Attachments for sale
+  impressions: 275962
+  clicks: 3128
+  conversions: 89.0
+  cost: 7278.28
+  ctr: 1.13
+  conversion_rate: 2.85
+  roas: 0.01
+- text: Skid Steer Mower
+  impressions: 275962
+  clicks: 3128
+  conversions: 89.0
+  cost: 7278.28
+  ctr: 1.13
+  conversion_rate: 2.85
+  roas: 0.01
+- text: Eterra
+  impressions: 275962
+  clicks: 3128
+  conversions: 89.0
+  cost: 7278.28
+  ctr: 1.13
+  conversion_rate: 2.85
+  roas: 0.01
+- text: Stump Grinder In-Stock
+  impressions: 275962
+  clicks: 3128
+  conversions: 89.0
+  cost: 7278.28
+  ctr: 1.13
+  conversion_rate: 2.85
+  roas: 0.01
+- text: Flail Mowers In-Stock
+  impressions: 275962
+  clicks: 3128
+  conversions: 89.0
+  cost: 7278.28
+  ctr: 1.13
+  conversion_rate: 2.85
+  roas: 0.01
+- text: PDX-1000
+  impressions: 275962
+  clicks: 3128
+  conversions: 89.0
+  cost: 7278.28
+  ctr: 1.13
+  conversion_rate: 2.85
+  roas: 0.01
+- text: Vortex Stump Grinder
+  impressions: 275962
+  clicks: 3128
+  conversions: 89.0
+  cost: 7278.28
+  ctr: 1.13
+  conversion_rate: 2.85
+  roas: 0.01
+- text: Stump Removal Equipment
+  impressions: 275962
+  clicks: 3128
+  conversions: 89.0
+  cost: 7278.28
+  ctr: 1.13
+  conversion_rate: 2.85
+  roas: 0.01
+- text: Skid steer
+  impressions: 275962
+  clicks: 3128
+  conversions: 89.0
+  cost: 7278.28
+  ctr: 1.13
+  conversion_rate: 2.85
+  roas: 0.01
+- text: OEM Quality Guaranteed
+  impressions: 574778
+  clicks: 4784
+  conversions: 61.0
+  cost: 11512.75
+  ctr: 0.83
+  conversion_rate: 1.28
+  roas: 0.01
+- text: Excavator Final Drives
+  impressions: 574778
+  clicks: 4784
+  conversions: 61.0
+  cost: 11512.75
+  ctr: 0.83
+  conversion_rate: 1.28
+  roas: 0.01
+- text: In Stock & Ready to Ship Today
+  impressions: 574778
+  clicks: 4784
+  conversions: 61.0
+  cost: 11512.75
+  ctr: 0.83
+  conversion_rate: 1.28
+  roas: 0.01
+- text: All Major Brands Available
+  impressions: 574778
+  clicks: 4784
+  conversions: 61.0
+  cost: 11512.75
+  ctr: 0.83
+  conversion_rate: 1.28
+  roas: 0.01
+- text: Up to 80% Off OEM Prices
+  impressions: 574778
+  clicks: 4784
+  conversions: 61.0
+  cost: 11512.75
+  ctr: 0.83
+  conversion_rate: 1.28
+  roas: 0.01
+- text: 2 Year Warranty
+  impressions: 574778
+  clicks: 4784
+  conversions: 61.0
+  cost: 11512.75
+  ctr: 0.83
+  conversion_rate: 1.28
+  roas: 0.01
+- text: Bobcat Drive Motor
+  impressions: 574778
+  clicks: 4784
+  conversions: 61.0
+  cost: 11512.75
+  ctr: 0.83
+  conversion_rate: 1.28
+  roas: 0.01
+- text: Skid Steer Drive Motor
+  impressions: 574778
+  clicks: 4784
+  conversions: 61.0
+  cost: 11512.75
+  ctr: 0.83
+  conversion_rate: 1.28
+  roas: 0.01
+- text: Kubota Drive Motor
+  impressions: 574778
+  clicks: 4784
+  conversions: 61.0
+  cost: 11512.75
+  ctr: 0.83
+  conversion_rate: 1.28
+  roas: 0.01
+- text: Kobelco Drive Motor
+  impressions: 574778
+  clicks: 4784
+  conversions: 61.0
+  cost: 11512.75
+  ctr: 0.83
+  conversion_rate: 1.28
+  roas: 0.01
+- text: Linkbelt Final Drive Assembly
+  impressions: 574778
+  clicks: 4784
+  conversions: 61.0
+  cost: 11512.75
+  ctr: 0.83
+  conversion_rate: 1.28
+  roas: 0.01
+- text: Volvo Excavator Final Drives
+  impressions: 574778
+  clicks: 4784
+  conversions: 61.0
+  cost: 11512.75
+  ctr: 0.83
+  conversion_rate: 1.28
+  roas: 0.01
+- text: Kubota Track Motor
+  impressions: 574778
+  clicks: 4784
+  conversions: 61.0
+  cost: 11512.75
+  ctr: 0.83
+  conversion_rate: 1.28
+  roas: 0.01
+- text: John Deere Excavator Final
+  impressions: 574778
+  clicks: 4784
+  conversions: 61.0
+  cost: 11512.75
+  ctr: 0.83
+  conversion_rate: 1.28
+  roas: 0.01
+- text: IHI Final Drive
+  impressions: 574778
+  clicks: 4784
+  conversions: 61.0
+  cost: 11512.75
+  ctr: 0.83
+  conversion_rate: 1.28
+  roas: 0.01
+- text: Skid Steer Front Door
+  impressions: 672494
+  clicks: 18892
+  conversions: 60.5
+  cost: 18876.14
+  ctr: 2.81
+  conversion_rate: 0.32
+  roas: 0.91
+- text: Skid Steer & Loader Doors
+  impressions: 58369
+  clicks: 3498
+  conversions: 48.5
+  cost: 8789.81
+  ctr: 5.99
+  conversion_rate: 1.39
+  roas: 2.02
+- text: Bobcat T770 Lexan Door
+  impressions: 50640
+  clicks: 3219
+  conversions: 41.5
+  cost: 8307.55
+  ctr: 6.36
+  conversion_rate: 1.29
+  roas: 2.07
+- text: Skid Steer Enclosed Cab
+  impressions: 45113
+  clicks: 3190
+  conversions: 40.0
+  cost: 7636.67
+  ctr: 7.07
+  conversion_rate: 1.25
+  roas: 2.38
+- text: Skid Steer Door Kits
+  impressions: 45113
+  clicks: 3190
+  conversions: 40.0
+  cost: 7636.67
+  ctr: 7.07
+  conversion_rate: 1.25
+  roas: 2.38
+- text: Case 1845C Cab Enclosure
+  impressions: 43449
+  clicks: 3002
+  conversions: 39.5
+  cost: 7301.29
+  ctr: 6.91
+  conversion_rate: 1.32
+  roas: 2.35
+- text: Cat Polycarbonate Doors
+  impressions: 43449
+  clicks: 3002
+  conversions: 39.5
+  cost: 7301.29
+  ctr: 6.91
+  conversion_rate: 1.32
+  roas: 2.35
+- text: Mustang
+  impressions: 43449
+  clicks: 3002
+  conversions: 39.5
+  cost: 7301.29
+  ctr: 6.91
+  conversion_rate: 1.32
+  roas: 2.35
+- text: Case
+  impressions: 43449
+  clicks: 3002
+  conversions: 39.5
+  cost: 7301.29
+  ctr: 6.91
+  conversion_rate: 1.32
+  roas: 2.35
+- text: ASV
+  impressions: 43449
+  clicks: 3002
+  conversions: 39.5
+  cost: 7301.29
+  ctr: 6.91
+  conversion_rate: 1.32
+  roas: 2.35
+- text: New Holland
+  impressions: 43449
+  clicks: 3002
+  conversions: 39.5
+  cost: 7301.29
+  ctr: 6.91
+  conversion_rate: 1.32
+  roas: 2.35
+- text: Door, Windows & All Hardware
+  impressions: 43449
+  clicks: 3002
+  conversions: 39.5
+  cost: 7301.29
+  ctr: 6.91
+  conversion_rate: 1.32
+  roas: 2.35
+- text: Gehl Cab Enclosure
+  impressions: 43449
+  clicks: 3002
+  conversions: 39.5
+  cost: 7301.29
+  ctr: 6.91
+  conversion_rate: 1.32
+  roas: 2.35
+- text: New Holland Door Kit
+  impressions: 43449
+  clicks: 3002
+  conversions: 39.5
+  cost: 7301.29
+  ctr: 6.91
+  conversion_rate: 1.32
+  roas: 2.35
+- text: Add A Door To Your Skid Steer
+  impressions: 43449
+  clicks: 3002
+  conversions: 39.5
+  cost: 7301.29
+  ctr: 6.91
+  conversion_rate: 1.32
+  roas: 2.35
+- text: Skid Steer Cab Kits
+  impressions: 45359
+  clicks: 2563
+  conversions: 30.5
+  cost: 7751.86
+  ctr: 5.65
+  conversion_rate: 1.19
+  roas: 0.13
+- text: Skid Steer Cab Enclosures
+  impressions: 36504
+  clicks: 2158
+  conversions: 28.0
+  cost: 6410.22
+  ctr: 5.91
+  conversion_rate: 1.3
+  roas: 0.0
+- text: Cat Cab Enclosure
+  impressions: 36504
+  clicks: 2158
+  conversions: 28.0
+  cost: 6410.22
+  ctr: 5.91
+  conversion_rate: 1.3
+  roas: 0.0
+- text: High Quality Doors & Windows
+  impressions: 36504
+  clicks: 2158
+  conversions: 28.0
+  cost: 6410.22
+  ctr: 5.91
+  conversion_rate: 1.3
+  roas: 0.0
+- text: Polycarbonate Skid Steer Doors
+  impressions: 36504
+  clicks: 2158
+  conversions: 28.0
+  cost: 6410.22
+  ctr: 5.91
+  conversion_rate: 1.3
+  roas: 0.0
+- text: Skid Steer Door Assembly
+  impressions: 36504
+  clicks: 2158
+  conversions: 28.0
+  cost: 6410.22
+  ctr: 5.91
+  conversion_rate: 1.3
+  roas: 0.0
+- text: Skid Steer Safety Door
+  impressions: 36504
+  clicks: 2158
+  conversions: 28.0
+  cost: 6410.22
+  ctr: 5.91
+  conversion_rate: 1.3
+  roas: 0.0
+- text: John Deere Door
+  impressions: 36504
+  clicks: 2158
+  conversions: 28.0
+  cost: 6410.22
+  ctr: 5.91
+  conversion_rate: 1.3
+  roas: 0.0
+- text: Bobcat Door
+  impressions: 36504
+  clicks: 2158
+  conversions: 28.0
+  cost: 6410.22
+  ctr: 5.91
+  conversion_rate: 1.3
+  roas: 0.0
+top_descriptions:
+- text: High Quality Eterra attachments in stock for skid steers, excavators, and
+    more!
+  impressions: 361917
+  clicks: 4913
+  conversions: 99.0
+  cost: 10436.47
+  ctr: 1.36
+  conversion_rate: 2.02
+  roas: 0.01
+- text: Stump Grinders, Post Drivers, Cement Mixers, Plows, and more!
+  impressions: 361917
+  clicks: 4913
+  conversions: 99.0
+  cost: 10436.47
+  ctr: 1.36
+  conversion_rate: 2.02
+  roas: 0.01
+- text: Shop Now For The Best Prices, Availability, And Service On The Internet
+  impressions: 275962
+  clicks: 3128
+  conversions: 89.0
+  cost: 7278.28
+  ctr: 1.13
+  conversion_rate: 2.85
+  roas: 0.01
+- text: Final drives for excavators, skid steers, and other heavy equipment.
+  impressions: 574778
+  clicks: 4784
+  conversions: 61.0
+  cost: 11512.75
+  ctr: 0.83
+  conversion_rate: 1.28
+  roas: 0.01
+- text: Wide selection of high quality OEM quality final drives, ready to ship today.
+  impressions: 574778
+  clicks: 4784
+  conversions: 61.0
+  cost: 11512.75
+  ctr: 0.83
+  conversion_rate: 1.28
+  roas: 0.01
+- text: Ships fast!
+  impressions: 574778
+  clicks: 4784
+  conversions: 61.0
+  cost: 11512.75
+  ctr: 0.83
+  conversion_rate: 1.28
+  roas: 0.01
+- text: Premium quality final drives include up to 2 years of warranty coverage.
+  impressions: 574778
+  clicks: 4784
+  conversions: 61.0
+  cost: 11512.75
+  ctr: 0.83
+  conversion_rate: 1.28
+  roas: 0.01
+- text: Heavy-duty polycarbonate doors and windows, built to outlast glass through
+    heavy jobs.
+  impressions: 45113
+  clicks: 3190
+  conversions: 40.0
+  cost: 7636.67
+  ctr: 7.07
+  conversion_rate: 1.25
+  roas: 2.38
+- text: Protect operators from weather, debris, and job site hazards with a rugged
+    cab kit!
+  impressions: 45113
+  clicks: 3190
+  conversions: 40.0
+  cost: 7636.67
+  ctr: 7.07
+  conversion_rate: 1.25
+  roas: 2.38
+- text: Add a cab kit to your skid steer for year-round comfort and safety. All hardware
+    included!
+  impressions: 43449
+  clicks: 3002
+  conversions: 39.5
+  cost: 7301.29
+  ctr: 6.91
+  conversion_rate: 1.32
+  roas: 2.35
+- text: Cab kits built for safety, strength, and easy install.
+  impressions: 43449
+  clicks: 3002
+  conversions: 39.5
+  cost: 7301.29
+  ctr: 6.91
+  conversion_rate: 1.32
+  roas: 2.35
+- text: Upgrade your skid steer with durable cab enclosures. Superior protection and
+    visibility!
+  impressions: 36504
+  clicks: 2158
+  conversions: 28.0
+  cost: 6410.22
+  ctr: 5.91
+  conversion_rate: 1.3
+  roas: 0.0
+- text: Shop high-quality skid steer cab enclosures. Operate in safety!
+  impressions: 36504
+  clicks: 2158
+  conversions: 28.0
+  cost: 6410.22
+  ctr: 5.91
+  conversion_rate: 1.3
+  roas: 0.0
+- text: Featuring 1/2" poly safety doors our complete kit will keep you warm and safe!
+  impressions: 36504
+  clicks: 2158
+  conversions: 28.0
+  cost: 6410.22
+  ctr: 5.91
+  conversion_rate: 1.3
+  roas: 0.0
+- text: Complete door kits with installation hardware for most common models!
+  impressions: 36504
+  clicks: 2158
+  conversions: 28.0
+  cost: 6410.22
+  ctr: 5.91
+  conversion_rate: 1.3
+  roas: 0.0
+- text: Stay warm, dry, and safe with our pro-series door and side window enclosure
+    systems!
+  impressions: 629045
+  clicks: 15890
+  conversions: 21.0
+  cost: 11574.85
+  ctr: 2.53
+  conversion_rate: 0.13
+  roas: 0.0
+- text: Polycarbonate replacement doors for skid steers and excavators!
+  impressions: 629045
+  clicks: 15890
+  conversions: 21.0
+  cost: 11574.85
+  ctr: 2.53
+  conversion_rate: 0.13
+  roas: 0.0
+- text: USA made attachments for skid steers and excavators, solving all your job
+    site problems!
+  impressions: 85955
+  clicks: 1785
+  conversions: 10.0
+  cost: 3158.19
+  ctr: 2.08
+  conversion_rate: 0.56
+  roas: 0.0
+- text: Durable Kubota cab doors in glass or poly. OEM replacements and aftermarket
+    options.
+  impressions: 15127
+  clicks: 512
+  conversions: 9.0
+  cost: 1518.39
+  ctr: 3.38
+  conversion_rate: 1.76
+  roas: 0.4
+- text: Upgrade to impact-resistant Kubota poly doors. Stop replacing broken glass.
+  impressions: 14920
+  clicks: 496
+  conversions: 9.0
+  cost: 1488.52
+  ctr: 3.32
+  conversion_rate: 1.81
+  roas: 0.41
+- text: Complete Kubota cab door kits with seals, frames & hardware.
+  impressions: 14920
+  clicks: 496
+  conversions: 9.0
+  cost: 1488.52
+  ctr: 3.32
+  conversion_rate: 1.81
+  roas: 0.41
+- text: Door kits with hardware for Kubota loaders. Easy installation.
+  impressions: 14920
+  clicks: 496
+  conversions: 9.0
+  cost: 1488.52
+  ctr: 3.32
+  conversion_rate: 1.81
+  roas: 0.41
+- text: Learn more about the quick & easy cement mixing & pouring you can do with
+    your skid steer
+  impressions: 27154
+  clicks: 390
+  conversions: 6.0
+  cost: 727.91
+  ctr: 1.44
+  conversion_rate: 1.54
+  roas: 0.01
+- text: Use Your Skid Steer to Easily Conquer Concrete Laying Jobs!
+  impressions: 27154
+  clicks: 390
+  conversions: 6.0
+  cost: 727.91
+  ctr: 1.44
+  conversion_rate: 1.54
+  roas: 0.01
+- text: Mix and Pour Quickly and Easily with the Mix N Go Attachment!
+  impressions: 27154
+  clicks: 390
+  conversions: 6.0
+  cost: 727.91
+  ctr: 1.44
+  conversion_rate: 1.54
+  roas: 0.01
+- text: Make pouring and mixing cement a one person job with the BMX cement mixer!
+  impressions: 27154
+  clicks: 390
+  conversions: 6.0
+  cost: 727.91
+  ctr: 1.44
+  conversion_rate: 1.54
+  roas: 0.01
+- text: Complete Bobcat cab door kits with seals & hardware, everything you need to
+    install on!
+  impressions: 7191
+  clicks: 217
+  conversions: 2.0
+  cost: 1006.26
+  ctr: 3.02
+  conversion_rate: 0.92
+  roas: 0.0
+- text: Aftermarket Bobcat door kits. Poly and glass options available.
+  impressions: 7191
+  clicks: 217
+  conversions: 2.0
+  cost: 1006.26
+  ctr: 3.02
+  conversion_rate: 0.92
+  roas: 0.0
+- text: Enclose your open state ROPs, stay warm, dry and protected!
+  impressions: 7191
+  clicks: 217
+  conversions: 2.0
+  cost: 1006.26
+  ctr: 3.02
+  conversion_rate: 0.92
+  roas: 0.0
+- text: Shop Bobcat cab enclosures. Glass and poly kits in stock now!
+  impressions: 7191
+  clicks: 217
+  conversions: 2.0
+  cost: 1006.26
+  ctr: 3.02
+  conversion_rate: 0.92
+  roas: 0.0
+- text: Remove stubborn stumps with ease using our selection of grinders, planers
+    and splitters!
+  impressions: 11527
+  clicks: 153
+  conversions: 2.0
+  cost: 391.81
+  ctr: 1.33
+  conversion_rate: 1.31
+  roas: 0.01
+- text: Use your Skid Steer to Easily Grind, Rip, and Split Stumps!
+  impressions: 11527
+  clicks: 153
+  conversions: 2.0
+  cost: 391.81
+  ctr: 1.33
+  conversion_rate: 1.31
+  roas: 0.01
+- text: Stump removal tools for jobs big and small!
+  impressions: 11527
+  clicks: 153
+  conversions: 2.0
+  cost: 391.81
+  ctr: 1.33
+  conversion_rate: 1.31
+  roas: 0.01
+- text: Effortlessly split large stumps with the Eterra Stump Splitter for skid steers.
+  impressions: 11527
+  clicks: 153
+  conversions: 2.0
+  cost: 391.81
+  ctr: 1.33
+  conversion_rate: 1.31
+  roas: 0.01
+- text: Lifetime warranty. Made in USA. Easy installation with included hardware!
+  impressions: 1664
+  clicks: 188
+  conversions: 0.5
+  cost: 335.38
+  ctr: 11.3
+  conversion_rate: 0.27
+  roas: 2.97
+- text: Upgrade to unbreakable polycarbonate. Stop replacing broken glass. Shop now!
+  impressions: 1664
+  clicks: 188
+  conversions: 0.5
+  cost: 335.38
+  ctr: 11.3
+  conversion_rate: 0.27
+  roas: 2.97
+- text: Maximize efficiency with our durable, high-capacity telehandler trash hoppers.
+    Shop now!
+  impressions: 15950
+  clicks: 1048
+  conversions: 0.0
+  cost: 93.27
+  ctr: 6.57
+  conversion_rate: 0.0
+  roas: 0.0
+- text: Secure and easy-to-install telehandler trash hoppers for all your site cleanup
+    needs.
+  impressions: 15950
+  clicks: 1048
+  conversions: 0.0
+  cost: 93.27
+  ctr: 6.57
+  conversion_rate: 0.0
+  roas: 0.0
+- text: Get an Eterra Stump Planer or Splitter. Built tough for fast, efficient stump
+    removal.
+  impressions: 94715
+  clicks: 980
+  conversions: 0.0
+  cost: 298.39
+  ctr: 1.03
+  conversion_rate: 0.0
+  roas: 0.0
+- text: Eterra stump splitters & planers make stump removal quick and easy. Order
+    yours today!
+  impressions: 94715
+  clicks: 980
+  conversions: 0.0
+  cost: 298.39
+  ctr: 1.03
+  conversion_rate: 0.0
+  roas: 0.0
+- text: Remove stumps faster with Eterra’s heavy-duty stump splitters & planers. Order
+    now!
+  impressions: 94715
+  clicks: 980
+  conversions: 0.0
+  cost: 298.39
+  ctr: 1.03
+  conversion_rate: 0.0
+  roas: 0.0
+- text: Need a stump splitter/planer? We’ve got you covered. In stock and made in
+    USA!
+  impressions: 94715
+  clicks: 980
+  conversions: 0.0
+  cost: 298.39
+  ctr: 1.03
+  conversion_rate: 0.0
+  roas: 0.0
+- text: Upgrade your Takeuchi TL with a heavy-duty polycarbonate door. Tough & impact-resistant!
+  impressions: 76997
+  clicks: 772
+  conversions: 0.0
+  cost: 187.7
+  ctr: 1.0
+  conversion_rate: 0.0
+  roas: 0.0
+- text: Durable polycarbonate skid steer door for Takeuchi TL models. Made in USA
+    & In stock!
+  impressions: 76997
+  clicks: 772
+  conversions: 0.0
+  cost: 187.7
+  ctr: 1.0
+  conversion_rate: 0.0
+  roas: 0.0
+- text: Protect your cab with a high-strength polycarbonate door. Fits TL8, TL10,
+    TL12 & more!
+  impressions: 76997
+  clicks: 772
+  conversions: 0.0
+  cost: 187.7
+  ctr: 1.0
+  conversion_rate: 0.0
+  roas: 0.0
+- text: Drive fence posts faster with the PDX-1000. A powerful, heavy-duty skid steer
+    post driver!
+  impressions: 47513
+  clicks: 596
+  conversions: 0.0
+  cost: 144.78
+  ctr: 1.25
+  conversion_rate: 0.0
+  roas: 0.0
+- text: In stock & ready to ship! Upgrade your skid steer with the PDX-1000 post driver
+    today.
+  impressions: 47513
+  clicks: 596
+  conversions: 0.0
+  cost: 144.78
+  ctr: 1.25
+  conversion_rate: 0.0
+  roas: 0.0
+- text: Designed for farmers, ranchers, and contractors—the PDX-1000 makes post driving
+    easy.
+  impressions: 47513
+  clicks: 596
+  conversions: 0.0
+  cost: 144.78
+  ctr: 1.25
+  conversion_rate: 0.0
+  roas: 0.0
+- text: Skid Steer concrete mixer for fast, consistent concrete. No more manual mixing—buy
+    now!
+  impressions: 35517
+  clicks: 551
+  conversions: 0.0
+  cost: 128.28
+  ctr: 1.55
+  conversion_rate: 0.0
+  roas: 0.0
+- text: Order your BMX Concrete Mixer now! Fast shipping and top-rated performance!
+  impressions: 35517
+  clicks: 551
+  conversions: 0.0
+  cost: 128.28
+  ctr: 1.55
+  conversion_rate: 0.0
+  roas: 0.0

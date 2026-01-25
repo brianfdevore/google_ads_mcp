@@ -1,0 +1,152 @@
+# SkidSteerCabs.com Product Catalog
+# Last Updated: 2026-01-24
+
+# INSTRUCTIONS:
+# Fill this out with your actual products from Shopify
+# This enables AI to make product-specific recommendations
+
+products:
+  # Example: Kubota Cab Enclosure Kit
+  - sku: "KUBOTA-CAB-KIT-001"
+    name: "Kubota Skid Steer Cab Enclosure Kit"
+    category: "Cab Enclosures"
+    brand: "Kubota"
+    
+    pricing:
+      retail_price: 2400.00
+      cost: 1440.00  # Your cost
+      margin_percent: 40
+      sale_price: null  # If on sale
+    
+    compatible_models:
+      - "Kubota SSV65"
+      - "Kubota SSV75"
+      - "Kubota SVL65"
+      - "Kubota SVL75"
+    
+    features:
+      - "Complete cab enclosure"
+      - "Polycarbonate windows"
+      - "Easy installation"
+      - "Weather-resistant"
+      - "Made in USA"
+    
+    inventory:
+      in_stock: true
+      quantity: 5
+      reorder_point: 2
+      lead_time_days: 14
+    
+    performance:
+      avg_monthly_sales: 2
+      conversion_rate: 0.08  # 8% from Google Ads
+      avg_order_value: 2400.00
+      seasonality: "Higher in fall/winter"
+    
+    marketing:
+      primary_keywords:
+        - "kubota cab enclosure kit"
+        - "kubota skid steer cab"
+        - "kubota cab kit"
+      
+      ad_copy_angles:
+        - "Complete Kubota Cab Kit - $2,400"
+        - "Weather Protection for Your Kubota"
+        - "Easy Install Kubota Cab Enclosure"
+      
+      target_cpa: 120.00  # 5% of sale price
+      max_cpc: 10.00
+
+  # Example: Case 1845C Cab Enclosure
+  - sku: "CASE-1845C-CAB-001"
+    name: "Case 1845C Cab Enclosure"
+    category: "Cab Enclosures"
+    brand: "Case"
+    
+    pricing:
+      retail_price: 2600.00
+      cost: 1560.00
+      margin_percent: 40
+    
+    compatible_models:
+      - "Case 1845C"
+    
+    features:
+      - "OEM-quality replacement"
+      - "Polycarbonate construction"
+      - "Direct fit"
+    
+    inventory:
+      in_stock: true
+      quantity: 3
+      reorder_point: 1
+    
+    performance:
+      avg_monthly_sales: 3
+      conversion_rate: 0.28  # 28% - very high!
+      avg_order_value: 2600.00
+      seasonality: "Consistent year-round"
+    
+    marketing:
+      primary_keywords:
+        - "case 1845c cab enclosure"
+        - "case 1845c cab"
+        - "case 1845c door"
+      
+      target_cpa: 130.00
+      max_cpc: 5.00
+      notes: "Best performing product - prioritize in ads"
+
+  # Template for additional products:
+  # - sku: ""
+  #   name: ""
+  #   category: ""  # Cab Enclosures, Doors, Windows, Vinyl Enclosures
+  #   brand: ""     # Case, Kubota, Bobcat, John Deere, Cat, etc.
+  #   pricing:
+  #     retail_price: 0.00
+  #     cost: 0.00
+  #     margin_percent: 0
+  #   compatible_models: []
+  #   features: []
+  #   inventory:
+  #     in_stock: true
+  #     quantity: 0
+  #   performance:
+  #     avg_monthly_sales: 0
+  #     conversion_rate: 0.00
+  #   marketing:
+  #     primary_keywords: []
+  #     target_cpa: 0.00
+  #     max_cpc: 0.00
+
+categories:
+  cab_enclosures:
+    description: "Complete cab enclosure kits"
+    avg_price_range: [2000, 2800]
+    avg_margin: 0.40
+    seasonality: "Higher demand in fall/winter"
+    
+  doors:
+    description: "Replacement doors for skid steers"
+    avg_price_range: [500, 1200]
+    avg_margin: 0.35
+    seasonality: "Consistent year-round"
+  
+  windows:
+    description: "Replacement windows and glass"
+    avg_price_range: [100, 400]
+    avg_margin: 0.30
+    seasonality: "Higher in spring (damage from winter)"
+  
+  vinyl_enclosures:
+    description: "Vinyl cab enclosures"
+    avg_price_range: [800, 1500]
+    avg_margin: 0.38
+    seasonality: "Higher in fall/winter"
+
+notes:
+  - "Update this file when adding new products to Shopify"
+  - "Review pricing and margins quarterly"
+  - "Track seasonal trends and adjust marketing accordingly"
+  - "Use this data to inform Google Ads bid strategies"
+

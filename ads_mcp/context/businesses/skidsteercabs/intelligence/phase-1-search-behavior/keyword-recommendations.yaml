@@ -1,0 +1,5549 @@
+generated_at: '2026-01-25T13:30:26.685326'
+product_lines:
+  pro_series_ssdna:
+    product_line: Pro-Series Enclosure Kits (SSDNA)
+    product_line_key: pro_series_ssdna
+    shopify_tag: pro-series-kit-ssdna
+    target_margin_pct: 25
+    target_cpa_dollars: 187.5
+    ad_groups:
+    - ad_group_name: ASV CAB ENCLOSURE - RC/PT Models
+      product:
+        id: 9024125763823
+        title: ASV CAB ENCLOSURE | PRO-SERIES | RC/PT Models
+        handle: asv-cab-enclosure-pro-series-rc-pt-models
+        url: https://skidsteercabs.com/products/asv-cab-enclosure-pro-series-rc-pt-models
+        tags:
+        - asv-cab
+        - backup-camera-system-for-skid-steer-loaders
+        - electric-cab-heater
+        - electric-wiper-kit
+        - LED Light Bar
+        - pro-series-kit
+        - pro-series-kit-ssdna
+        variants_count: 2
+        ad_group_name: ASV CAB ENCLOSURE - RC/PT Models
+      keywords:
+      - text: asv door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer cab door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer cab enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv cab
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer cab
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv cab kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer cab kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv enclosure kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer enclosure kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv doors
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer doors
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv windows
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer windows
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv door kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer door kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv polycarbonate door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: asv forestry door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: asv safety door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: asv lexan door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: asv poly door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      recommended_bid_micros: 2000000
+      recommended_bid_dollars: 2.0
+      target_cpa_dollars: 187.5
+      matched_search_terms_count: 0
+      total_historical_conversions: 0
+      total_historical_clicks: 0
+    - ad_group_name: ASV CAB ENCLOSURE - RT 40/50 Models
+      product:
+        id: 9525522631
+        title: ASV CAB ENCLOSURE | PRO-SERIES | RT 40/50 Models
+        handle: extreme-duty-asv-cab-enclosure
+        url: https://skidsteercabs.com/products/extreme-duty-asv-cab-enclosure
+        tags:
+        - asv-cab
+        - backup-camera-system-for-skid-steer-loaders
+        - electric-cab-heater
+        - electric-wiper-kit
+        - LED Light Bar
+        - pro-series-kit
+        - pro-series-kit-ssdna
+        variants_count: 2
+        ad_group_name: ASV CAB ENCLOSURE - RT 40/50 Models
+      keywords:
+      - text: asv door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer cab door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer cab enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv cab
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer cab
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv cab kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer cab kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv enclosure kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer enclosure kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv doors
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer doors
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv windows
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer windows
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv door kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer door kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv polycarbonate door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: asv forestry door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: asv safety door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: asv lexan door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: asv poly door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      recommended_bid_micros: 2000000
+      recommended_bid_dollars: 2.0
+      target_cpa_dollars: 187.5
+      matched_search_terms_count: 0
+      total_historical_conversions: 0
+      total_historical_clicks: 0
+    - ad_group_name: ASV CAB ENCLOSURE - SR 70/80 Models
+      product:
+        id: 9024126484719
+        title: ASV CAB ENCLOSURE | PRO-SERIES | SR 70/80 Models
+        handle: asv-cab-enclosure-pro-series-sr-70-80-models
+        url: https://skidsteercabs.com/products/asv-cab-enclosure-pro-series-sr-70-80-models
+        tags:
+        - asv-cab
+        - backup-camera-system-for-skid-steer-loaders
+        - electric-cab-heater
+        - electric-wiper-kit
+        - LED Light Bar
+        - pro-series-kit
+        - pro-series-kit-ssdna
+        variants_count: 2
+        ad_group_name: ASV CAB ENCLOSURE - SR 70/80 Models
+      keywords:
+      - text: asv door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer cab door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer cab enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv cab
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer cab
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv cab kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer cab kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv enclosure kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer enclosure kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv doors
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer doors
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv windows
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer windows
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv door kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: asv skid steer door kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: asv polycarbonate door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: asv forestry door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: asv safety door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: asv lexan door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: asv poly door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      recommended_bid_micros: 2000000
+      recommended_bid_dollars: 2.0
+      target_cpa_dollars: 187.5
+      matched_search_terms_count: 0
+      total_historical_conversions: 0
+      total_historical_clicks: 0
+    - ad_group_name: BOBCAT CAB ENCLOSURE - C/F-SERIES MODELS
+      product:
+        id: 1327055208525
+        title: BOBCAT CAB ENCLOSURE | PRO-SERIES | C/F-SERIES MODELS
+        handle: bobcat-f-series-cab-enclosure-pro-series
+        url: https://skidsteercabs.com/products/bobcat-f-series-cab-enclosure-pro-series
+        tags:
+        - backup-camera-system-for-skid-steer-loaders
+        - bobcat-cab
+        - buckets
+        - electric-cab-heater
+        - electric-wiper-kit
+        - LED Light Bar
+        - pro-series-kit
+        - pro-series-kit-ssdna
+        variants_count: 4
+        ad_group_name: BOBCAT CAB ENCLOSURE - C/F-SERIES MODELS
+      keywords:
+      - text: bobcat cab
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 3.0
+        historical_cpa: 93.92
+      - text: bobcat cab
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 3.0
+        historical_cpa: 93.92
+      - text: bobcat 873 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 873 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 873 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 873 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 873 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 883 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 883 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 883 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 883 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 883 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 863 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 863 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 863 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 863 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 863 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 763 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 763 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 763 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 763 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 763 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 753 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 753 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 753 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 753 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 753 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 773 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 773 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 773 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 773 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat 773 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: bobcat skid steer door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: bobcat skid steer cab door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: bobcat skid steer enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: bobcat skid steer cab enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat skid steer cab
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat cab kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: bobcat skid steer cab kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat enclosure kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: bobcat skid steer enclosure kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat doors
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: bobcat skid steer doors
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat windows
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: bobcat skid steer windows
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat door kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: bobcat skid steer door kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat polycarbonate door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: bobcat forestry door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: bobcat safety door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: bobcat lexan door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: bobcat poly door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      recommended_bid_micros: 8530000
+      recommended_bid_dollars: 8.53
+      target_cpa_dollars: 187.5
+      matched_search_terms_count: 13
+      total_historical_conversions: 15.0
+      total_historical_clicks: 47
+    - ad_group_name: BOBCAT CAB ENCLOSURE - G-SERIES MODELS
+      product:
+        id: 1327096037453
+        title: BOBCAT CAB ENCLOSURE | PRO-SERIES | G-SERIES MODELS
+        handle: bobcat-g-series-cab-enclosure-pro-series
+        url: https://skidsteercabs.com/products/bobcat-g-series-cab-enclosure-pro-series
+        tags:
+        - backup-camera-system-for-skid-steer-loaders
+        - bobcat-cab
+        - buckets
+        - electric-cab-heater
+        - electric-wiper-kit
+        - LED Light Bar
+        - pro-series-kit
+        - pro-series-kit-ssdna
+        variants_count: 4
+        ad_group_name: BOBCAT CAB ENCLOSURE - G-SERIES MODELS
+      keywords:
+      - text: bobcat cab
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 3.0
+        historical_cpa: 93.92
+      - text: bobcat cab
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 3.0
+        historical_cpa: 93.92
+      - text: bobcat s100 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s100 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s100 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s100 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s100 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s175 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s175 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s175 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s175 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s175 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s205 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s205 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s205 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s205 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s205 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s150 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s150 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s150 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s150 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s150 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s70 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s70 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s70 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s70 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s70 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s130 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s130 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s130 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s130 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s130 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s160 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s160 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s160 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s160 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s160 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s185 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s185 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s185 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s185 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s185 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: bobcat skid steer door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: bobcat skid steer cab door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: bobcat skid steer enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: bobcat skid steer cab enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat skid steer cab
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat cab kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: bobcat skid steer cab kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat enclosure kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: bobcat skid steer enclosure kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat doors
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: bobcat skid steer doors
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat windows
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: bobcat skid steer windows
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat door kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: bobcat skid steer door kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat polycarbonate door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: bobcat forestry door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: bobcat safety door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: bobcat lexan door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: bobcat poly door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      recommended_bid_micros: 8530000
+      recommended_bid_dollars: 8.53
+      target_cpa_dollars: 187.5
+      matched_search_terms_count: 13
+      total_historical_conversions: 15.0
+      total_historical_clicks: 47
+    - ad_group_name: CASE CAB ENCLOSURE -  SR-SV-TR-TV MODELS
+      product:
+        id: 7974742229231
+        title: CASE CAB ENCLOSURE | PRO-SERIES |  SR-SV-TR-TV MODELS
+        handle: case-cab-enclosure-pro-series-alpha-sr-sv-tr-tv-models
+        url: https://skidsteercabs.com/products/case-cab-enclosure-pro-series-alpha-sr-sv-tr-tv-models
+        tags:
+        - backup-camera-system-for-skid-steer-loaders
+        - case-cab
+        - electric-cab-heater
+        - electric-wiper-kit
+        - featured-products
+        - LED Light Bar
+        - pro-series-kit
+        - pro-series-kit-ssdna
+        - ssc-manufactured
+        variants_count: 4
+        ad_group_name: CASE CAB ENCLOSURE -  SR-SV-TR-TV MODELS
+      keywords:
+      - text: case door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer cab door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer cab enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case cab
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer cab
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case cab kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer cab kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case enclosure kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer enclosure kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case doors
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer doors
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case windows
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer windows
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case door kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer door kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case polycarbonate door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: case forestry door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: case safety door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: case lexan door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: case poly door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      recommended_bid_micros: 8800000
+      recommended_bid_dollars: 8.8
+      target_cpa_dollars: 187.5
+      matched_search_terms_count: 1
+      total_historical_conversions: 1.0
+      total_historical_clicks: 4
+    - ad_group_name: CASE CAB ENCLOSURE - 1840-1845C MODELS
+      product:
+        id: 7974700941551
+        title: CASE CAB ENCLOSURE | PRO-SERIES | 1840-1845C MODELS
+        handle: case-cab-enclosure-pro-series-1840-1845c-models
+        url: https://skidsteercabs.com/products/case-cab-enclosure-pro-series-1840-1845c-models
+        tags:
+        - backup-camera-system-for-skid-steer-loaders
+        - case-cab
+        - electric-cab-heater
+        - electric-wiper-kit
+        - LED Light Bar
+        - pro-series-kit
+        - pro-series-kit-ssdna
+        variants_count: 2
+        ad_group_name: CASE CAB ENCLOSURE - 1840-1845C MODELS
+      keywords:
+      - text: case 1840 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 1840 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 1840 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 1840 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 1840 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 1845c door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 1845c enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 1845c cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 1845c cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 1845c cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer cab door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer cab enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case cab
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer cab
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case cab kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer cab kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case enclosure kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer enclosure kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case doors
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer doors
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case windows
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer windows
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case door kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer door kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case polycarbonate door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: case forestry door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: case safety door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: case lexan door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: case poly door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      recommended_bid_micros: 8800000
+      recommended_bid_dollars: 8.8
+      target_cpa_dollars: 187.5
+      matched_search_terms_count: 1
+      total_historical_conversions: 1.0
+      total_historical_clicks: 4
+    - ad_group_name: CASE CAB ENCLOSURE - 410-450 MODELS
+      product:
+        id: 7974719979759
+        title: CASE CAB ENCLOSURE | PRO-SERIES | 410-450 MODELS
+        handle: case-cab-enclosure-pro-series-410-450-models
+        url: https://skidsteercabs.com/products/case-cab-enclosure-pro-series-410-450-models
+        tags:
+        - backup-camera-system-for-skid-steer-loaders
+        - case-cab
+        - electric-cab-heater
+        - electric-wiper-kit
+        - LED Light Bar
+        - pro-series-kit
+        - pro-series-kit-ssdna
+        variants_count: 6
+        ad_group_name: CASE CAB ENCLOSURE - 410-450 MODELS
+      keywords:
+      - text: case 410 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 410 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 410 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 410 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 410 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 450 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 450 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 450 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 450 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 450 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer cab door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer cab enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case cab
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer cab
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case cab kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer cab kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case enclosure kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer enclosure kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case doors
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer doors
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case windows
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer windows
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case door kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer door kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case polycarbonate door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: case forestry door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: case safety door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: case lexan door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: case poly door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      recommended_bid_micros: 8800000
+      recommended_bid_dollars: 8.8
+      target_cpa_dollars: 187.5
+      matched_search_terms_count: 1
+      total_historical_conversions: 1.0
+      total_historical_clicks: 4
+    - ad_group_name: CATERPILLAR CAB ENCLOSURE - D-SERIES MODELS
+      product:
+        id: 6701282426957
+        title: CATERPILLAR CAB ENCLOSURE | PRO-SERIES | D-SERIES MODELS
+        handle: caterpillar-d-series-cab-enclosure-pro-series
+        url: https://skidsteercabs.com/products/caterpillar-d-series-cab-enclosure-pro-series
+        tags:
+        - backup-camera-system-for-skid-steer-loaders
+        - caterpillar-cab
+        - electric-cab-heater
+        - electric-wiper-kit
+        - LED Light Bar
+        - pro-series-kit
+        - pro-series-kit-ssdna
+        variants_count: 2
+        ad_group_name: CATERPILLAR CAB ENCLOSURE - D-SERIES MODELS
+      keywords:
+      - text: cat 259d manual
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 4.29
+      - text: cat 259d manual
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 4.29
+      - text: caterpillar 272d door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 272d enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 272d cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 272d cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 272d cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 252d door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 252d enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 252d cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 252d cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 252d cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 236d door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 236d enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 236d cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 236d cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 236d cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 216d door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 216d enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 216d cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 216d cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 216d cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 262d door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 262d enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 262d cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 262d cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 262d cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 246d door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 246d enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 246d cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 246d cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 246d cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 226d door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 226d enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 226d cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 226d cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 226d cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: caterpillar skid steer door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: caterpillar cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: caterpillar skid steer cab door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: caterpillar enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: caterpillar skid steer enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: caterpillar cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: caterpillar skid steer cab enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: caterpillar cab
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: caterpillar skid steer cab
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: caterpillar cab kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: caterpillar skid steer cab kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: caterpillar enclosure kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: caterpillar skid steer enclosure kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: caterpillar doors
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: caterpillar skid steer doors
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: caterpillar windows
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: caterpillar skid steer windows
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: caterpillar door kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: caterpillar skid steer door kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: caterpillar polycarbonate door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: caterpillar forestry door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: caterpillar safety door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: caterpillar lexan door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: caterpillar poly door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      recommended_bid_micros: 3430000
+      recommended_bid_dollars: 3.43
+      target_cpa_dollars: 187.5
+      matched_search_terms_count: 1
+      total_historical_conversions: 1.0
+      total_historical_clicks: 1
+    - ad_group_name: GEHL R/RT| MANITOU - MUSTANG ENCLOSURE - PRO-SERIES
+      product:
+        id: 8181824454895
+        title: GEHL R/RT| MANITOU | MUSTANG ENCLOSURE | PRO-SERIES
+        handle: gehl-manitou-mustan-enclsoure-pro-series
+        url: https://skidsteercabs.com/products/gehl-manitou-mustan-enclsoure-pro-series
+        tags:
+        - backup-camera-system-for-skid-steer-loaders
+        - electric-cab-heater
+        - electric-wiper-kit
+        - gehl
+        - gehl-cab
+        - LED Light Bar
+        - manitou
+        - manitou-cab
+        - mustang
+        - mustang-cab
+        - pro-series-kit
+        - pro-series-kit-ssdna
+        variants_count: 2
+        ad_group_name: GEHL R/RT| MANITOU - MUSTANG ENCLOSURE - PRO-SERIES
+      keywords:
+      - text: gehl door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: gehl skid steer door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: gehl cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: gehl skid steer cab door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: gehl enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: gehl skid steer enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: gehl cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: gehl skid steer cab enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: gehl cab
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: gehl skid steer cab
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: gehl cab kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: gehl skid steer cab kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: gehl enclosure kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: gehl skid steer enclosure kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: gehl doors
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: gehl skid steer doors
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: gehl windows
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: gehl skid steer windows
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: gehl door kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: gehl skid steer door kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: gehl polycarbonate door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: gehl forestry door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: gehl safety door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: gehl lexan door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: gehl poly door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      recommended_bid_micros: 2000000
+      recommended_bid_dollars: 2.0
+      target_cpa_dollars: 187.5
+      matched_search_terms_count: 0
+      total_historical_conversions: 0
+      total_historical_clicks: 0
+    - ad_group_name: "JOHN DEERE CAB ENCLOSURE - 200\u2013300 SERIES"
+      product:
+        id: 9001961259247
+        title: "JOHN DEERE CAB ENCLOSURE | PRO-SERIES | 200\u2013300 SERIES"
+        handle: deere-200-300-series-skid-steer-cab-enclosure-pro-series
+        url: https://skidsteercabs.com/products/deere-200-300-series-skid-steer-cab-enclosure-pro-series
+        tags:
+        - backup-camera-system-for-skid-steer-loaders
+        - electric-cab-heater
+        - electric-wiper-kit
+        - jd-cab
+        - LED Light Bar
+        - pro-series-kit
+        - pro-series-kit-ssdna
+        - ssc-manufactured
+        variants_count: 2
+        ad_group_name: "JOHN DEERE CAB ENCLOSURE - 200\u2013300 SERIES"
+      keywords:
+      - text: john deere
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 2.0
+        historical_cpa: 12.73
+      - text: john deere
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 2.0
+        historical_cpa: 12.73
+      - text: john deere gator doors for sale
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 2.0
+        historical_cpa: 10.74
+      - text: john deere gator doors for sale
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 2.0
+        historical_cpa: 10.74
+      - text: nortrax john deere
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 7.8
+      - text: nortrax john deere
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 7.8
+      - text: john deere florence south carolina
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 3.47
+      - text: john deere florence south carolina
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 3.47
+      - text: john deere phone number
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 5.3
+      - text: john deere phone number
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 5.3
+      - text: john deere gator glass doors
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 0.86
+      - text: john deere gator glass doors
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 0.86
+      - text: john deere 300 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 300 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 300 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 300 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 300 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 200 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 200 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 200 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 200 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 200 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer cab door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer cab enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere cab
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer cab
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere cab kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer cab kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere enclosure kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer enclosure kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere doors
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer doors
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere windows
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer windows
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere door kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer door kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere polycarbonate door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: john deere forestry door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: john deere safety door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: john deere lexan door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: john deere poly door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      recommended_bid_micros: 4590000
+      recommended_bid_dollars: 4.59
+      target_cpa_dollars: 187.5
+      matched_search_terms_count: 7
+      total_historical_conversions: 9.0
+      total_historical_clicks: 12
+    - ad_group_name: JOHN DEERE CAB ENCLOSURE - D-SERIES MODELS
+      product:
+        id: 6697399353421
+        title: JOHN DEERE CAB ENCLOSURE | PRO-SERIES | D-SERIES MODELS
+        handle: john-deere-cab-enclosure-pro-series
+        url: https://skidsteercabs.com/products/john-deere-cab-enclosure-pro-series
+        tags:
+        - backup-camera-system-for-skid-steer-loaders
+        - electric-cab-heater
+        - electric-wiper-kit
+        - jd-cab
+        - LED Light Bar
+        - pro-series-kit
+        - pro-series-kit-ssdna
+        variants_count: 2
+        ad_group_name: JOHN DEERE CAB ENCLOSURE - D-SERIES MODELS
+      keywords:
+      - text: john deere
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 2.0
+        historical_cpa: 12.73
+      - text: john deere
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 2.0
+        historical_cpa: 12.73
+      - text: john deere gator doors for sale
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 2.0
+        historical_cpa: 10.74
+      - text: john deere gator doors for sale
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 2.0
+        historical_cpa: 10.74
+      - text: nortrax john deere
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 7.8
+      - text: nortrax john deere
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 7.8
+      - text: john deere florence south carolina
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 3.47
+      - text: john deere florence south carolina
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 3.47
+      - text: john deere phone number
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 5.3
+      - text: john deere phone number
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 5.3
+      - text: john deere gator glass doors
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 0.86
+      - text: john deere gator glass doors
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 0.86
+      - text: john deere 272d door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 272d enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 272d cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 272d cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 272d cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 252d door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 252d enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 252d cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 252d cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 252d cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 236d door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 236d enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 236d cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 236d cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 236d cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 216d door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 216d enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 216d cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 216d cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 216d cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 262d door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 262d enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 262d cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 262d cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 262d cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 246d door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 246d enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 246d cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 246d cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 246d cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 226d door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 226d enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 226d cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 226d cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere 226d cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer cab door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer cab enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere cab
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer cab
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere cab kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer cab kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere enclosure kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer enclosure kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere doors
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer doors
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere windows
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer windows
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere door kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer door kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere polycarbonate door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: john deere forestry door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: john deere safety door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: john deere lexan door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: john deere poly door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      recommended_bid_micros: 4590000
+      recommended_bid_dollars: 4.59
+      target_cpa_dollars: 187.5
+      matched_search_terms_count: 7
+      total_historical_conversions: 9.0
+      total_historical_clicks: 12
+    - ad_group_name: JOHN DEERE CAB ENCLOSURE - E-SERIES MODELS
+      product:
+        id: 8185396920559
+        title: JOHN DEERE CAB ENCLOSURE | PRO-SERIES | E-SERIES MODELS
+        handle: john-deere-cab-enclosure-314g-315-316gr-317g-318g-319g-skid-steer-door
+        url: https://skidsteercabs.com/products/john-deere-cab-enclosure-314g-315-316gr-317g-318g-319g-skid-steer-door
+        tags:
+        - backup-camera-system-for-skid-steer-loaders
+        - electric-cab-heater
+        - electric-wiper-kit
+        - jd-cab
+        - LED Light Bar
+        - pro-series-kit
+        - pro-series-kit-ssdna
+        variants_count: 2
+        ad_group_name: JOHN DEERE CAB ENCLOSURE - E-SERIES MODELS
+      keywords:
+      - text: john deere
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 2.0
+        historical_cpa: 12.73
+      - text: john deere
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 2.0
+        historical_cpa: 12.73
+      - text: john deere gator doors for sale
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 2.0
+        historical_cpa: 10.74
+      - text: john deere gator doors for sale
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 2.0
+        historical_cpa: 10.74
+      - text: nortrax john deere
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 7.8
+      - text: nortrax john deere
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 7.8
+      - text: john deere florence south carolina
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 3.47
+      - text: john deere florence south carolina
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 3.47
+      - text: john deere phone number
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 5.3
+      - text: john deere phone number
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 5.3
+      - text: john deere gator glass doors
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 0.86
+      - text: john deere gator glass doors
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 0.86
+      - text: john deere door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer cab door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer cab enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere cab
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer cab
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere cab kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer cab kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere enclosure kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer enclosure kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere doors
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer doors
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere windows
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer windows
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere door kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer door kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere polycarbonate door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: john deere forestry door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: john deere safety door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: john deere lexan door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: john deere poly door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      recommended_bid_micros: 4590000
+      recommended_bid_dollars: 4.59
+      target_cpa_dollars: 187.5
+      matched_search_terms_count: 7
+      total_historical_conversions: 9.0
+      total_historical_clicks: 12
+    - ad_group_name: JOHN DEERE CAB ENCLOSURE - G-SERIES MODELS
+      product:
+        id: 6697465118797
+        title: JOHN DEERE CAB ENCLOSURE | PRO-SERIES | G-SERIES MODELS
+        handle: copy-of-john-deere-g-series-cab-enclosure-pro-series
+        url: https://skidsteercabs.com/products/copy-of-john-deere-g-series-cab-enclosure-pro-series
+        tags:
+        - backup-camera-system-for-skid-steer-loaders
+        - electric-cab-heater
+        - electric-wiper-kit
+        - jd-cab
+        - LED Light Bar
+        - pro-series-kit
+        - pro-series-kit-ssdna
+        variants_count: 2
+        ad_group_name: JOHN DEERE CAB ENCLOSURE - G-SERIES MODELS
+      keywords:
+      - text: john deere
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 2.0
+        historical_cpa: 12.73
+      - text: john deere
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 2.0
+        historical_cpa: 12.73
+      - text: john deere gator doors for sale
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 2.0
+        historical_cpa: 10.74
+      - text: john deere gator doors for sale
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 2.0
+        historical_cpa: 10.74
+      - text: nortrax john deere
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 7.8
+      - text: nortrax john deere
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 7.8
+      - text: john deere florence south carolina
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 3.47
+      - text: john deere florence south carolina
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 3.47
+      - text: john deere phone number
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 5.3
+      - text: john deere phone number
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 5.3
+      - text: john deere gator glass doors
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 0.86
+      - text: john deere gator glass doors
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 0.86
+      - text: john deere s100 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s100 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s100 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s100 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s100 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s175 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s175 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s175 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s175 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s175 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s205 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s205 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s205 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s205 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s205 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s150 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s150 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s150 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s150 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s150 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s70 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s70 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s70 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s70 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s70 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s130 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s130 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s130 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s130 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s130 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s160 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s160 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s160 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s160 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s160 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s185 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s185 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s185 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s185 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere s185 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: john deere door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer cab door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer cab enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere cab
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer cab
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere cab kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer cab kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere enclosure kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer enclosure kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere doors
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer doors
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere windows
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer windows
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere door kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: john deere skid steer door kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: john deere polycarbonate door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: john deere forestry door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: john deere safety door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: john deere lexan door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: john deere poly door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      recommended_bid_micros: 4590000
+      recommended_bid_dollars: 4.59
+      target_cpa_dollars: 187.5
+      matched_search_terms_count: 7
+      total_historical_conversions: 9.0
+      total_historical_clicks: 12
+    - ad_group_name: NEW HOLLAND CAB ENCLOSURE - ALPHA MAX SERIES MODELS
+      product:
+        id: 9028015259887
+        title: NEW HOLLAND CAB ENCLOSURE | PRO-SERIES | ALPHA MAX SERIES MODELS
+        handle: new-holland-cab-enclosure-pro-series-alpha-max-series-models
+        url: https://skidsteercabs.com/products/new-holland-cab-enclosure-pro-series-alpha-max-series-models
+        tags:
+        - backup-camera-system-for-skid-steer-loaders
+        - electric-cab-heater
+        - electric-wiper-kit
+        - LED Light Bar
+        - new-holland-cab
+        - pro-series-kit
+        - pro-series-kit-ssdna
+        variants_count: 2
+        ad_group_name: NEW HOLLAND CAB ENCLOSURE - ALPHA MAX SERIES MODELS
+      keywords:
+      - text: new holland door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer cab door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer cab enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland cab
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer cab
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland cab kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer cab kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland enclosure kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer enclosure kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland doors
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer doors
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland windows
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer windows
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland door kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer door kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland polycarbonate door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: new holland forestry door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: new holland safety door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: new holland lexan door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: new holland poly door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      recommended_bid_micros: 7750000
+      recommended_bid_dollars: 7.75
+      target_cpa_dollars: 187.5
+      matched_search_terms_count: 3
+      total_historical_conversions: 4.0
+      total_historical_clicks: 18
+    - ad_group_name: NEW HOLLAND CAB ENCLOSURE - ALPHA SERIES MODELS
+      product:
+        id: 9028014178543
+        title: NEW HOLLAND CAB ENCLOSURE | PRO-SERIES | ALPHA SERIES MODELS
+        handle: new-holland-cab-enclosure-pro-series-alpha-series-models
+        url: https://skidsteercabs.com/products/new-holland-cab-enclosure-pro-series-alpha-series-models
+        tags:
+        - backup-camera-system-for-skid-steer-loaders
+        - electric-cab-heater
+        - electric-wiper-kit
+        - LED Light Bar
+        - new-holland-cab
+        - pro-series-kit
+        - pro-series-kit-ssdna
+        variants_count: 2
+        ad_group_name: NEW HOLLAND CAB ENCLOSURE - ALPHA SERIES MODELS
+      keywords:
+      - text: new holland door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer cab door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer cab enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland cab
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer cab
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland cab kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer cab kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland enclosure kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer enclosure kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland doors
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer doors
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland windows
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer windows
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland door kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer door kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland polycarbonate door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: new holland forestry door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: new holland safety door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: new holland lexan door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: new holland poly door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      recommended_bid_micros: 7750000
+      recommended_bid_dollars: 7.75
+      target_cpa_dollars: 187.5
+      matched_search_terms_count: 3
+      total_historical_conversions: 4.0
+      total_historical_clicks: 18
+    - ad_group_name: NEW HOLLAND CAB ENCLOSURE - L-SERIES MODELS WITH VERTICAL LIGHTS
+      product:
+        id: 9028007887087
+        title: NEW HOLLAND CAB ENCLOSURE | PRO-SERIES | L-SERIES MODELS WITH VERTICAL
+          LIGHTS
+        handle: new-holland-cab-enclosure-pro-series-l-series-models-with-vertical-lights
+        url: https://skidsteercabs.com/products/new-holland-cab-enclosure-pro-series-l-series-models-with-vertical-lights
+        tags:
+        - backup-camera-system-for-skid-steer-loaders
+        - electric-cab-heater
+        - electric-wiper-kit
+        - LED Light Bar
+        - new-holland-cab
+        - pro-series-kit
+        - pro-series-kit-ssdna
+        variants_count: 2
+        ad_group_name: NEW HOLLAND CAB ENCLOSURE - L-SERIES MODELS WITH VERTICAL LIGHTS
+      keywords:
+      - text: new holland door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer cab door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer cab enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland cab
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer cab
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland cab kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer cab kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland enclosure kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer enclosure kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland doors
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer doors
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland windows
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer windows
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland door kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer door kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland polycarbonate door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: new holland forestry door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: new holland safety door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: new holland lexan door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: new holland poly door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      recommended_bid_micros: 7750000
+      recommended_bid_dollars: 7.75
+      target_cpa_dollars: 187.5
+      matched_search_terms_count: 3
+      total_historical_conversions: 4.0
+      total_historical_clicks: 18
+    - ad_group_name: TAKEUCHI CAB ENCLOSURE - TL R2/V2 MODELS
+      product:
+        id: 8860430991599
+        title: TAKEUCHI CAB ENCLOSURE | PRO-SERIES | TL R2/V2 MODELS
+        handle: takeuchi-cab-enclosure-pro-series-copy
+        url: https://skidsteercabs.com/products/takeuchi-cab-enclosure-pro-series-copy
+        tags:
+        - backup-camera-system-for-skid-steer-loaders
+        - electric-cab-heater
+        - electric-wiper-kit
+        - LED Light Bar
+        - pro-series-kit
+        - pro-series-kit-ssdna
+        - skid-steer
+        - takeuchi
+        variants_count: 2
+        ad_group_name: TAKEUCHI CAB ENCLOSURE - TL R2/V2 MODELS
+      keywords:
+      - text: takeuchi door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: takeuchi skid steer door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: takeuchi cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: takeuchi skid steer cab door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: takeuchi enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: takeuchi skid steer enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: takeuchi cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: takeuchi skid steer cab enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: takeuchi cab
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: takeuchi skid steer cab
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: takeuchi cab kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: takeuchi skid steer cab kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: takeuchi enclosure kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: takeuchi skid steer enclosure kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: takeuchi doors
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: takeuchi skid steer doors
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: takeuchi windows
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: takeuchi skid steer windows
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: takeuchi door kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: takeuchi skid steer door kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: takeuchi polycarbonate door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: takeuchi forestry door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: takeuchi safety door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: takeuchi lexan door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: takeuchi poly door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      recommended_bid_micros: 2000000
+      recommended_bid_dollars: 2.0
+      target_cpa_dollars: 187.5
+      matched_search_terms_count: 0
+      total_historical_conversions: 0
+      total_historical_clicks: 0
+    - ad_group_name: TAKEUCHI CAB ENCLOSURE - TL6R MODEL
+      product:
+        id: 9130479780079
+        title: TAKEUCHI CAB ENCLOSURE | PRO-SERIES | TL6R MODEL
+        handle: takeuchi-cab-enclosure-pro-series-tl6r-model
+        url: https://skidsteercabs.com/products/takeuchi-cab-enclosure-pro-series-tl6r-model
+        tags:
+        - asv-cab
+        - backup-camera-system-for-skid-steer-loaders
+        - electric-cab-heater
+        - electric-wiper-kit
+        - LED Light Bar
+        - pro-series-kit
+        - pro-series-kit-ssdna
+        - takeuchi
+        variants_count: 2
+        ad_group_name: TAKEUCHI CAB ENCLOSURE - TL6R MODEL
+      keywords:
+      - text: takeuchi door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: takeuchi skid steer door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: takeuchi cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: takeuchi skid steer cab door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: takeuchi enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: takeuchi skid steer enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: takeuchi cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: takeuchi skid steer cab enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: takeuchi cab
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: takeuchi skid steer cab
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: takeuchi cab kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: takeuchi skid steer cab kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: takeuchi enclosure kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: takeuchi skid steer enclosure kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: takeuchi doors
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: takeuchi skid steer doors
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: takeuchi windows
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: takeuchi skid steer windows
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: takeuchi door kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: takeuchi skid steer door kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: takeuchi polycarbonate door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: takeuchi forestry door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: takeuchi safety door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: takeuchi lexan door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: takeuchi poly door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      recommended_bid_micros: 2000000
+      recommended_bid_dollars: 2.0
+      target_cpa_dollars: 187.5
+      matched_search_terms_count: 0
+      total_historical_conversions: 0
+      total_historical_clicks: 0
+    - ad_group_name: TEREX CAB ENCLOSURE - PT 70/80 MODELS
+      product:
+        id: 9525861703
+        title: TEREX CAB ENCLOSURE | PRO-SERIES | PT 70/80 MODELS
+        handle: extreme-duty-terex-cab-enclosure
+        url: https://skidsteercabs.com/products/extreme-duty-terex-cab-enclosure
+        tags:
+        - backup-camera-system-for-skid-steer-loaders
+        - electric-cab-heater
+        - electric-wiper-kit
+        - LED Light Bar
+        - pro-series-kit
+        - pro-series-kit-ssdna
+        - terex-cab
+        variants_count: 2
+        ad_group_name: TEREX CAB ENCLOSURE - PT 70/80 MODELS
+      keywords:
+      - text: terex door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: terex skid steer door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: terex cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: terex skid steer cab door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: terex enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: terex skid steer enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: terex cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: terex skid steer cab enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: terex cab
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: terex skid steer cab
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: terex cab kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: terex skid steer cab kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: terex enclosure kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: terex skid steer enclosure kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: terex doors
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: terex skid steer doors
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: terex windows
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: terex skid steer windows
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: terex door kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: terex skid steer door kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: terex polycarbonate door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: terex forestry door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: terex safety door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: terex lexan door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: terex poly door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      recommended_bid_micros: 10000000
+      recommended_bid_dollars: 10.0
+      target_cpa_dollars: 187.5
+      matched_search_terms_count: 1
+      total_historical_conversions: 1.0
+      total_historical_clicks: 3
+    - ad_group_name: TEREX CAB ENCLOSURE - TSR 50/60/80 MODELS
+      product:
+        id: 8191276089583
+        title: TEREX CAB ENCLOSURE | PRO-SERIES | TSR 50/60/80 MODELS
+        handle: terex-tsr-skid-steer-door
+        url: https://skidsteercabs.com/products/terex-tsr-skid-steer-door
+        tags:
+        - backup-camera-system-for-skid-steer-loaders
+        - electric-cab-heater
+        - electric-wiper-kit
+        - LED Light Bar
+        - pro-series-kit
+        - pro-series-kit-ssdna
+        - terex-cab
+        variants_count: 2
+        ad_group_name: TEREX CAB ENCLOSURE - TSR 50/60/80 MODELS
+      keywords:
+      - text: terex door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: terex skid steer door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: terex cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: terex skid steer cab door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: terex enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: terex skid steer enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: terex cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: terex skid steer cab enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: terex cab
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: terex skid steer cab
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: terex cab kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: terex skid steer cab kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: terex enclosure kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: terex skid steer enclosure kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: terex doors
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: terex skid steer doors
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: terex windows
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: terex skid steer windows
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: terex door kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: terex skid steer door kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: terex polycarbonate door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: terex forestry door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: terex safety door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: terex lexan door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: terex poly door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      recommended_bid_micros: 10000000
+      recommended_bid_dollars: 10.0
+      target_cpa_dollars: 187.5
+      matched_search_terms_count: 1
+      total_historical_conversions: 1.0
+      total_historical_clicks: 3
+  pro_series_ssc:
+    product_line: Pro-Series Enclosure Kits (SSC)
+    product_line_key: pro_series_ssc
+    shopify_tag: pro-series-kit-ssc
+    target_margin_pct: 45
+    target_cpa_dollars: 562.5
+    ad_groups:
+    - ad_group_name: BOBCAT CAB ENCLOSURE - M-SERIES MODELS
+      product:
+        id: 12042652307
+        title: BOBCAT CAB ENCLOSURE | PRO-SERIES | M-SERIES MODELS
+        handle: extreme-duty-cab-enclosure
+        url: https://skidsteercabs.com/products/extreme-duty-cab-enclosure
+        tags:
+        - backup-camera-system-for-skid-steer-loaders
+        - bobcat-cab
+        - electric-cab-heater
+        - electric-wiper-kit
+        - LED Light Bar
+        - pro-series-kit
+        - pro-series-kit-ssc
+        - ssc-manufactured
+        variants_count: 2
+        ad_group_name: BOBCAT CAB ENCLOSURE - M-SERIES MODELS
+      keywords:
+      - text: bobcat cab
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 3.0
+        historical_cpa: 93.92
+      - text: bobcat cab
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 3.0
+        historical_cpa: 93.92
+      - text: bobcat s650 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s650 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s650 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s650 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s650 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat t770 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat t770 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat t770 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat t770 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat t770 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s550 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s550 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s550 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s550 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat s550 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat t570 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat t570 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat t570 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat t570 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat t570 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat t650 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat t650 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat t650 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat t650 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat t650 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: bobcat door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: bobcat skid steer door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: bobcat skid steer cab door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: bobcat skid steer enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: bobcat skid steer cab enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat skid steer cab
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat cab kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: bobcat skid steer cab kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat enclosure kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: bobcat skid steer enclosure kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat doors
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: bobcat skid steer doors
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat windows
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: bobcat skid steer windows
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat door kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: bobcat skid steer door kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: bobcat polycarbonate door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: bobcat forestry door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: bobcat safety door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: bobcat lexan door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: bobcat poly door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      recommended_bid_micros: 8530000
+      recommended_bid_dollars: 8.53
+      target_cpa_dollars: 562.5
+      matched_search_terms_count: 13
+      total_historical_conversions: 15.0
+      total_historical_clicks: 47
+    - ad_group_name: CASE CAB ENCLOSURE - 40XT-95XT MODELS
+      product:
+        id: 9520084615
+        title: CASE CAB ENCLOSURE | PRO-SERIES | 40XT-95XT MODELS
+        handle: extreme-duty-case-cab-enclosure
+        url: https://skidsteercabs.com/products/extreme-duty-case-cab-enclosure
+        tags:
+        - backup-camera-system-for-skid-steer-loaders
+        - case-cab
+        - electric-cab-heater
+        - electric-wiper-kit
+        - LED Light Bar
+        - pro-series-kit
+        - pro-series-kit-ssc
+        - ssc-manufactured
+        variants_count: 16
+        ad_group_name: CASE CAB ENCLOSURE - 40XT-95XT MODELS
+      keywords:
+      - text: case 95xt door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 95xt enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 95xt cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 95xt cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 95xt cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 60xt door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 60xt enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 60xt cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 60xt cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 60xt cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 75xt door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 75xt enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 75xt cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 75xt cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 75xt cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 90xt door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 90xt enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 90xt cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 90xt cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 90xt cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 70xt door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 70xt enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 70xt cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 70xt cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 70xt cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 40xt door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 40xt enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 40xt cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 40xt cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 40xt cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 85xt door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 85xt enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 85xt cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 85xt cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case 85xt cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: case door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer cab door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer cab enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case cab
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer cab
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case cab kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer cab kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case enclosure kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer enclosure kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case doors
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer doors
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case windows
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer windows
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case door kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: case skid steer door kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: case polycarbonate door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: case forestry door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: case safety door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: case lexan door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: case poly door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      recommended_bid_micros: 8800000
+      recommended_bid_dollars: 8.8
+      target_cpa_dollars: 562.5
+      matched_search_terms_count: 1
+      total_historical_conversions: 1.0
+      total_historical_clicks: 4
+    - ad_group_name: CATERPILLAR CAB ENCLOSURE - A/B-SERIES MODELS
+      product:
+        id: 4050753799
+        title: CATERPILLAR CAB ENCLOSURE | PRO-SERIES | A/B-SERIES MODELS
+        handle: extreme-duty-caterpillar-cab-enclosure
+        url: https://skidsteercabs.com/products/extreme-duty-caterpillar-cab-enclosure
+        tags:
+        - backup-camera-system-for-skid-steer-loaders
+        - caterpillar-cab
+        - electric-cab-heater
+        - electric-wiper-kit
+        - LED Light Bar
+        - pro-series-kit
+        - pro-series-kit-ssc
+        - ssc-manufactured
+        variants_count: 2
+        ad_group_name: CATERPILLAR CAB ENCLOSURE - A/B-SERIES MODELS
+      keywords:
+      - text: cat 259d manual
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 4.29
+      - text: cat 259d manual
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 4.29
+      - text: caterpillar 252 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 252 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 252 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 252 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 252 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 216 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 216 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 216 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 216 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 216 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 246 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 246 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 246 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 246 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 246 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 262 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 262 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 262 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 262 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 262 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 272 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 272 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 272 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 272 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 272 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 226 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 226 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 226 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 226 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 226 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 236 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 236 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 236 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 236 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar 236 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: caterpillar door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: caterpillar skid steer door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: caterpillar cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: caterpillar skid steer cab door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: caterpillar enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: caterpillar skid steer enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: caterpillar cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: caterpillar skid steer cab enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: caterpillar cab
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: caterpillar skid steer cab
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: caterpillar cab kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: caterpillar skid steer cab kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: caterpillar enclosure kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: caterpillar skid steer enclosure kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: caterpillar doors
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: caterpillar skid steer doors
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: caterpillar windows
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: caterpillar skid steer windows
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: caterpillar door kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: caterpillar skid steer door kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: caterpillar polycarbonate door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: caterpillar forestry door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: caterpillar safety door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: caterpillar lexan door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: caterpillar poly door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      recommended_bid_micros: 3430000
+      recommended_bid_dollars: 3.43
+      target_cpa_dollars: 562.5
+      matched_search_terms_count: 1
+      total_historical_conversions: 1.0
+      total_historical_clicks: 1
+    - ad_group_name: KUBOTA DOOR FRAME - SVL MODELS
+      product:
+        id: 4395389812813
+        title: KUBOTA DOOR FRAME | PRO-SERIES | SVL MODELS
+        handle: kubota-door-frame
+        url: https://skidsteercabs.com/products/kubota-door-frame
+        tags:
+        - pro-series-kit
+        - pro-series-kit-ssc
+        variants_count: 1
+        ad_group_name: KUBOTA DOOR FRAME - SVL MODELS
+      keywords:
+      - text: kubota
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 4.0
+        historical_cpa: 87.52
+      - text: kubota
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 4.0
+        historical_cpa: 87.52
+      - text: kubota skid steer
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 6.19
+      - text: kubota skid steer
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 6.19
+      - text: kubota oxford
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 28.08
+      - text: kubota oxford
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 28.08
+      - text: curtis cabs for kubota
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 31.29
+      - text: curtis cabs for kubota
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 31.29
+      - text: kubota svl75 2 final drive
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 0.33
+        historical_cpa: 17.79
+      - text: kubota svl75 2 final drive
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 0.33
+        historical_cpa: 17.79
+      - text: kubota svl90 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl90 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl90 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl90 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl90 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl95 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl95 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl95 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl95 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl95 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl65 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl65 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl65 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl65 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl65 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl75 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl75 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl75 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl75 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl75 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer cab door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer cab enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota cab
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer cab
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota cab kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer cab kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota enclosure kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer enclosure kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota doors
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer doors
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota windows
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer windows
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota door kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer door kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota polycarbonate door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: kubota forestry door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: kubota safety door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: kubota lexan door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: kubota poly door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      recommended_bid_micros: 5830000
+      recommended_bid_dollars: 5.83
+      target_cpa_dollars: 562.5
+      matched_search_terms_count: 7
+      total_historical_conversions: 9.33
+      total_historical_clicks: 59
+    - ad_group_name: KUBOTA SSV SKID STEER CAB ENCLOSURE - PRO-SERIES
+      product:
+        id: 7914627236079
+        title: KUBOTA SSV SKID STEER CAB ENCLOSURE | PRO-SERIES
+        handle: kubota-ssv-skid-steer-cab-enclosure-pro-series
+        url: https://skidsteercabs.com/products/kubota-ssv-skid-steer-cab-enclosure-pro-series
+        tags:
+        - backup-camera-system-for-skid-steer-loaders
+        - electric-cab-heater
+        - electric-wiper-kit
+        - kubota-cab
+        - LED Light Bar
+        - pro-series-kit
+        - pro-series-kit-ssc
+        - ssc-manufactured
+        variants_count: 2
+        ad_group_name: KUBOTA SSV SKID STEER CAB ENCLOSURE - PRO-SERIES
+      keywords:
+      - text: kubota
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 4.0
+        historical_cpa: 87.52
+      - text: kubota
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 4.0
+        historical_cpa: 87.52
+      - text: kubota skid steer
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 6.19
+      - text: kubota skid steer
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 6.19
+      - text: kubota oxford
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 28.08
+      - text: kubota oxford
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 28.08
+      - text: curtis cabs for kubota
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 31.29
+      - text: curtis cabs for kubota
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 31.29
+      - text: kubota svl75 2 final drive
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 0.33
+        historical_cpa: 17.79
+      - text: kubota svl75 2 final drive
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 0.33
+        historical_cpa: 17.79
+      - text: kubota ssv75 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota ssv75 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota ssv75 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota ssv75 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota ssv75 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota ssv65 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota ssv65 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota ssv65 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota ssv65 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota ssv65 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer cab door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer cab enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota cab
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer cab
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota cab kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer cab kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota enclosure kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer enclosure kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota doors
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer doors
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota windows
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer windows
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota door kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer door kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota polycarbonate door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: kubota forestry door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: kubota safety door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: kubota lexan door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: kubota poly door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      recommended_bid_micros: 5830000
+      recommended_bid_dollars: 5.83
+      target_cpa_dollars: 562.5
+      matched_search_terms_count: 7
+      total_historical_conversions: 9.33
+      total_historical_clicks: 59
+    - ad_group_name: KUBOTA SVL SKID STEER CAB ENCLOSURE - PRO-SERIES
+      product:
+        id: 3742467719245
+        title: KUBOTA SVL SKID STEER CAB ENCLOSURE | PRO-SERIES
+        handle: kubota-svl-skid-steer-cab-enclosure-pro-series
+        url: https://skidsteercabs.com/products/kubota-svl-skid-steer-cab-enclosure-pro-series
+        tags:
+        - backup-camera-system-for-skid-steer-loaders
+        - electric-cab-heater
+        - electric-wiper-kit
+        - kubota-cab
+        - LED Light Bar
+        - pro-series-kit
+        - pro-series-kit-ssc
+        - ssc-manufactured
+        variants_count: 4
+        ad_group_name: KUBOTA SVL SKID STEER CAB ENCLOSURE - PRO-SERIES
+      keywords:
+      - text: kubota
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 4.0
+        historical_cpa: 87.52
+      - text: kubota
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 4.0
+        historical_cpa: 87.52
+      - text: kubota skid steer
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 6.19
+      - text: kubota skid steer
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 6.19
+      - text: kubota oxford
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 28.08
+      - text: kubota oxford
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 28.08
+      - text: curtis cabs for kubota
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 31.29
+      - text: curtis cabs for kubota
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 1.0
+        historical_cpa: 31.29
+      - text: kubota svl75 2 final drive
+        match_type: EXACT
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 0.33
+        historical_cpa: 17.79
+      - text: kubota svl75 2 final drive
+        match_type: PHRASE
+        priority: HIGH
+        source: converting_search_term
+        historical_conversions: 0.33
+        historical_cpa: 17.79
+      - text: kubota svl90 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl90 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl90 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl90 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl90 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl95 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl95 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl95 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl95 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl95 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl65 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl65 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl65 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl65 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl65 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl75 door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl75 enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl75 cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl75 cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota svl75 cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: kubota door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer cab door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer cab enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota cab
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer cab
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota cab kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer cab kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota enclosure kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer enclosure kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota doors
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer doors
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota windows
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer windows
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota door kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: kubota skid steer door kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: kubota polycarbonate door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: kubota forestry door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: kubota safety door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: kubota lexan door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: kubota poly door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      recommended_bid_micros: 5830000
+      recommended_bid_dollars: 5.83
+      target_cpa_dollars: 562.5
+      matched_search_terms_count: 7
+      total_historical_conversions: 9.33
+      total_historical_clicks: 59
+    - ad_group_name: NEW HOLLAND CAB ENCLOSURE - D-SERIES MODELS
+      product:
+        id: 8501560135
+        title: NEW HOLLAND CAB ENCLOSURE | PRO-SERIES | D-SERIES MODELS
+        handle: extreme-duty-new-holland-cab-enclosure-d-series
+        url: https://skidsteercabs.com/products/extreme-duty-new-holland-cab-enclosure-d-series
+        tags:
+        - backup-camera-system-for-skid-steer-loaders
+        - electric-cab-heater
+        - electric-wiper-kit
+        - LED Light Bar
+        - new-holland-cab
+        - pro-series-kit
+        - pro-series-kit-ssc
+        variants_count: 2
+        ad_group_name: NEW HOLLAND CAB ENCLOSURE - D-SERIES MODELS
+      keywords:
+      - text: new holland 272d door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 272d enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 272d cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 272d cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 272d cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 252d door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 252d enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 252d cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 252d cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 252d cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 236d door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 236d enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 236d cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 236d cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 236d cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 216d door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 216d enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 216d cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 216d cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 216d cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 262d door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 262d enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 262d cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 262d cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 262d cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 246d door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 246d enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 246d cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 246d cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 246d cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 226d door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 226d enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 226d cab
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 226d cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland 226d cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: model_specific
+      - text: new holland door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland cab door
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer cab door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland cab enclosure
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer cab enclosure
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland cab
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer cab
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland cab kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer cab kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland enclosure kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer enclosure kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland doors
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer doors
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland windows
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer windows
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland door kit
+        match_type: PHRASE
+        priority: HIGH
+        source: brand_product_type
+      - text: new holland skid steer door kit
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_product_type
+      - text: new holland polycarbonate door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: new holland forestry door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: new holland safety door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: new holland lexan door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      - text: new holland poly door
+        match_type: PHRASE
+        priority: MEDIUM
+        source: brand_material_safety
+      recommended_bid_micros: 7750000
+      recommended_bid_dollars: 7.75
+      target_cpa_dollars: 562.5
+      matched_search_terms_count: 3
+      total_historical_conversions: 4.0
+      total_historical_clicks: 18

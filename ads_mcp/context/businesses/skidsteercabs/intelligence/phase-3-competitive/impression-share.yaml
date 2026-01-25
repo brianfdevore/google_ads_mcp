@@ -1,0 +1,96 @@
+metadata:
+  generated_at: '2026-01-25T12:07:37.938762'
+  analysis_period: Last 90 days
+  total_campaigns_analyzed: 3
+summary:
+  total_impressions: 55459
+  total_clicks: 3686
+  total_conversions: 49.0
+  total_cost: 9467.68
+  avg_impression_share: 12.3
+by_product_line:
+- product_line: Replacement Doors & Windows (SSC)
+  campaign_count: 1
+  impressions: 41597
+  clicks: 3382
+  conversions: 48.0
+  cost: 8334.41
+  search_impression_share: 17.0
+  budget_lost_impression_share: 26.7
+  rank_lost_impression_share: 56.3
+  top_impression_share: 10.7
+  absolute_top_impression_share: 10.0
+  potential_impressions: 245156
+  lost_impressions: 203559
+  primary_issue: Rank
+  issue_severity: High
+- product_line: Uncategorized
+  campaign_count: 1
+  impressions: 7791
+  clicks: 134
+  conversions: 0.0
+  cost: 470.95
+  search_impression_share: 10.0
+  budget_lost_impression_share: 61.3
+  rank_lost_impression_share: 33.5
+  top_impression_share: 10.0
+  absolute_top_impression_share: 10.0
+  potential_impressions: 77987
+  lost_impressions: 70196
+  primary_issue: Budget
+  issue_severity: High
+- product_line: Attachments
+  campaign_count: 1
+  impressions: 6071
+  clicks: 170
+  conversions: 1.0
+  cost: 662.32
+  search_impression_share: 10.0
+  budget_lost_impression_share: 48.4
+  rank_lost_impression_share: 49.1
+  top_impression_share: 10.0
+  absolute_top_impression_share: 10.0
+  potential_impressions: 60770
+  lost_impressions: 54699
+  primary_issue: Rank
+  issue_severity: High
+by_campaign:
+- campaign_id: 22897590378
+  campaign_name: Door/Window Search
+  product_line: Replacement Doors & Windows (SSC)
+  status: ENABLED
+  impressions: 41597
+  clicks: 3382
+  conversions: 48.0
+  cost: 8334.41
+  search_impression_share: 17.0
+  budget_lost_impression_share: 26.7
+  rank_lost_impression_share: 56.3
+  top_impression_share: 10.7
+  absolute_top_impression_share: 10.0
+- campaign_id: 23356024553
+  campaign_name: High Ticket Accesories Campaign
+  product_line: Uncategorized
+  status: PAUSED
+  impressions: 7791
+  clicks: 134
+  conversions: 0.0
+  cost: 470.95
+  search_impression_share: 10.0
+  budget_lost_impression_share: 61.3
+  rank_lost_impression_share: 33.5
+  top_impression_share: 10.0
+  absolute_top_impression_share: 10.0
+- campaign_id: 17493229897
+  campaign_name: Attachments Search | SSC
+  product_line: Attachments
+  status: PAUSED
+  impressions: 6071
+  clicks: 170
+  conversions: 1.0
+  cost: 662.32
+  search_impression_share: 10.0
+  budget_lost_impression_share: 48.4
+  rank_lost_impression_share: 49.1
+  top_impression_share: 10.0
+  absolute_top_impression_share: 10.0

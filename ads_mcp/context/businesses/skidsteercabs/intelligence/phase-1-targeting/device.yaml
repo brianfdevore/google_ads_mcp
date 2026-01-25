@@ -1,0 +1,172 @@
+metadata:
+  generated_at: '2026-01-25T11:28:00.817019'
+  customer_id: '1297582970'
+  data_period: All-time
+  total_devices: 5
+summary:
+  total_devices: 5
+  total_impressions: 8761723
+  total_clicks: 145832
+  total_conversions: 469.0
+  total_cost: 83113.43
+  total_conversion_value: 194428.41
+  overall_ctr: 1.66
+  overall_conversion_rate: 0.32
+  overall_roas: 2.34
+devices:
+- device: MOBILE
+  campaigns:
+  - 85D/G Door Search
+  - Attachments Search | SSC
+  - BMX
+  - BMX Mixer Search Campaign
+  - Backup Camera Search Campaign
+  - Door/Window Search
+  - ED | Shopping | High
+  - ED | Shopping | Low
+  - ED | Shopping | Mid
+  - ED | Shopping | Smart
+  - Enclosure Search 1
+  - Eterra Search Campaign
+  - High Ticket Accesories Campaign
+  - PDX Search
+  - PDXDriverPermMax
+  - SVL Kit Performance Max-8
+  - Sales | PMAX | Kubota SVL Forestry Doors | 2024-03-06
+  - Sales | PMAX | Pro-Series Enclosure Kits
+  - Sales | Search | Excavator Final Drives | SSC
+  - Search-Kubota 52024
+  - Stump Planer/Splitter Search
+  - Stump-Search-24-Fall
+  - Takeuchi Door Search
+  - TeleTrashHopperSearch
+  - Website traffic-Search-1
+  - Winter Products Search
+  impressions: 6870403
+  clicks: 117707
+  conversions: 375.0
+  conversion_value: 104192.75
+  cost: 67349.11
+  ctr: 1.71
+  conversion_rate: 0.32
+  cost_per_conversion: 179.6
+  roas: 1.55
+  recommendation: -10% bid adjustment - Below average
+- device: DESKTOP
+  campaigns:
+  - 85D/G Door Search
+  - Attachments Search | SSC
+  - BMX
+  - BMX Mixer Search Campaign
+  - Backup Camera Search Campaign
+  - Door/Window Search
+  - ED | Shopping | High
+  - ED | Shopping | Low
+  - ED | Shopping | Mid
+  - ED | Shopping | Smart
+  - Enclosure Search 1
+  - Eterra Search Campaign
+  - High Ticket Accesories Campaign
+  - PDX Search
+  - PDXDriverPermMax
+  - SVL Kit Performance Max-8
+  - Sales | PMAX | Kubota SVL Forestry Doors | 2024-03-06
+  - Sales | PMAX | Pro-Series Enclosure Kits
+  - Sales | Search | Excavator Final Drives | SSC
+  - Search-Kubota 52024
+  - Stump Planer/Splitter Search
+  - Stump-Search-24-Fall
+  - Takeuchi Door Search
+  - TeleTrashHopperSearch
+  - Website traffic-Search-1
+  - Winter Products Search
+  impressions: 1432191
+  clicks: 22511
+  conversions: 86.0
+  conversion_value: 85150.06
+  cost: 13960.24
+  ctr: 1.57
+  conversion_rate: 0.38
+  cost_per_conversion: 162.33
+  roas: 6.1
+  recommendation: +20% bid adjustment - Strong performance
+- device: TABLET
+  campaigns:
+  - Attachments Search | SSC
+  - BMX
+  - BMX Mixer Search Campaign
+  - Backup Camera Search Campaign
+  - Door/Window Search
+  - ED | Shopping | High
+  - ED | Shopping | Low
+  - ED | Shopping | Mid
+  - ED | Shopping | Smart
+  - Enclosure Search 1
+  - Eterra Search Campaign
+  - High Ticket Accesories Campaign
+  - PDX Search
+  - PDXDriverPermMax
+  - SVL Kit Performance Max-8
+  - Sales | PMAX | Kubota SVL Forestry Doors | 2024-03-06
+  - Sales | PMAX | Pro-Series Enclosure Kits
+  - Sales | Search | Excavator Final Drives | SSC
+  - Search-Kubota 52024
+  - Stump Planer/Splitter Search
+  - Stump-Search-24-Fall
+  - Takeuchi Door Search
+  - TeleTrashHopperSearch
+  - Website traffic-Search-1
+  - Winter Products Search
+  impressions: 457736
+  clicks: 5609
+  conversions: 8.0
+  conversion_value: 5085.6
+  cost: 1801.91
+  ctr: 1.23
+  conversion_rate: 0.14
+  cost_per_conversion: 225.24
+  roas: 2.82
+  recommendation: +10% bid adjustment - Above average
+- device: OTHER
+  campaigns:
+  - Attachments Search | SSC
+  - BMX Mixer Search Campaign
+  - Door/Window Search
+  - ED | Shopping | Smart
+  - PDX Search
+  - Sales | Search | Excavator Final Drives | SSC
+  - Stump Planer/Splitter Search
+  - Takeuchi Door Search
+  impressions: 633
+  clicks: 5
+  conversions: 0.0
+  conversion_value: 0.0
+  cost: 1.27
+  ctr: 0.79
+  conversion_rate: 0.0
+  cost_per_conversion: 0
+  roas: 0.0
+  recommendation: -30% bid adjustment or exclude - Very poor performance
+- device: CONNECTED_TV
+  campaigns:
+  - Attachments Search | SSC
+  - ED | Shopping | Smart
+  - PDX Search
+  - PDXDriverPermMax
+  - SVL Kit Performance Max-8
+  - Sales | PMAX | Kubota SVL Forestry Doors | 2024-03-06
+  - Sales | PMAX | Pro-Series Enclosure Kits
+  - Sales | Search | Excavator Final Drives | SSC
+  - Stump Planer/Splitter Search
+  - Takeuchi Door Search
+  - Winter Products Search
+  impressions: 760
+  clicks: 0
+  conversions: 0.0
+  conversion_value: 0.0
+  cost: 0.9
+  ctr: 0.0
+  conversion_rate: 0
+  cost_per_conversion: 0
+  roas: 0.0
+  recommendation: -30% bid adjustment or exclude - Very poor performance

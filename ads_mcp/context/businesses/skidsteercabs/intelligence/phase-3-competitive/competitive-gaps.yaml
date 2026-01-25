@@ -1,0 +1,43 @@
+metadata:
+  generated_at: '2026-01-25T12:08:39.278728'
+  analysis_type: Competitive Gaps & Opportunities
+summary:
+  total_opportunities: 4
+  ad_copy_opportunities: 0
+  optimization_opportunities: 0
+  geographic_opportunities: 0
+  budget_opportunities: 3
+  quality_opportunities: 1
+opportunities:
+  ad_copy_improvements: []
+  keyword_optimizations: []
+  geographic_exclusions: []
+  budget_increases:
+  - product_line: Uncategorized
+    current_impression_share: 10.0
+    budget_lost_share: 61.3
+    lost_impressions: 70196
+    max_cpa: 12.83
+    opportunity: Increase budget to capture 61.3% more impressions
+    priority: High
+  - product_line: Attachments
+    current_impression_share: 10.0
+    budget_lost_share: 48.4
+    lost_impressions: 54699
+    max_cpa: 208.0
+    opportunity: Increase budget to capture 48.4% more impressions
+    priority: High
+  - product_line: Replacement Doors & Windows (SSC)
+    current_impression_share: 17.0
+    budget_lost_share: 26.7
+    lost_impressions: 203559
+    max_cpa: 94.58
+    opportunity: Increase budget to capture 26.7% more impressions
+    priority: Medium
+  quality_score_improvements:
+  - keyword: bobcat 743 cab enclosure
+    product_line: Replacement Doors & Windows (SSC)
+    quality_score: 6
+    cost: 51.14
+    opportunity: Improve ad relevance and landing page experience
+    potential_savings: 15.34
