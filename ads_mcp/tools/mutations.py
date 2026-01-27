@@ -1013,6 +1013,98 @@ def plan_remove_negative_keywords(
     )
 
 
+def _plan_apply_shared_sets_to_campaigns_impl(
+    customer_id: str,
+    campaign_ids: list[str],
+    shared_set_ids: list[str],
+    login_customer_id: str | None = None,
+) -> dict[str, Any]:
+    """Creates a plan to apply shared sets to campaigns.
+
+    This links existing shared negative keyword lists to campaigns.
+
+    Args:
+        customer_id: The customer ID (digits only).
+        campaign_ids: List of campaign IDs to apply shared sets to (digits only).
+        shared_set_ids: List of shared set IDs to apply (digits only).
+        login_customer_id: Optional MCC login customer ID.
+
+    Returns:
+        A mutation plan with plan_id and preview of changes.
+    """
+    check_customer_allowed(customer_id)
+
+    if not campaign_ids:
+        raise ToolError("Must specify at least one campaign_id")
+
+    if not shared_set_ids:
+        raise ToolError("Must specify at least one shared_set_id")
+
+    plan_data = {
+        "operation_type": "apply_shared_sets_to_campaigns",
+        "customer_id": customer_id,
+        "campaign_ids": campaign_ids,
+        "shared_set_ids": shared_set_ids,
+        "login_customer_id": login_customer_id,
+        "created_at": datetime.now(timezone.utc).isoformat(),
+    }
+
+    plan_id = generate_plan_id(plan_data)
+    _PENDING_PLANS[plan_id] = plan_data
+
+    total_associations = len(campaign_ids) * len(shared_set_ids)
+
+    return {
+        "plan_id": plan_id,
+        "status": "pending_approval",
+        "operation": "apply_shared_sets_to_campaigns",
+        "customer_id": customer_id,
+        "changes": {
+            "campaign_ids": campaign_ids,
+            "shared_set_ids": shared_set_ids,
+            "total_associations_to_create": total_associations,
+            "description": f"Will apply {len(shared_set_ids)} shared set(s) to {len(campaign_ids)} campaign(s)",
+        },
+        "next_step": f"Review the changes above. If approved, call apply_mutation_plan(plan_id='{plan_id}')",
+    }
+
+
+@mcp.tool()
+def plan_apply_shared_sets_to_campaigns(
+    customer_id: str,
+    campaign_ids: list[str],
+    shared_set_ids: list[str],
+    login_customer_id: str | None = None,
+) -> dict[str, Any]:
+    """Creates a plan to apply shared sets to campaigns.
+
+    This is step 1 of the plan-and-apply workflow. Review the plan, then use
+    apply_mutation_plan() with the returned plan_id to execute it.
+
+    This tool links existing shared negative keyword lists to campaigns, allowing
+    you to apply the same negative keywords to multiple campaigns efficiently.
+
+    Args:
+        customer_id: The customer ID (digits only).
+        campaign_ids: List of campaign IDs to apply shared sets to (digits only).
+        shared_set_ids: List of shared set IDs to apply (digits only).
+        login_customer_id: Optional MCC login customer ID.
+
+    Returns:
+        A mutation plan with plan_id and preview of changes.
+
+    Example:
+        plan_apply_shared_sets_to_campaigns(
+            customer_id="1234567890",
+            campaign_ids=["111111111", "222222222"],
+            shared_set_ids=["333333333", "444444444"]
+        )
+    """
+    return _plan_apply_shared_sets_to_campaigns_impl(
+        customer_id, campaign_ids, shared_set_ids, login_customer_id
+    )
+
+
 def _plan_update_keyword_match_type_impl(
     customer_id: str,
     ad_group_id: str,
@@ -2111,6 +2203,14 @@ def _apply_mutation_plan_impl(
             result = _execute_update_bid_adjustments(plan)
         elif operation_type == "add_audience_to_campaign":
             result = _execute_add_audience_to_campaign(plan)
+        elif operation_type == "apply_shared_sets_to_campaigns":
+            result = _execute_apply_shared_sets_to_campaigns(plan)
+        elif operation_type == "update_location_targeting":
+            result = _execute_update_location_targeting(plan)
+        elif operation_type == "update_device_bid_adjustments":
+            result = _execute_update_device_bid_adjustments(plan)
+        elif operation_type == "update_network_settings":
+            result = _execute_update_network_settings(plan)
         else:
             raise ToolError(f"Unknown operation type: {operation_type}")
 
@@ -2525,6 +2625,43 @@ def _remove_shared_set_negative_keywords(
     }
 
 
+def _execute_apply_shared_sets_to_campaigns(plan: dict[str, Any]) -> dict[str, Any]:
+    """Executes the apply_shared_sets_to_campaigns operation."""
+    ads_client = get_ads_client()
+    if plan.get("login_customer_id"):
+        ads_client.login_customer_id = plan["login_customer_id"]
+
+    customer_id = plan["customer_id"]
+    campaign_ids = plan["campaign_ids"]
+    shared_set_ids = plan["shared_set_ids"]
+
+    campaign_shared_set_service = ads_client.get_service("CampaignSharedSetService")
+
+    operations = []
+    for campaign_id in campaign_ids:
+        for shared_set_id in shared_set_ids:
+            operation = ads_client.get_type("CampaignSharedSetOperation")
+            campaign_shared_set = operation.create
+            campaign_shared_set.campaign = ads_client.get_service("CampaignService").campaign_path(
+                customer_id, campaign_id
+            )
+            campaign_shared_set.shared_set = ads_client.get_service("SharedSetService").shared_set_path(
+                customer_id, shared_set_id
+            )
+            operations.append(operation)
+
+    response = campaign_shared_set_service.mutate_campaign_shared_sets(
+        customer_id=customer_id, operations=operations
+    )
+
+    return {
+        "shared_sets_applied": len(response.results),
+        "resource_names": [result.resource_name for result in response.results],
+        "campaigns_count": len(campaign_ids),
+        "shared_sets_count": len(shared_set_ids),
+    }
+
+
 def _execute_update_keyword_match_type(plan: dict[str, Any]) -> dict[str, Any]:
     """Executes the update_keyword_match_type operation.
 
@@ -2584,13 +2721,16 @@ def _execute_create_campaign(plan: dict[str, Any]) -> dict[str, Any]:
 
     customer_id = plan["customer_id"]
 
-    # Create campaign budget
+    # Create campaign budget with unique name (using timestamp to avoid duplicates)
+    import time
+    timestamp = int(time.time())
     campaign_budget_service = ads_client.get_service("CampaignBudgetService")
     budget_operation = ads_client.get_type("CampaignBudgetOperation")
     budget = budget_operation.create
-    budget.name = f"{plan['campaign_name']} Budget"
+    budget.name = f"{plan['campaign_name']} Budget {timestamp}"
     budget.amount_micros = plan["budget_amount_micros"]
     budget.delivery_method = ads_client.enums.BudgetDeliveryMethodEnum.STANDARD
+    budget.explicitly_shared = False  # Not a shared budget
 
     budget_response = campaign_budget_service.mutate_campaign_budgets(
         customer_id=customer_id, operations=[budget_operation]
@@ -2608,16 +2748,22 @@ def _execute_create_campaign(plan: dict[str, Any]) -> dict[str, Any]:
     )
     campaign.status = ads_client.enums.CampaignStatusEnum.PAUSED  # Start paused for safety
 
+    # Set required field for EU political advertising compliance
+    campaign.contains_eu_political_advertising = ads_client.enums.EuPoliticalAdvertisingStatusEnum.DOES_NOT_CONTAIN_EU_POLITICAL_ADVERTISING
+
     # Set bidding strategy
     bidding_strategy = plan["bidding_strategy"]
     if bidding_strategy == "MAXIMIZE_CONVERSIONS":
-        campaign.maximize_conversions.SetInParent()
+        # For MAXIMIZE_CONVERSIONS, just set target_cpa_micros to 0 (no target)
+        campaign.maximize_conversions.target_cpa_micros = 0
     elif bidding_strategy == "MAXIMIZE_CONVERSION_VALUE":
-        campaign.maximize_conversion_value.SetInParent()
+        # For MAXIMIZE_CONVERSION_VALUE, set target_roas to 0 (no target)
+        campaign.maximize_conversion_value.target_roas = 0
     elif bidding_strategy == "TARGET_CPA":
         campaign.target_cpa.target_cpa_micros = plan["target_cpa_micros"]
     elif bidding_strategy == "MANUAL_CPC":
-        campaign.manual_cpc.SetInParent()
+        # For MANUAL_CPC, set enhanced_cpc_enabled to False
+        campaign.manual_cpc.enhanced_cpc_enabled = False
 
     campaign_response = campaign_service.mutate_campaigns(
         customer_id=customer_id, operations=[campaign_operation]
@@ -3006,6 +3152,159 @@ def _execute_add_audience_to_campaign(plan: dict[str, Any]) -> dict[str, Any]:
     }
 
 
+def _execute_update_location_targeting(plan: dict[str, Any]) -> dict[str, Any]:
+    """Executes the update_location_targeting operation."""
+    ads_client = get_ads_client()
+    if plan.get("login_customer_id"):
+        ads_client.login_customer_id = plan["login_customer_id"]
+
+    customer_id = plan["customer_id"]
+    campaign_ids = plan["campaign_ids"]
+    location_ids = plan["location_ids"]
+    excluded_location_ids = plan["excluded_location_ids"]
+
+    campaign_criterion_service = ads_client.get_service("CampaignCriterionService")
+
+    operations = []
+
+    # Add positive location targets
+    for campaign_id in campaign_ids:
+        for location_id in location_ids:
+            operation = ads_client.get_type("CampaignCriterionOperation")
+            criterion = operation.create
+            criterion.campaign = ads_client.get_service("CampaignService").campaign_path(
+                customer_id, campaign_id
+            )
+            criterion.location.geo_target_constant = ads_client.get_service(
+                "GeoTargetConstantService"
+            ).geo_target_constant_path(location_id)
+            criterion.negative = False
+            operations.append(operation)
+
+    # Add negative location exclusions
+    for campaign_id in campaign_ids:
+        for location_id in excluded_location_ids:
+            operation = ads_client.get_type("CampaignCriterionOperation")
+            criterion = operation.create
+            criterion.campaign = ads_client.get_service("CampaignService").campaign_path(
+                customer_id, campaign_id
+            )
+            criterion.location.geo_target_constant = ads_client.get_service(
+                "GeoTargetConstantService"
+            ).geo_target_constant_path(location_id)
+            criterion.negative = True
+            operations.append(operation)
+
+    response = campaign_criterion_service.mutate_campaign_criteria(
+        customer_id=customer_id, operations=operations
+    )
+
+    return {
+        "locations_added": len(response.results),
+        "positive_targets": len(campaign_ids) * len(location_ids),
+        "negative_exclusions": len(campaign_ids) * len(excluded_location_ids),
+    }
+
+
+def _execute_update_device_bid_adjustments(plan: dict[str, Any]) -> dict[str, Any]:
+    """Executes the update_device_bid_adjustments operation."""
+    ads_client = get_ads_client()
+    if plan.get("login_customer_id"):
+        ads_client.login_customer_id = plan["login_customer_id"]
+
+    customer_id = plan["customer_id"]
+    campaign_ids = plan["campaign_ids"]
+    adjustments = plan["adjustments"]
+
+    campaign_criterion_service = ads_client.get_service("CampaignCriterionService")
+
+    operations = []
+
+    # Map device names to Google Ads device types
+    device_map = {
+        "mobile": "MOBILE",
+        "desktop": "DESKTOP",
+        "tablet": "TABLET",
+    }
+
+    # Map device names to criterion IDs
+    device_criterion_ids = {
+        "mobile": "30001",
+        "desktop": "30000",
+        "tablet": "30002",
+    }
+
+    for campaign_id in campaign_ids:
+        for device_name, adjustment in adjustments.items():
+            criterion_id = device_criterion_ids.get(device_name)
+            if not criterion_id:
+                continue
+
+            operation = ads_client.get_type("CampaignCriterionOperation")
+            criterion = operation.update
+
+            # Build resource name for the device criterion
+            criterion.resource_name = ads_client.get_service("CampaignCriterionService").campaign_criterion_path(
+                customer_id, campaign_id, criterion_id
+            )
+
+            # Set bid modifier (0.0 means -100%, 1.0 means no change, 1.2 means +20%)
+            criterion.bid_modifier = adjustment
+
+            operation.update_mask.CopyFrom(FieldMask(paths=["bid_modifier"]))
+            operations.append(operation)
+
+    response = campaign_criterion_service.mutate_campaign_criteria(
+        customer_id=customer_id, operations=operations
+    )
+
+    return {
+        "adjustments_updated": len(response.results),
+        "campaigns_updated": len(campaign_ids),
+        "devices_updated": list(adjustments.keys()),
+    }
+
+
+def _execute_update_network_settings(plan: dict[str, Any]) -> dict[str, Any]:
+    """Executes the update_network_settings operation."""
+    ads_client = get_ads_client()
+    if plan.get("login_customer_id"):
+        ads_client.login_customer_id = plan["login_customer_id"]
+
+    customer_id = plan["customer_id"]
+    campaign_ids = plan["campaign_ids"]
+    search_network = plan["search_network"]
+    partner_search_network = plan["partner_search_network"]
+
+    campaign_service = ads_client.get_service("CampaignService")
+
+    operations = []
+
+    for campaign_id in campaign_ids:
+        operation = ads_client.get_type("CampaignOperation")
+        campaign = operation.update
+        campaign.resource_name = campaign_service.campaign_path(customer_id, campaign_id)
+
+        # Update network settings
+        campaign.network_settings.target_google_search = search_network
+        campaign.network_settings.target_search_network = partner_search_network
+
+        operation.update_mask.CopyFrom(
+            FieldMask(paths=["network_settings.target_google_search", "network_settings.target_search_network"])
+        )
+        operations.append(operation)
+
+    response = campaign_service.mutate_campaigns(
+        customer_id=customer_id, operations=operations
+    )
+
+    return {
+        "campaigns_updated": len(response.results),
+        "search_network": search_network,
+        "partner_search_network": partner_search_network,
+    }
+
+
 def _execute_add_negative_keywords(plan: dict[str, Any]) -> dict[str, Any]:
     """Executes the add_negative_keywords operation."""
     ads_client = get_ads_client()
@@ -3240,5 +3539,314 @@ def configure_mutation_allowlist(
         configure_mutation_allowlist(allowed_customer_ids=["7782061295"])
     """
     return _configure_mutation_allowlist_impl(allowed_customer_ids)
+
+
+# ============================================================================
+# LOCATION TARGETING
+# ============================================================================
+
+def _plan_update_location_targeting_impl(
+    customer_id: str,
+    campaign_ids: list[str],
+    location_ids: list[str],
+    excluded_location_ids: list[str] | None = None,
+    login_customer_id: str | None = None,
+) -> dict[str, Any]:
+    """Creates a plan to update location targeting for campaigns.
+
+    Args:
+        customer_id: The customer ID (digits only).
+        campaign_ids: List of campaign IDs to update (digits only).
+        location_ids: List of location IDs to target (e.g., ["2840"] for USA).
+        excluded_location_ids: Optional list of location IDs to exclude (e.g., ["21133", "21134"] for AK, HI).
+        login_customer_id: Optional MCC login customer ID.
+
+    Returns:
+        A mutation plan with plan_id and preview of changes.
+    """
+    check_customer_allowed(customer_id)
+
+    if not campaign_ids:
+        raise ToolError("Must specify at least one campaign_id")
+
+    if not location_ids:
+        raise ToolError("Must specify at least one location_id")
+
+    plan_data = {
+        "operation_type": "update_location_targeting",
+        "customer_id": customer_id,
+        "campaign_ids": campaign_ids,
+        "location_ids": location_ids,
+        "excluded_location_ids": excluded_location_ids or [],
+        "login_customer_id": login_customer_id,
+        "created_at": datetime.now(timezone.utc).isoformat(),
+    }
+
+    plan_id = generate_plan_id(plan_data)
+    _PENDING_PLANS[plan_id] = plan_data
+
+    total_targets = len(campaign_ids) * len(location_ids)
+    total_exclusions = len(campaign_ids) * len(excluded_location_ids or [])
+
+    return {
+        "plan_id": plan_id,
+        "status": "pending_approval",
+        "operation": "update_location_targeting",
+        "customer_id": customer_id,
+        "changes": {
+            "campaign_ids": campaign_ids,
+            "location_ids": location_ids,
+            "excluded_location_ids": excluded_location_ids or [],
+            "total_targets_to_add": total_targets,
+            "total_exclusions_to_add": total_exclusions,
+            "description": f"Will add {len(location_ids)} location target(s) and {len(excluded_location_ids or [])} exclusion(s) to {len(campaign_ids)} campaign(s)",
+        },
+        "next_step": f"Review the changes above. If approved, call apply_mutation_plan(plan_id='{plan_id}', confirm=True)",
+    }
+
+
+@mcp.tool()
+def plan_update_location_targeting(
+    customer_id: str,
+    campaign_ids: list[str],
+    location_ids: list[str],
+    excluded_location_ids: list[str] | None = None,
+    login_customer_id: str | None = None,
+) -> dict[str, Any]:
+    """Creates a plan to update location targeting for campaigns.
+
+    This is step 1 of the plan-and-apply workflow. Review the plan, then use
+    apply_mutation_plan() with the returned plan_id to execute it.
+
+    Args:
+        customer_id: The customer ID (digits only).
+        campaign_ids: List of campaign IDs to update (digits only).
+        location_ids: List of location IDs to target (e.g., ["2840"] for USA).
+            See: https://developers.google.com/google-ads/api/reference/data/geotargets
+        excluded_location_ids: Optional list of location IDs to exclude (e.g., ["21133", "21134"] for AK, HI).
+        login_customer_id: Optional MCC login customer ID.
+
+    Returns:
+        A mutation plan with plan_id and preview of changes.
+
+    Example:
+        plan_update_location_targeting(
+            customer_id="1234567890",
+            campaign_ids=["111111111", "222222222"],
+            location_ids=["2840"],  # USA
+            excluded_location_ids=["21133", "21134"]  # Exclude AK, HI
+        )
+    """
+    return _plan_update_location_targeting_impl(
+        customer_id, campaign_ids, location_ids, excluded_location_ids, login_customer_id
+    )
+
+
+# ============================================================================
+# DEVICE BID ADJUSTMENTS
+# ============================================================================
+
+def _plan_update_device_bid_adjustments_impl(
+    customer_id: str,
+    campaign_ids: list[str],
+    mobile_adjustment: float | None = None,
+    desktop_adjustment: float | None = None,
+    tablet_adjustment: float | None = None,
+    login_customer_id: str | None = None,
+) -> dict[str, Any]:
+    """Creates a plan to update device bid adjustments for campaigns.
+
+    Args:
+        customer_id: The customer ID (digits only).
+        campaign_ids: List of campaign IDs to update (digits only).
+        mobile_adjustment: Mobile bid adjustment (e.g., 1.2 = +20%, 0.8 = -20%, 0.0 = -100%).
+        desktop_adjustment: Desktop bid adjustment (e.g., 1.2 = +20%, 0.8 = -20%).
+        tablet_adjustment: Tablet bid adjustment (e.g., 1.2 = +20%, 0.8 = -20%, 0.0 = -100%).
+        login_customer_id: Optional MCC login customer ID.
+
+    Returns:
+        A mutation plan with plan_id and preview of changes.
+    """
+    check_customer_allowed(customer_id)
+
+    if not campaign_ids:
+        raise ToolError("Must specify at least one campaign_id")
+
+    adjustments = {}
+    if mobile_adjustment is not None:
+        adjustments["mobile"] = mobile_adjustment
+    if desktop_adjustment is not None:
+        adjustments["desktop"] = desktop_adjustment
+    if tablet_adjustment is not None:
+        adjustments["tablet"] = tablet_adjustment
+
+    if not adjustments:
+        raise ToolError("Must specify at least one device adjustment")
+
+    plan_data = {
+        "operation_type": "update_device_bid_adjustments",
+        "customer_id": customer_id,
+        "campaign_ids": campaign_ids,
+        "adjustments": adjustments,
+        "login_customer_id": login_customer_id,
+        "created_at": datetime.now(timezone.utc).isoformat(),
+    }
+
+    plan_id = generate_plan_id(plan_data)
+    _PENDING_PLANS[plan_id] = plan_data
+
+    # Format adjustments for display
+    adj_display = []
+    for device, adj in adjustments.items():
+        pct = (adj - 1.0) * 100
+        if adj == 0.0:
+            adj_display.append(f"{device.capitalize()}: -100% (disabled)")
+        else:
+            adj_display.append(f"{device.capitalize()}: {pct:+.0f}%")
+
+    return {
+        "plan_id": plan_id,
+        "status": "pending_approval",
+        "operation": "update_device_bid_adjustments",
+        "customer_id": customer_id,
+        "changes": {
+            "campaign_ids": campaign_ids,
+            "adjustments": adjustments,
+            "adjustments_display": adj_display,
+            "description": f"Will update device bid adjustments for {len(campaign_ids)} campaign(s): {', '.join(adj_display)}",
+        },
+        "next_step": f"Review the changes above. If approved, call apply_mutation_plan(plan_id='{plan_id}', confirm=True)",
+    }
+
+
+@mcp.tool()
+def plan_update_device_bid_adjustments(
+    customer_id: str,
+    campaign_ids: list[str],
+    mobile_adjustment: float | None = None,
+    desktop_adjustment: float | None = None,
+    tablet_adjustment: float | None = None,
+    login_customer_id: str | None = None,
+) -> dict[str, Any]:
+    """Creates a plan to update device bid adjustments for campaigns.
+
+    This is step 1 of the plan-and-apply workflow. Review the plan, then use
+    apply_mutation_plan() with the returned plan_id to execute it.
+
+    Args:
+        customer_id: The customer ID (digits only).
+        campaign_ids: List of campaign IDs to update (digits only).
+        mobile_adjustment: Mobile bid adjustment (e.g., 1.2 = +20%, 0.8 = -20%, 0.0 = -100% to disable).
+        desktop_adjustment: Desktop bid adjustment (e.g., 1.2 = +20%, 0.8 = -20%).
+        tablet_adjustment: Tablet bid adjustment (e.g., 1.2 = +20%, 0.8 = -20%, 0.0 = -100% to disable).
+        login_customer_id: Optional MCC login customer ID.
+
+    Returns:
+        A mutation plan with plan_id and preview of changes.
+
+    Example:
+        plan_update_device_bid_adjustments(
+            customer_id="1234567890",
+            campaign_ids=["111111111", "222222222"],
+            mobile_adjustment=1.0,  # 0% (baseline)
+            desktop_adjustment=1.2,  # +20%
+            tablet_adjustment=0.0  # -100% (disable)
+        )
+    """
+    return _plan_update_device_bid_adjustments_impl(
+        customer_id, campaign_ids, mobile_adjustment, desktop_adjustment, tablet_adjustment, login_customer_id
+    )
+
+
+# ============================================================================
+# SEARCH PARTNER NETWORK SETTINGS
+# ============================================================================
+
+def _plan_update_network_settings_impl(
+    customer_id: str,
+    campaign_ids: list[str],
+    search_network: bool = True,
+    partner_search_network: bool = True,
+    login_customer_id: str | None = None,
+) -> dict[str, Any]:
+    """Creates a plan to update network settings for campaigns.
+
+    Args:
+        customer_id: The customer ID (digits only).
+        campaign_ids: List of campaign IDs to update (digits only).
+        search_network: Enable Google Search Network (default: True).
+        partner_search_network: Enable Search Partner Network (default: True).
+        login_customer_id: Optional MCC login customer ID.
+
+    Returns:
+        A mutation plan with plan_id and preview of changes.
+    """
+    check_customer_allowed(customer_id)
+
+    if not campaign_ids:
+        raise ToolError("Must specify at least one campaign_id")
+
+    plan_data = {
+        "operation_type": "update_network_settings",
+        "customer_id": customer_id,
+        "campaign_ids": campaign_ids,
+        "search_network": search_network,
+        "partner_search_network": partner_search_network,
+        "login_customer_id": login_customer_id,
+        "created_at": datetime.now(timezone.utc).isoformat(),
+    }
+
+    plan_id = generate_plan_id(plan_data)
+    _PENDING_PLANS[plan_id] = plan_data
+
+    return {
+        "plan_id": plan_id,
+        "status": "pending_approval",
+        "operation": "update_network_settings",
+        "customer_id": customer_id,
+        "changes": {
+            "campaign_ids": campaign_ids,
+            "search_network": "Enabled" if search_network else "Disabled",
+            "partner_search_network": "Enabled" if partner_search_network else "Disabled",
+            "description": f"Will update network settings for {len(campaign_ids)} campaign(s): Google Search = {search_network}, Search Partners = {partner_search_network}",
+        },
+        "next_step": f"Review the changes above. If approved, call apply_mutation_plan(plan_id='{plan_id}', confirm=True)",
+    }
+
+
+@mcp.tool()
+def plan_update_network_settings(
+    customer_id: str,
+    campaign_ids: list[str],
+    search_network: bool = True,
+    partner_search_network: bool = True,
+    login_customer_id: str | None = None,
+) -> dict[str, Any]:
+    """Creates a plan to update network settings for campaigns.
+
+    This is step 1 of the plan-and-apply workflow. Review the plan, then use
+    apply_mutation_plan() with the returned plan_id to execute it.
+
+    Args:
+        customer_id: The customer ID (digits only).
+        campaign_ids: List of campaign IDs to update (digits only).
+        search_network: Enable Google Search Network (default: True).
+        partner_search_network: Enable Search Partner Network (default: True).
+        login_customer_id: Optional MCC login customer ID.
+
+    Returns:
+        A mutation plan with plan_id and preview of changes.
+
+    Example:
+        plan_update_network_settings(
+            customer_id="1234567890",
+            campaign_ids=["111111111", "222222222"],
+            search_network=True,
+            partner_search_network=False  # Disable search partners
+        )
+    """
+    return _plan_update_network_settings_impl(
+        customer_id, campaign_ids, search_network, partner_search_network, login_customer_id
+    )
 
 

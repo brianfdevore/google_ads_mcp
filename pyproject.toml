@@ -1,6 +1,6 @@
 [project]
 name = "google-ads-mcp"
-version = "0.4.3"
+version = "0.4.4"
 description = "An implementation of MCP server for the Google Ads API."
 readme = "README.md"
 requires-python = ">=3.12"
@@ -63,6 +63,9 @@ package = true
 
 [tool.setuptools]
 include-package-data = true
+
+[tool.setuptools.packages.find]
+exclude = ["backups*", "scripts*", "tests*"]
 
 [tool.setuptools.package-data]
 "ads_mcp" = ["**/*.md", "**/*.yaml", "**/.gitkeep"]
